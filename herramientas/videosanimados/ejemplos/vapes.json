@@ -1,0 +1,131 @@
+{
+ "titulo_archivo": "Como se hicieron conocidos los vapes",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "etiqueta": "Historia real",
+   "titulo": [
+    "Lo crearon para",
+    "dejar de fumar…",
+    "y enganchó a millones"
+   ],
+   "destacar": [
+    2
+   ],
+   "personaje": {
+    "tipo": "detective",
+    "animo": "sorprendido"
+   },
+   "dato": "1 DE CADA 4 ESTUDIANTES",
+   "voz": "Lo crearon para ayudar a dejar de fumar… y terminó enganchando a millones de jóvenes. Esta es la historia."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Una idea más vieja de lo que crees",
+   "eventos": [
+    {
+     "fecha": "1965",
+     "texto": "Herbert Gilbert patenta un cigarrillo sin humo en EE. UU. Nunca se vendió."
+    },
+    {
+     "fecha": "2003",
+     "texto": "Hon Lik, farmacéutico chino y fumador, patenta el vape moderno."
+    },
+    {
+     "fecha": "2004",
+     "texto": "Sale a la venta en China con el nombre Ruyan."
+    }
+   ],
+   "voz": "La idea no es nueva: en mil novecientos sesenta y cinco ya se patentó un cigarrillo sin humo, pero nunca se vendió. En dos mil tres, el farmacéutico chino Hon Lik creó el vape moderno para dejar de fumar."
+  },
+  {
+   "tipo": "personaje",
+   "titulo": "2015: llega JUUL",
+   "texto": "Pequeño como una memoria USB, con sabores… y en todas las redes.",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "pensando"
+   },
+   "voz": "El gran salto llegó en dos mil quince con JUUL: pequeño como una memoria USB, con sabores, y lleno de influencers en redes."
+  },
+  {
+   "tipo": "dato",
+   "titulo": "En solo 3 años…",
+   "numero": "72%",
+   "color": "acento",
+   "texto": "del mercado de vapes en EE. UU. era de JUUL en 2018",
+   "fuente": "Altria (Marlboro) pagó US$12.800 M por el 35%",
+   "voz": "En solo tres años tenía el setenta y dos por ciento del mercado de Estados Unidos, y la dueña de Marlboro pagó doce mil ochocientos millones de dólares por una parte."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Y llegó a los colegios",
+   "subtitulo": "Estudiantes de secundaria en EE. UU. que vapeaban",
+   "barras": [
+    {
+     "etiqueta": "2011",
+     "valor": 1.5,
+     "sufijo": "%",
+     "color": "verde"
+    },
+    {
+     "etiqueta": "2018",
+     "valor": 20.8,
+     "sufijo": "%",
+     "color": "amarillo"
+    },
+    {
+     "etiqueta": "2019",
+     "valor": 27.5,
+     "sufijo": "%",
+     "color": "rojo"
+    }
+   ],
+   "fuente": "Encuesta Nacional de Tabaco Juvenil (EE. UU.)",
+   "voz": "Y llegó a los colegios: en dos mil once vapeaba el uno coma cinco por ciento de los estudiantes de secundaria en Estados Unidos. En dos mil diecinueve, más de uno de cada cuatro."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "¿Por qué pegó tanto?",
+   "icono": "numero",
+   "items": [
+    "Sabores dulces como mango o menta",
+    "Diseño pequeño y fácil de esconder",
+    "Redes sociales e influencers",
+    "La idea de que es “menos dañino”"
+   ],
+   "voz": "¿Por qué pegó tanto? Sabores dulces, un diseño fácil de esconder, las redes sociales, y la idea de que era menos dañino."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "Ojo con esto",
+   "texto": "Casi todos tienen nicotina, y la nicotina es muy adictiva.",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "preocupado",
+    "lupa": false
+   },
+   "voz": "Pero ojo: casi todos tienen nicotina, que es muy adictiva. Sígueme en Expediente Rojo para más historias así."
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "Lo crearon para dejar de fumar… y enganchó a millones",
+   "descripcion": "El primer vape se patentó en 1965, pero el boom llegó con JUUL en 2015: en 2019 más de 1 de cada 4 estudiantes de secundaria en EE. UU. vapeaba. Así se hicieron conocidos los vapes.\n¿Sabías esta historia? Te leo en los comentarios 👇\n\nFuentes: CDC (Encuesta Nacional de Tabaco Juvenil), JAMA 2019.\n#shorts #vapes #historia #curiosidades #expedienterojo",
+   "etiquetas": [
+    "vapes",
+    "historia de los vapes",
+    "juul",
+    "cigarrillo electronico",
+    "curiosidades",
+    "expediente rojo"
+   ]
+  },
+  "tiktok": "Lo crearon para dejar de fumar… y enganchó a millones 😳 ¿Sabías que la idea es de 1965? #vapes #historia #curiosidades #sabiasque #expedienterojo\n(Activa la etiqueta \"Contenido generado por IA\")",
+  "instagram": "Lo crearon para ayudar a dejar de fumar… y terminó en los bolsillos de millones de jóvenes.\nDe una patente de 1965 al boom de JUUL en redes: así se hicieron conocidos los vapes.\n¿Tú sabías esta historia? 👇\n#vapes #historia #curiosidades #sabiasque #datoscuriosos #juul #expedienterojo",
+  "comentario_fijado": "¿Qué otra historia quieres que investigue en el próximo expediente? 🔎",
+  "hora": "Sábado 19 de diciembre a las 16:00 (hora de Ecuador): es la mejor hora de tu canal según Metricool."
+ }
+}

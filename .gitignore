@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+escenas/
+voz/
+mezcla.wav
+revision/

@@ -1,0 +1,31 @@
+{
+  "canal": "Expediente Rojo",
+  "zona_horaria": "America/Guayaquil",
+  "metricool": {
+    "marca": "rolas_new",
+    "blogId": "3160853",
+    "modo": "automatico",
+    "redes_deseadas": ["youtube", "facebook", "tiktok", "instagram"]
+  },
+  "produccion": {
+    "shorts_por_dia": 2,
+    "largo_horizontal_cada_dias": 2,
+    "duracion_short_seg": [45, 58],
+    "duracion_largo_min": [5, 7],
+    "mezcla": "2 de cada 3 videos del tipo base (misterio, historia oscura, casos sin resolver); 1 de cada 3 de otros temas (curiosidad, tecnología, marcas, ¿qué pasaría si…?)"
+  },
+  "horarios_publicacion": {
+    "short_1": "12:00",
+    "short_2": "16:00",
+    "largo": "19:30",
+    "minimo_horas_entre_videos": 3
+  },
+  "agentes": {
+    "planificador": "05:07 todos los días",
+    "guionista": "05:47 todos los días",
+    "productor": "06:43 todos los días",
+    "publicador": "08:41 todos los días",
+    "supervisor": "21:17 todos los días",
+    "analista": "domingo 20:13"
+  }
+}

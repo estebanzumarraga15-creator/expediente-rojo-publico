@@ -1,0 +1,18 @@
+# Banco de temas
+
+Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que encuentre fresco en la web; el Analista agrega ideas cada semana.
+
+**Tipo base (misterio / historia oscura)**
+- Tesoros y misterios del Ecuador: el tesoro de los Llanganates y el Derrotero de Valverde; la Cueva de los Tayos.
+- Pueblos que desaparecieron: Yungay (Perú, 1970), Armero (Colombia, 1985), Villa Epecuén (Argentina).
+- Lugares abandonados: Fordlandia (Brasil), Prípiat y Chernóbil, isla de Hashima (Japón).
+- Casos sin resolver: vuelo MH370, incidente del paso Diatlov.
+
+**Otros temas para mezclar**
+- Cómo se hicieron conocidos los vapes (hecho)
+- ¿Por qué se dañan las baterías del iPhone? (hecho con la marca anterior; se puede rehacer como Expediente Rojo)
+- ¿Por qué el WiFi va lento en tu cuarto?
+- ¿Cómo sabe TikTok lo que te gusta?
+- ¿Por qué los aviones no vuelan en línea recta?
+- ¿Qué pasaría si internet se apagara un día?
+- Serie "Por dentro de…": tu celular, un cajero automático, el microondas.
