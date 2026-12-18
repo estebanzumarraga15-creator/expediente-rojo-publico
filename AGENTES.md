@@ -3,7 +3,7 @@
 Este repositorio es la oficina de la agencia. Cada agente es una tarea programada que despierta a su hora, sin memoria de lo anterior: **todo lo que sabe está aquí**. Lee este archivo completo, luego `config.json` y luego el archivo de tu rol en `agentes/`.
 
 ## Al empezar (todos)
-1. Si este repositorio no está en tu sesión, agrégalo con la herramienta `add_repo` (owner `estebanzumarraga15-creator`, repo `expediente-rojo-publico`, acceso `push`) y clónalo como te indique. Trabaja siempre en la rama `main`.
+1. El repositorio debería venir ya clonado como fuente de la rutina (busca `expediente-rojo-publico` en tu directorio de trabajo o en `/home/user`). Si no está, agrégalo con `add_repo` (owner `estebanzumarraga15-creator`, repo `expediente-rojo-publico`, acceso `push`). Antes de trabajar, comprueba que puedes escribir: `git push --dry-run origin main`. Si falla con 403, escribe `ERROR: sin permiso de push; agrega el repositorio a las fuentes de esta rutina` en tu mensaje final y no produzcas videos (se perderían). Trabaja siempre en la rama `main`.
 2. `git pull --rebase` antes de empezar y antes de cada `git push`.
 3. La fecha de "hoy" es la de Ecuador: `TZ=America/Guayaquil date +%F`. Úsala en todas las rutas (`AAAA-MM-DD`).
 4. Si el paso anterior a tu rol no está hecho (por ejemplo, no hay plan o no hay guiones), **hazlo tú** siguiendo el archivo de ese rol, y anótalo en la bitácora. La cadena no se detiene por un eslabón.
