@@ -345,28 +345,31 @@ def heading(c, s, t, B, y=None, size=None, color=None, maxw=None):
 
 # ---------------------------------------------------------------- escenas
 def _title_block(c, lines, hi, x, y, size, maxw, B, align="c", tilt=-0.03):
-    """líneas grandes en mayúsculas; la línea `hi` va en caja de color"""
+    """líneas grandes en mayúsculas; la línea `hi` va en caja de color.
+    El espacio entre líneas depende del tamaño de ambas (cada línea se ajusta a su ancho)."""
+    lines = [ln.upper() for ln in lines]
+    sizes = [fit_size(c, ln, size, maxw, 1, min_size=40) for ln in lines]
     yy = y
     for i, ln in enumerate(lines):
-        ln = ln.upper()
-        sz = fit_size(c, ln, size, maxw, 1, min_size=40)
+        sz = sizes[i]
+        if i > 0:
+            prev = sizes[i - 1]
+            yy += prev * (0.32 if (i - 1) in hi else 0.22) + sz * (1.14 if i in hi else 0.98)
         if i in hi:
             w_ = width(c, ln, sz) + 60
             bx = x - w_ / 2 if align == "c" else x - 30
             c.save(); c.translate(bx + w_ / 2, yy - sz * 0.35); c.rotate(tilt)
             rrect(c, -w_ / 2, -sz * 0.72, w_, sz * 1.25, 18); c.set_source_rgb(*B["accent"]); c.fill()
             c.restore()
-            c.save(); c.translate(0, 0)
-            text(c, ln, x if align == "c" else x, yy, sz, WHITE, align)
-            c.restore()
-            yy += sz * 1.35
+            text(c, ln, x, yy, sz, WHITE, align)
         else:
             c.save()
             font(c, sz)
             text(c, ln, x + 4, yy + 5, sz, (0, 0, 0), align, a=0.5)
             text(c, ln, x, yy, sz, WHITE, align)
             c.restore()
-            yy += sz * 1.15
+    if lines:
+        yy += sizes[-1] * (1.35 if (len(lines) - 1) in hi else 1.15)
     return yy
 
 def sc_portada(c, t, d, sc, B):

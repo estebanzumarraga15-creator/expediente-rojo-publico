@@ -1,0 +1,126 @@
+{
+ "titulo_archivo": "El pueblo que quedo bajo el agua",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "etiqueta": "Caso real",
+   "titulo": [
+    "Un pueblo entero",
+    "desapareció",
+    "bajo el agua"
+   ],
+   "destacar": [
+    2
+   ],
+   "personaje": {
+    "tipo": "detective",
+    "animo": "sorprendido"
+   },
+   "dato": "ARGENTINA, 1985",
+   "voz": "Un pueblo entero desapareció bajo el agua… y un solo hombre se negó a irse."
+  },
+  {
+   "tipo": "expediente",
+   "titulo": "Villa Epecuén",
+   "voz": "Villa Epecuén era un pueblo balneario en Buenos Aires, Argentina, famoso por su lago de agua muy salada. Vivían cerca de mil quinientas personas.",
+   "campos": [
+    [
+     "Lugar",
+     "Buenos Aires, Argentina"
+    ],
+    [
+     "Era",
+     "Pueblo balneario"
+    ],
+    [
+     "Habitantes",
+     "Cerca de 1.500"
+    ],
+    [
+     "Fecha",
+     "10 de noviembre de 1985"
+    ]
+   ],
+   "codigo": "EXP-1985",
+   "sello": "DESAPARECIDO"
+  },
+  {
+   "tipo": "personaje",
+   "titulo": "La noche del 10 de noviembre",
+   "texto": "Tras años de lluvias, el terraplén que protegía al pueblo cedió.",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "preocupado"
+   },
+   "voz": "Tras años de lluvias, el diez de noviembre de mil novecientos ochenta y cinco cedió el terraplén que lo protegía. El agua del lago entró al pueblo."
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Bajo el agua",
+   "numero": "10 m",
+   "color": "acento",
+   "texto": "llegó a cubrir el agua en algunas zonas",
+   "fuente": "Unos 24 años sumergido",
+   "voz": "Todos tuvieron que irse. Con los años, el agua llegó a unos diez metros y el pueblo quedó oculto durante casi un cuarto de siglo."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "El regreso",
+   "eventos": [
+    {
+     "fecha": "2009",
+     "texto": "El agua baja y aparecen las ruinas."
+    },
+    {
+     "fecha": "Después",
+     "texto": "Pablo Novak vuelve a vivir allí, solo."
+    },
+    {
+     "fecha": "2024",
+     "texto": "Muere a los 93 años, el 22 de enero."
+    }
+   ],
+   "voz": "En dos mil nueve el agua bajó y aparecieron las ruinas. Pablo Novak volvió a vivir allí, solo, hasta morir a los noventa y tres años, en dos mil veinticuatro."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Tú te habrías quedado solo entre las ruinas de tu pueblo?",
+   "voz": "¿Tú te habrías quedado solo entre las ruinas de tu pueblo?",
+   "opciones": [
+    "Sí, es mi casa",
+    "No, me iba"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "Un pueblo fantasma",
+   "texto": "Hoy Epecuén es un pueblo deshabitado que recibe turistas.",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "pensando",
+    "lupa": false
+   },
+   "voz": "Hoy Epecuén es un pueblo fantasma que visitan turistas. Sígueme en Expediente Rojo para más casos así."
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "Un pueblo entero desapareció bajo el agua… y él se quedó",
+   "descripcion": "En 1985 el agua del lago cubrió Villa Epecuén (Argentina) y sus ~1.500 habitantes tuvieron que irse. Cuando el agua bajó en 2009, Pablo Novak volvió a vivir solo entre las ruinas hasta 2024.\n¿Tú te habrías quedado? 👇\n\nFuentes: Wikipedia (Villa Epecuén), Perfil, La Capital MdP.\n#shorts #misterio #epecuen #historiareal #expedienterojo",
+   "etiquetas": [
+    "villa epecuen",
+    "pueblo bajo el agua",
+    "pablo novak",
+    "pueblo fantasma",
+    "misterios",
+    "historia real",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "En 1985 un pueblo entero de Argentina quedó bajo el agua. 24 años después, las ruinas volvieron a salir… y un hombre regresó a vivir solo entre ellas.\n¿Tú te habrías quedado? 👇 #expedienterojo",
+  "comentario_fijado": "¿Conocías la historia de Epecuén? ¿Qué otro pueblo misterioso investigo? 🔎",
+  "hora": "Hoy 18 de diciembre (prueba)"
+ }
+}
