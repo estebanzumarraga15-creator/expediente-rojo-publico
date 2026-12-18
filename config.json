@@ -5,7 +5,7 @@
     "marca": "rolas_new",
     "blogId": "3160853",
     "modo": "automatico",
-    "redes_deseadas": ["youtube", "facebook", "tiktok", "instagram"]
+    "redes_deseadas": ["youtube", "facebook"]
   },
   "produccion": {
     "shorts_por_dia": 2,
