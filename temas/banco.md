@@ -12,7 +12,7 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - Cómo se hicieron conocidos los vapes (hecho)
 - ¿Por qué se dañan las baterías del iPhone? (hecho con la marca anterior; se puede rehacer como Expediente Rojo)
 - ¿Por qué el WiFi va lento en tu cuarto?
-- ¿Cómo sabe TikTok lo que te gusta?
+- ¿Cómo sabe TikTok lo que te gusta? (hecho 2026-12-19)
 - ¿Por qué los aviones no vuelan en línea recta? (hecho 2026-12-19)
 - ¿Qué pasaría si internet se apagara un día?
 - Serie "Por dentro de…": tu celular, un cajero automático, el microondas.

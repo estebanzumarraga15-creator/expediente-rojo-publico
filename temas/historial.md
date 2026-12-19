@@ -10,3 +10,5 @@ Una línea por pieza: `AAAA-MM-DD | id | tipo | tema`. El Planificador la comple
 2026-12-18 | esteban3 | misterio | La desaparición de Amelia Earhart
 2026-12-19 | short1 | misterio | El Mary Celeste: el barco fantasma (1872)
 2026-12-19 | short2 | curiosidad | Por qué los aviones no vuelan en línea recta
+2026-12-19 | short3 | misterio | Incidente del paso Diátlov (1959) — extra pedido por Esteban
+2026-12-19 | short4 | tecnología | Cómo sabe TikTok lo que te gusta — extra pedido por Esteban
