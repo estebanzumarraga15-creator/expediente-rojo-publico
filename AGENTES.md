@@ -49,3 +49,6 @@ Todos los videos usan la voz **"expediente"** (la que eligió Esteban: mezcla de
 
 ## Miniaturas (pedido de Esteban, 2026-12-19)
 Cada video lleva una **miniatura propia y muy diferente** a las anteriores: nada de repetir la portada con el muñeco/detective en todas. Cambia composición, colores, fondo y elemento central según el tema (cifra gigante, objeto del caso, sello, mapa, gráfico…). El detective puede salir en el video, pero no como protagonista fijo de la miniatura. Hazla aparte (por ejemplo, un script cairo) y súbela con `videoThumbnailUrl`. Ejemplo: `videos/2026-12-19/madoff_extra/miniatura_madoff_v2.jpg`.
+- **El primer cuadro del video ES la miniatura.** Por si YouTube no usa la miniatura personalizada (pasa en Shorts), el Productor pone la miniatura nueva como primer cuadro: después del render, la superpone durante los primeros 0,7 s sin tocar el audio:
+  `ffmpeg -i video.mp4 -i miniatura.jpg -filter_complex "[1:v]scale=W:H[m];[0:v][m]overlay=0:0:enable='lt(t,0.7)'" -c:a copy salida.mp4` (W:H = 1080:1920 en Shorts, 1920:1080 en largos).
+  Comprueba con ffmpeg que el cuadro 0 del .mp4 final es la miniatura y no la portada con el muñeco. Al programar, además de `videoThumbnailUrl`, deja `videoCoverMilliseconds: 0` como respaldo si Metricool rechaza la miniatura.
