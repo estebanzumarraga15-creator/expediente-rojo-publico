@@ -13,6 +13,8 @@ El usuario (Esteban, Ecuador) da un tema y recibe el **paquete completo** para p
 
 Esta skill trae un motor propio en `scripts/`: tú solo escribes un guion JSON y él hace la voz, las animaciones, la música, las miniaturas y el archivo de textos. No reescribas el motor para cada video.
 
+**Voz del canal:** el motor usa por defecto la voz oficial **"expediente"** (mezcla de Alex y Nicola, amigable y un poco chistosa, elegida por Esteban). No pongas `"voz"` ni `"velocidad"` en el guion, salvo que Esteban pida otra voz. Escribe la narración en ese tono: cercano, con alguna broma ligera, sin burlarse de las víctimas.
+
 ## 1. Canal y temas
 - **Un solo canal: Expediente Rojo** (`"marca": "expediente_rojo"`, que es la marca por defecto). Todos los videos van ahí.
 - El fuerte del canal son los misterios, tragedias, historia oscura y casos sin resolver, a veces en miniseries ("Parte 1 de 3"). Se mezclan **discretamente** otros temas (curiosidades, tecnología, historias de productos o marcas, "¿qué pasaría si…?") contados con el mismo tono de investigación ("el expediente de…"), para ver qué pega más.
