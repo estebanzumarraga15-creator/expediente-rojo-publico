@@ -309,7 +309,13 @@ def ob_ruta(c, t, el, B, a, k=1.0):
     c.set_source_rgba(*_rgb(el.get("color"), B["accent2"]), a); c.stroke(); c.set_dash([])
     c.arc(end[0], end[1], 16, 0, 6.283); c.set_source_rgba(*_rgb(el.get("color"), B["accent2"]), a); c.fill()
 
-OBJETOS = dict(avion=ob_avion, avion_arriba=ob_avion_arriba, punto=ob_punto, ondas=ob_ondas, satelite=ob_satelite,
+def ob_personaje(c, t, el, B, a):
+    """personaje del canal (detective, chispa, palito…): campos como en 'personaje' del motor"""
+    spec = {k: v for k, v in el.items() if k in ("tipo", "animo", "color", "lupa", "pose", "sudor", "vapor", "color_cuerpo", "nivel", "calor")}
+    spec.setdefault("tipo", "detective")
+    E.character(c, spec, 0, 0, 1.0, t, B, a=a)
+
+OBJETOS = dict(personaje=ob_personaje, avion=ob_avion, avion_arriba=ob_avion_arriba, punto=ob_punto, ondas=ob_ondas, satelite=ob_satelite,
                barco=ob_barco, sonar=ob_sonar, pieza=ob_pieza, signo=ob_signo, texto=ob_texto, etiqueta=ob_etiqueta,
                cita=ob_cita, calendario=ob_calendario, reloj=ob_reloj, ruta=ob_ruta)
 
@@ -399,7 +405,7 @@ def subtitles(c, t, sc, B):
         if cur < cnt + len(g): gi = i; break
         cnt += len(g)
     g = groups[gi]; base = cnt
-    sz = 64; y = sc.get("y_subtitulo", 360 if not E.HZ else 150)
+    sz = 64; y = sc.get("y_subtitulo", 360 if not E.HZ else 950)
     space = E.width(c, " ", sz)
     ws = [E.width(c, w, sz) for w in g]
     tw = sum(ws) + space * (len(g) - 1)
@@ -435,8 +441,18 @@ def sc_cine(c, t, d, sc, B):
         hi = sc.get("destacar", [len(lines) - 1])
         if sc.get("etiqueta"):
             et = sc["etiqueta"].upper(); tw = E.width(c, et, 34) + 60
-            E.rrect(c, E.W / 2 - tw / 2, 270, tw, 66, 33); c.set_source_rgb(*B["accent2"]); c.set_line_width(4); c.stroke()
-            E.text(c, et, E.W / 2, 316, 34, B["accent2"])
+            ex, ey = (110 + tw / 2, 200) if E.HZ else (E.W / 2, 270)
+            E.rrect(c, ex - tw / 2, ey, tw, 66, 33); c.set_source_rgb(*B["accent2"]); c.set_line_width(4); c.stroke()
+            E.text(c, et, ex, ey + 46, 34, B["accent2"])
+        if E.HZ:  # horizontal: título a la izquierda
+            _rad(c, 520, E.H / 2, 50, 900, [(0, (0, 0, 0), 0.6), (1, (0, 0, 0), 0)]); c.paint()
+            n = max(1, len(lines)); size = min(sc.get("tamano", 120), 640 / (n * 1.25))
+            E._title_block(c, lines, hi, 110, E.H / 2 - (n - 1) * size * 0.62 + size * 0.35, size, 980, B, align="l", tilt=-0.02)
+            if sc.get("dato"):
+                dt = sc["dato"]; sz = 52; tw = E.width(c, dt, sz) + 70
+                E.rrect(c, 110, E.H - 230, tw, sz + 44, (sz + 44) / 2); c.set_source_rgb(*B["accent2"]); c.fill()
+                E.text(c, dt, 110 + tw / 2, E.H - 230 + sz * 0.78 + 22, sz, (0.08, 0.06, 0.06))
+            finish(c, t); return
         E._title_block(c, lines, hi, E.W / 2, 480, sc.get("tamano", 112), 900, B)
         if sc.get("dato"):
             dt = sc["dato"]; sz = E.fit_size(c, dt, 60, 860, 1); tw = E.width(c, dt, sz) + 80

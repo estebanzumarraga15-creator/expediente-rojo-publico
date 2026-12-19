@@ -6,7 +6,7 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - Tesoros y misterios del Ecuador: el tesoro de los Llanganates y el Derrotero de Valverde; la Cueva de los Tayos.
 - Pueblos que desaparecieron: Yungay (Perú, 1970), Armero (Colombia, 1985), Villa Epecuén (Argentina).
 - Lugares abandonados: Fordlandia (Brasil), Prípiat y Chernóbil, isla de Hashima (Japón).
-- Casos sin resolver: vuelo MH370, incidente del paso Diatlov.
+- Casos sin resolver: vuelo MH370 (hecho 2026-12-19), incidente del paso Diatlov (hecho 2026-12-19).
 
 **Otros temas para mezclar**
 - Cómo se hicieron conocidos los vapes (hecho)

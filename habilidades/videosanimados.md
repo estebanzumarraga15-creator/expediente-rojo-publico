@@ -5,6 +5,8 @@ description: "Crear videos animados con voz en español para el canal Expediente
 
 # Videos animados con voz para Expediente Rojo
 
+> **Desde el 2026-12-19 todos los videos usan el estilo "cine"** (`"estilo": "cine"`, escenas `"tipo": "cine"`): ver la sección "Estilo cine" de `references/escenas.md` y el ejemplo `ejemplos/cine_mh370.json`. Las reglas de abajo sobre tipos de escena clásicos quedan solo como respaldo.
+
 El usuario (Esteban, Ecuador) da un tema y recibe el **paquete completo** para publicar, nunca solo el video:
 1. el .mp4 vertical con voz, música y animación;
 2. la miniatura para Shorts (vertical) y una horizontal;

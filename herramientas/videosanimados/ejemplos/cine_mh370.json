@@ -1,0 +1,495 @@
+{
+  "titulo_archivo": "El avion que desaparecio con 239 personas",
+  "marca": "expediente_rojo",
+  "formato": "short",
+  "estilo": "cine",
+  "escenas": [
+    {
+      "tipo": "cine",
+      "escenario": "cielo_noche",
+      "camara": "acercar",
+      "etiqueta": "Caso sin resolver",
+      "titulo": [
+        "239 personas",
+        "despegaron…",
+        "y nunca aterrizaron"
+      ],
+      "destacar": [
+        2
+      ],
+      "dato": "VUELO MH370 · 2014",
+      "elementos": [
+        {
+          "cosa": "avion",
+          "x": 540,
+          "y": 1180,
+          "escala": 0.85,
+          "anim": "cruzar",
+          "desde": [
+            380,
+            1200
+          ],
+          "hasta": [
+            700,
+            1160
+          ],
+          "suave": false,
+          "visible_desde_inicio": true
+        }
+      ],
+      "voz": "Doscientas treinta y nueve personas despegaron de noche… y nunca aterrizaron."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "cielo_noche",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "calendario",
+          "x": 540,
+          "y": 820,
+          "mes": "Marzo",
+          "dia": 8,
+          "anio": 2014,
+          "anim": "caer",
+          "en": 0.1,
+          "flotar": true
+        },
+        {
+          "cosa": "avion",
+          "escala": 0.55,
+          "anim": "cruzar",
+          "desde": [
+            -300,
+            1400
+          ],
+          "hasta": [
+            1350,
+            1250
+          ],
+          "en": 1.2
+        }
+      ],
+      "voz": "Ocho de marzo de dos mil catorce. El vuelo eme hache tres siete cero sale de Kuala Lumpur rumbo a Pekín.",
+      "subtitulo": "8 de marzo de 2014. El vuelo MH370 sale de Kuala Lumpur rumbo a Pekín."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "cabina",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "reloj",
+          "x": 540,
+          "y": 620,
+          "texto": "01:19",
+          "anim": "aparecer",
+          "en": 0.2
+        },
+        {
+          "cosa": "cita",
+          "x": 540,
+          "y": 1050,
+          "texto": "Buenas noches, Malaysian tres siete cero.",
+          "autor": "Última frase desde la cabina",
+          "anim": "subir",
+          "en": 2.2
+        }
+      ],
+      "voz": "A la una y diecinueve, el piloto se despide del control aéreo: buenas noches, Malaysian tres siete cero.",
+      "subtitulo": "A la 1:19, el piloto se despide del control aéreo: buenas noches, Malaysian tres siete cero."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "radar",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "punto",
+          "x": 690,
+          "y": 820,
+          "texto": "MH370",
+          "anim": "aparecer",
+          "fin": 2.0
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1560,
+          "texto": "SEÑAL PERDIDA · 01:21",
+          "color": "rojo",
+          "anim": "aparecer",
+          "en": 2.3,
+          "parpadear": true
+        }
+      ],
+      "voz": "Dos minutos después, el avión desaparece de las pantallas. Su transpondedor deja de transmitir."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "mapa",
+      "camara": "fija",
+      "tierras": [
+        [
+          [
+            380,
+            420
+          ],
+          [
+            520,
+            400
+          ],
+          [
+            560,
+            560
+          ],
+          [
+            620,
+            760
+          ],
+          [
+            640,
+            980
+          ],
+          [
+            600,
+            1180
+          ],
+          [
+            540,
+            1260
+          ],
+          [
+            470,
+            1200
+          ],
+          [
+            430,
+            1020
+          ],
+          [
+            400,
+            820
+          ],
+          [
+            360,
+            620
+          ]
+        ],
+        [
+          [
+            -60,
+            800
+          ],
+          [
+            120,
+            900
+          ],
+          [
+            300,
+            1120
+          ],
+          [
+            420,
+            1330
+          ],
+          [
+            460,
+            1480
+          ],
+          [
+            380,
+            1520
+          ],
+          [
+            200,
+            1360
+          ],
+          [
+            40,
+            1150
+          ],
+          [
+            -60,
+            1000
+          ]
+        ],
+        [
+          [
+            860,
+            1000
+          ],
+          [
+            1100,
+            980
+          ],
+          [
+            1100,
+            1400
+          ],
+          [
+            900,
+            1380
+          ],
+          [
+            820,
+            1200
+          ]
+        ]
+      ],
+      "elementos": [
+        {
+          "cosa": "punto",
+          "x": 500,
+          "y": 1110,
+          "texto": "Kuala Lumpur",
+          "color": "amarillo",
+          "anim": "aparecer"
+        },
+        {
+          "cosa": "ruta",
+          "puntos": [
+            [
+              500,
+              1110
+            ],
+            [
+              800,
+              680
+            ],
+            [
+              470,
+              860
+            ],
+            [
+              160,
+              700
+            ]
+          ],
+          "en": 0.4,
+          "dur_mov": 4.5
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1560,
+          "texto": "¡DIO MEDIA VUELTA!",
+          "anim": "aparecer",
+          "en": 2.6
+        }
+      ],
+      "voz": "Pero el radar militar lo ve dar media vuelta y cruzar otra vez sobre Malasia."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "espacio",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "satelite",
+          "x": 540,
+          "y": 720,
+          "anim": "aparecer",
+          "flotar": true
+        },
+        {
+          "cosa": "ondas",
+          "x": 540,
+          "y": 1480,
+          "giro": -90,
+          "en": 0.6,
+          "anim": "desvanecer"
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 1100,
+          "texto": "7 HORAS",
+          "tamano": 130,
+          "color": "amarillo",
+          "anim": "aparecer",
+          "en": 1.6
+        }
+      ],
+      "voz": "Un satélite sigue recibiendo sus señales casi siete horas más.",
+      "subtitulo": "Un satélite sigue recibiendo sus señales casi 7 horas más."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "oceano",
+      "camara": "alejar",
+      "elementos": [
+        {
+          "cosa": "avion",
+          "escala": 0.35,
+          "anim": "cruzar",
+          "desde": [
+            1250,
+            700
+          ],
+          "hasta": [
+            -250,
+            900
+          ],
+          "voltear": true
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1450,
+          "texto": "SUR DEL OCÉANO ÍNDICO",
+          "anim": "subir",
+          "en": 1.8
+        }
+      ],
+      "voz": "Esas señales apuntan al sur del océano Índico, uno de los lugares más remotos del planeta."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "playa",
+      "camara": "acercar",
+      "foco": [
+        540,
+        1350
+      ],
+      "elementos": [
+        {
+          "cosa": "pieza",
+          "x": 540,
+          "y": 1380,
+          "escala": 1.1,
+          "anim": "caer",
+          "en": 0.3
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 640,
+          "texto": "ISLA REUNIÓN · 2015",
+          "anim": "aparecer",
+          "en": 1.0
+        }
+      ],
+      "voz": "En dos mil quince, el mar deja en una playa de la isla Reunión un pedazo de su ala.",
+      "subtitulo": "En 2015, el mar deja en una playa de la isla Reunión un pedazo de su ala."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "oceano",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "sonar",
+          "x": 540,
+          "y": 1030,
+          "alto": 560,
+          "en": 0.4,
+          "anim": "desvanecer"
+        },
+        {
+          "cosa": "barco",
+          "x": 540,
+          "y": 990,
+          "escala": 0.8,
+          "anim": "cruzar",
+          "desde": [
+            420,
+            990
+          ],
+          "hasta": [
+            660,
+            990
+          ]
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 640,
+          "texto": "120.000 km²",
+          "tamano": 120,
+          "anim": "aparecer",
+          "en": 1.2
+        }
+      ],
+      "voz": "Barcos con sonar revisaron ciento veinte mil kilómetros cuadrados de fondo marino. Nada.",
+      "subtitulo": "Barcos con sonar revisaron 120.000 kilómetros cuadrados de fondo marino. Nada."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "oceano",
+      "camara": "alejar",
+      "elementos": [
+        {
+          "cosa": "signo",
+          "x": 540,
+          "y": 900,
+          "anim": "aparecer",
+          "en": 0.3
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1450,
+          "texto": "ENERO 2026: SIN RASTRO",
+          "color": "rojo",
+          "anim": "subir",
+          "en": 1.2
+        }
+      ],
+      "voz": "La última búsqueda terminó en enero de dos mil veintiséis… y tampoco lo encontró.",
+      "subtitulo": "La última búsqueda terminó en enero de 2026… y tampoco lo encontró."
+    },
+    {
+      "tipo": "cine",
+      "escenario": "cielo_noche",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 900,
+          "texto": "¿Qué crees",
+          "tamano": 110,
+          "anim": "aparecer",
+          "en": 0.1
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 1030,
+          "texto": "que pasó?",
+          "tamano": 110,
+          "color": "amarillo",
+          "anim": "aparecer",
+          "en": 0.4
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1380,
+          "texto": "Sígueme en EXPEDIENTE ROJO",
+          "anim": "subir",
+          "en": 1.2
+        }
+      ],
+      "voz": "¿Tú qué crees que le pasó? Te leo en los comentarios."
+    }
+  ],
+  "publicacion": {
+    "youtube": {
+      "titulo": "239 personas despegaron y nunca aterrizaron: el MH370",
+      "descripcion": "El 8 de marzo de 2014, el vuelo MH370 de Malaysia Airlines desapareció con 239 personas a bordo. Dio media vuelta, voló casi 7 horas más y nunca fue encontrado. La última búsqueda terminó en enero de 2026 sin rastro. ¿Qué crees que pasó? 👇\nFuentes: informes oficiales del caso, NPR, PBS (2026).\n#shorts #misterio #mh370 #casossinresolver #expedienterojo",
+      "etiquetas": [
+        "mh370",
+        "vuelo mh370",
+        "malaysia airlines",
+        "avion desaparecido",
+        "casos sin resolver",
+        "misterios sin resolver",
+        "expediente rojo"
+      ]
+    },
+    "comentario_fijado": "¿Piloto, falla técnica o algo más? 🔎 Dime qué otro caso abro.",
+    "hora": "Prueba del estilo nuevo (no programado)"
+  }
+}

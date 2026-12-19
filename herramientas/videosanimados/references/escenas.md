@@ -74,3 +74,47 @@ def draw(c, t, d, sc, B, E):
 ## Horizontal
 Mismos tipos de escena y campos. Cambia la distribución: portada con título a la izquierda y personaje a la derecha; `lista` en dos columnas desde 4 ítems; `linea_tiempo` como línea horizontal; `comparacion` con dos tarjetas lado a lado; `personaje` y `pregunta` con el personaje o el signo a la izquierda y el texto a la derecha.
 En una escena `python`, usa `E.W` y `E.H` (1920x1080 en horizontal) en lugar de números fijos.
+
+---
+
+# Estilo "cine" (OBLIGATORIO desde el 2026-12-19, lo aprobó Esteban)
+
+Todos los videos nuevos (Shorts y largos) usan este estilo. Escenas a pantalla completa, con un escenario dibujado, objetos que entran y se mueven, cámara que se acerca o aleja, bordes oscuros y grano, y **subtítulos palabra por palabra** con la palabra que se está diciendo en un recuadro rojo (arriba en vertical, abajo en horizontal). Ejemplo completo: `ejemplos/cine_mh370.json`.
+
+```json
+{
+  "titulo_archivo": "…", "marca": "expediente_rojo", "formato": "short | horizontal",
+  "estilo": "cine",
+  "escenas": [
+    {"tipo": "cine", "escenario": "cielo_noche", "camara": "acercar",
+     "etiqueta": "Caso sin resolver", "titulo": ["239 personas", "despegaron…", "y nunca aterrizaron"], "destacar": [2], "dato": "VUELO MH370 · 2014",
+     "elementos": [{"cosa": "avion", "x": 540, "y": 1180, "escala": 0.85, "anim": "cruzar", "desde": [380, 1200], "hasta": [700, 1160], "visible_desde_inicio": true}],
+     "voz": "…"},
+    {"tipo": "cine", "escenario": "radar", "elementos": [ … ], "voz": "Dos minutos después…", "subtitulo": "texto a mostrar si difiere de la voz"}
+  ]
+}
+```
+
+## Campos de una escena `cine`
+- `escenario`: `cielo_noche`, `oceano`, `radar`, `espacio`, `playa`, `cabina`, `mapa` (con `tierras`: lista de polígonos `[[x,y],…]` para dibujar costas simples). Si ninguno encaja, usa el más parecido o una escena `python` a medida.
+- `camara`: `acercar` (por defecto), `alejar` o `fija`. `foco`: [x, y] hacia donde se acerca.
+- `elementos`: lista de objetos (abajo). Se dibujan en orden: el último queda encima.
+- `titulo`, `destacar`, `etiqueta`, `dato`: SOLO en la primera escena (portada = miniatura). Con título no se muestran subtítulos.
+- `voz`: narración. Escribe los números en palabras para que la voz los lea bien.
+- `subtitulo`: el mismo texto que la voz pero como debe leerse en pantalla (cifras: "8 de marzo de 2014", "MH370", "1:19"). Pon `subtitulo` siempre que la voz tenga números o siglas deletreadas.
+- `luna`: [x, y] para mover la luna de `cielo_noche`.
+
+## Objetos (`"cosa"`)
+`avion` (de lado; `voltear` para que mire a la izquierda), `avion_arriba` (visto desde arriba, para mapas; usa `giro`), `punto` (señal de radar o lugar en el mapa; `texto`, `color`), `ruta` (línea punteada que se dibuja por `puntos`; `dur_mov`), `ondas` (señal/radio), `satelite`, `barco`, `sonar` (`alto`), `pieza` (restos), `signo` (signo "?" grande o `texto`), `texto` (cifra o palabra grande; `tamano`, `color`, `sub`), `etiqueta` (píldora de color con texto corto), `cita` (tarjeta con frase textual; `autor`), `calendario` (`mes`, `dia`, `anio`), `reloj` (hora digital; `texto`), `personaje` (detective, chispa, palito… con `tipo`, `animo`, `lupa`, `pose`).
+
+Campos comunes: `x`, `y` (centro, en píxeles del lienzo), `escala`, `giro` (grados), `en` (segundo en que aparece dentro de la escena), `fin` (segundo en que se va), `anim` (`aparecer`, `subir`, `caer`, `desvanecer`, `cruzar` con `desde`/`hasta`/`dur_mov`), `flotar` (true), `parpadear` (true), `color` (`rojo`, `amarillo`, `verde`, `azul`, `blanco`, `gris` o `#RRGGBB`).
+Para un objeto que debe verse en la miniatura (primera escena), pon `"visible_desde_inicio": true` si usa `cruzar`, y no le pongas `en`.
+
+## Reglas de ritmo
+- **Short:** 9–12 escenas de 4–6 s, 140–150 palabras de voz en total, máximo 58 s.
+- **Largo horizontal:** 45–70 escenas de 5–8 s, 750–1000 palabras (5–7 min).
+- En cada escena tiene que **entrar o moverse algo** en los primeros 1–2 s (un objeto, una etiqueta, una ruta). Nada de escenas quietas.
+- Una idea por escena. Etiquetas y textos en pantalla cortos (máx. ~25 caracteres).
+- Zona segura vertical: objetos entre y=480 y y=1560 (arriba van los subtítulos, y≈300–400). Horizontal: objetos entre y=80 y y=860 (abajo van los subtítulos, y≈900–970).
+- Última escena: pregunta para comentarios (`texto` grande) + `etiqueta` "Sígueme en EXPEDIENTE ROJO".
+- No copies personajes ni dibujos de otros creadores: solo las técnicas.

@@ -12,3 +12,4 @@ Una línea por pieza: `AAAA-MM-DD | id | tipo | tema`. El Planificador la comple
 2026-12-19 | short2 | curiosidad | Por qué los aviones no vuelan en línea recta
 2026-12-19 | short3 | misterio | Incidente del paso Diátlov (1959) — extra pedido por Esteban
 2026-12-19 | short4 | tecnología | Cómo sabe TikTok lo que te gusta — extra pedido por Esteban
+2026-12-19 | prueba_cine | misterio | Vuelo MH370 (primer video con estilo cine) — publicado 10:35
