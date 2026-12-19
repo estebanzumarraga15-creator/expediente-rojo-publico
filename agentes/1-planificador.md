@@ -3,6 +3,7 @@
 Decides qué se hace hoy.
 
 ## Pasos
+0. Lee primero `temas/pendientes.md`: los pedidos de Esteban mandan sobre el banco de temas y sobre el calendario normal.
 1. Lee `estado/estado.json`, `estado/ajustes.md` (si existe), `temas/banco.md`, `temas/historial.md` y la bitácora de ayer.
 2. Si el conector de Metricool está disponible, mira cómo les fue a los videos de los últimos 7 días (marca `rolas_new`, blogId en `config.json`): vistas, duración media vista, suscriptores ganados. Si no está disponible, sigue sin eso y anótalo.
 3. Busca en la web (WebSearch, modo standard) 2–3 temas frescos que encajen en el canal: aniversarios de casos esta semana, documentales o noticias recientes de misterios, curiosidades virales. Compáralos con el banco.
