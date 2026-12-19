@@ -30,7 +30,7 @@ def plan(spec, out):
     cache_p = os.path.join(out, "voz", "cache.json")
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
     for i, sc in enumerate(spec["escenas"]):
-        lead = 0.35 if i == 0 else 0.25
+        lead = 0.35 if i == 0 else (0.1 if spec.get("estilo") == "cine" else 0.25)
         tail = 1.5 if i == n - 1 else 0.6
         if sc.get("voz"):
             wav = os.path.join(out, "voz", f"v{i}.wav")
@@ -40,6 +40,8 @@ def plan(spec, out):
             else:
                 vd = audio.tts(sc["voz"], wav, voice, speed)
                 cache[str(i)] = {"key": key, "dur": vd}
+            sc["_vlead"], sc["_vdur"] = lead, vd  # para los subtítulos palabra por palabra
+            if spec.get("estilo") == "cine": tail = 1.2 if i == n - 1 else 0.25
             d = max(sc.get("duracion_min", 0), lead + vd + tail)
             vfiles.append((wav, lead))
         else:

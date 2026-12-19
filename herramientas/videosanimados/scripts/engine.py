@@ -630,13 +630,23 @@ def frame(spec, durs, idx, t, thumb=False):
     d = durs[idx]; total = sum(durs); start = sum(durs[:idx])
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(surf)
-    chrome(c, B, start + t, total, bar=not thumb)
+    cine_ = spec.get("estilo") == "cine"
+    if cine_:
+        c.set_source_rgb(0, 0, 0); c.paint()
+    else:
+        chrome(c, B, start + t, total, bar=not thumb)
     c.push_group()
     (SCENES_H if HZ else SCENES)[sc["tipo"]](c, t, d, sc, B)
+    if cine_:
+        import cine
+        cine.chrome_cine(c, B, start + t, total, bar=not thumb)
+        if not thumb and not sc.get("titulo") and spec.get("subtitulos", True):
+            cine.subtitles(c, t, sc, B)
     c.pop_group_to_source()
     last = idx == len(durs) - 1
     fin = (min(1, (d - t) / 0.6) if last else min(1, (d - t) / 0.25))
-    fade = (1 if idx == 0 else min(1, t / 0.25)) * (1 if thumb else fin)
+    fade = (1 if idx == 0 else min(1, t / (0.12 if cine_ else 0.25))) * (1 if thumb else fin)
+    if cine_ and not last: fade = (1 if idx == 0 else min(1, t / 0.12))
     c.paint_with_alpha(clamp(fade))
     return surf
 
@@ -970,3 +980,7 @@ def sc_cierre_h(c, t, d, sc, B):
 SCENES_H = dict(portada=sc_portada_h, gancho=sc_gancho_h, dato=sc_dato_h, barras=sc_barras_h, lista=sc_lista_h,
                 comparacion=sc_comparacion_h, personaje=sc_personaje_h, linea_tiempo=sc_linea_tiempo_h,
                 expediente=sc_expediente_h, pregunta=sc_pregunta_h, cierre=sc_cierre_h, python=sc_python)
+
+# estilo "cine" (escenas a pantalla completa): ver cine.py
+from cine import sc_cine as _sc_cine  # noqa: E402
+SCENES["cine"] = _sc_cine; SCENES_H["cine"] = _sc_cine
