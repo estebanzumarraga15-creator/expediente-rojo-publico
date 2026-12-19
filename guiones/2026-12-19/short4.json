@@ -1,0 +1,104 @@
+{
+  "titulo_archivo": "Como sabe TikTok lo que te gusta",
+  "marca": "expediente_rojo",
+  "formato": "short",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Expediente tech",
+      "titulo": [
+        "TikTok te conoce",
+        "mejor que",
+        "tu mamá"
+      ],
+      "destacar": [
+        2
+      ],
+      "personaje": {
+        "tipo": "dispositivo",
+        "animo": "feliz",
+        "color_cuerpo": "#222222"
+      },
+      "dato": "¿CÓMO LO HACE?",
+      "voz": "¿Alguna vez sentiste que TikTok te conoce mejor que tu mamá? No es magia. Abramos el expediente."
+    },
+    {
+      "tipo": "gancho",
+      "texto": [
+        "No necesita",
+        "que le des like."
+      ],
+      "destacado": "Le basta con que mires.",
+      "personaje": {
+        "tipo": "chispa",
+        "animo": "sorprendido"
+      },
+      "voz": "Ni siquiera necesita tus likes. Le basta con ver cuánto tiempo te quedas mirando cada video, y cuál pasas de largo en un segundo."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que más pesa",
+      "icono": "numero",
+      "items": [
+        "Videos que terminas o repites",
+        "Likes, compartidos y comentarios",
+        "Cuentas que sigues",
+        "Textos, sonidos y hashtags"
+      ],
+      "voz": "TikTok explica que lo que más pesa es lo que haces: los videos que terminas, los que compartes, comentas o sigues. Después mira los textos, sonidos y hashtags de cada video."
+    },
+    {
+      "tipo": "personaje",
+      "titulo": "Dato curioso",
+      "texto": "¡Los seguidores no son lo que decide si un video sale en Para ti!",
+      "personaje": {
+        "tipo": "detective",
+        "animo": "sorprendido"
+      },
+      "voz": "Y lo más curioso: según la propia TikTok, tener muchos seguidores no es un factor directo. Tampoco que tus videos anteriores hayan pegado. Un video nuevo de una cuenta chiquita también puede explotar."
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Señal fuerte vs. débil",
+      "izq": {
+        "etiqueta": "Fuerte",
+        "texto": "Ver un video largo completo",
+        "color": "verde"
+      },
+      "der": {
+        "etiqueta": "Débil",
+        "texto": "Tu idioma o tu tipo de celular",
+        "color": "gris"
+      },
+      "voz": "Ver un video largo hasta el final cuenta muchísimo. En cambio, tu idioma, tu país o el modelo de tu celular pesan muy poco."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Tú lo entrenas",
+      "pill": "¿Tu Para ti te atina?",
+      "personaje": {
+        "tipo": "chispa",
+        "animo": "feliz"
+      },
+      "voz": "O sea, tú lo entrenas sin darte cuenta. ¿Tu Para ti te atina? Cuéntame, y sigue Expediente Rojo."
+    }
+  ],
+  "publicacion": {
+    "youtube": {
+      "titulo": "¿Cómo sabe TikTok lo que te gusta?",
+      "descripcion": "TikTok no necesita tus likes para conocerte: lo que más pesa es lo que terminas de ver, compartes y comentas. Y según la propia TikTok, los seguidores no son un factor directo. ¿Tu Para ti te atina? 👇\nFuente: TikTok Newsroom, \"How TikTok recommends videos #ForYou\".\n#shorts #tiktok #algoritmo #tecnologia #expedienterojo",
+      "etiquetas": [
+        "algoritmo de tiktok",
+        "como funciona tiktok",
+        "para ti",
+        "tecnologia",
+        "curiosidades",
+        "redes sociales",
+        "expediente rojo"
+      ]
+    },
+    "facebook": "¿Sientes que TikTok te lee la mente? No es magia: lo que más le importa es cuánto tiempo te quedas mirando un video, más que tus likes. Y los seguidores ni siquiera son un factor directo.\n¿Tu Para ti te atina o no? 👇 #expedienterojo",
+    "comentario_fijado": "¿Qué te sale más en tu Para ti? 👀 Dime qué otra app abro en el expediente.",
+    "hora": "Sábado 19 de diciembre de 2026 a las 19:00 (hora de Ecuador)"
+  }
+}

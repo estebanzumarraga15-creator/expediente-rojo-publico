@@ -1,0 +1,115 @@
+{
+  "titulo_archivo": "Nueve excursionistas huyeron de su carpa en la noche",
+  "marca": "expediente_rojo",
+  "formato": "short",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Caso real",
+      "titulo": [
+        "Rajaron la carpa",
+        "desde adentro…",
+        "y huyeron en medias"
+      ],
+      "destacar": [
+        2
+      ],
+      "personaje": {
+        "tipo": "detective",
+        "animo": "preocupado"
+      },
+      "dato": "MONTES URALES, 1959",
+      "voz": "Nueve excursionistas rompen su carpa desde adentro… y salen corriendo a la nieve, casi sin ropa."
+    },
+    {
+      "tipo": "expediente",
+      "titulo": "Incidente del paso Diátlov",
+      "codigo": "ER-1959-02",
+      "campos": [
+        [
+          "Lugar",
+          "Kholat Syakhl, Urales"
+        ],
+        [
+          "Fecha",
+          "1-2 de febrero de 1959"
+        ],
+        [
+          "Víctimas",
+          "9 excursionistas"
+        ],
+        [
+          "Grupo",
+          "Liderado por Ígor Diátlov"
+        ]
+      ],
+      "sello": "SIN RESOLVER",
+      "voz": "Febrero de mil novecientos cincuenta y nueve. Un grupo de estudiantes, guiado por Ígor Diátlov, acampa en la ladera de una montaña que los mansi llaman la montaña muerta. Sí, así se llama."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que hallaron los rescatistas",
+      "icono": "x",
+      "items": [
+        "Carpa cortada por dentro",
+        "Cuerpos en medias y ropa interior",
+        "Unos 25 °C bajo cero",
+        "3 con golpes muy fuertes"
+      ],
+      "voz": "Veintiséis días después, los rescatistas encuentran la carpa cortada por dentro. Algunos cuerpos estaban en medias, a veinticinco grados bajo cero. Seis murieron de frío. Tres tenían golpes tan fuertes como los de un choque de auto."
+    },
+    {
+      "tipo": "comparacion",
+      "titulo": "Las teorías",
+      "izq": {
+        "etiqueta": "Internet",
+        "texto": "Ovnis, yeti o pruebas militares",
+        "color": "rojo"
+      },
+      "der": {
+        "etiqueta": "Fiscalía rusa",
+        "texto": "Un alud de nieve",
+        "color": "verde"
+      },
+      "voz": "Internet habló de ovnis, del yeti y hasta de pruebas militares. Pero en dos mil veinte, la fiscalía rusa concluyó otra cosa: un alud."
+    },
+    {
+      "tipo": "dato",
+      "titulo": "Lo que dice la ciencia",
+      "numero": "2021",
+      "color": "acento",
+      "texto": "un estudio suizo mostró que un alud de placa podía causar esos golpes",
+      "fuente": "Gaume y Puzrin, Communications Earth & Environment",
+      "voz": "Y en dos mil veintiuno, científicos suizos mostraron con simulaciones que un bloque de nieve pudo causar esas heridas."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "¿Caso cerrado?",
+      "pill": "¿Te convence el alud?",
+      "personaje": {
+        "tipo": "detective",
+        "animo": "sorprendido",
+        "lupa": false
+      },
+      "voz": "Aun así, mucha gente no se lo cree. ¿Te convence lo del alud? Te leo en los comentarios, y sigue Expediente Rojo."
+    }
+  ],
+  "publicacion": {
+    "youtube": {
+      "titulo": "Huyeron de su carpa en medias: el paso Diátlov",
+      "descripcion": "En febrero de 1959, nueve excursionistas cortaron su carpa desde adentro y huyeron a la nieve en los Urales. Ninguno sobrevivió. En 2020 la fiscalía rusa concluyó que fue un alud, y un estudio de 2021 lo respaldó. ¿Te convence? 👇\nFuentes: Live Science, National Geographic, Communications Earth & Environment (2021).\n#shorts #misterio #pasodiatlov #casosreales #expedienterojo",
+      "etiquetas": [
+        "paso diatlov",
+        "dyatlov pass",
+        "misterios sin resolver",
+        "casos reales",
+        "historia real",
+        "montes urales",
+        "expediente rojo"
+      ]
+    },
+    "facebook": "Nueve excursionistas rompieron su carpa desde adentro y salieron corriendo a la nieve, casi sin ropa, a 25 grados bajo cero. Durante 60 años se habló de ovnis y experimentos secretos… hasta que llegó otra explicación.\n¿Te convence lo del alud? 👇 #expedienterojo",
+    "comentario_fijado": "¿Alud, militares o algo más raro? 🔎 Dime qué otro caso sin resolver abro.",
+    "hora": "Sábado 19 de diciembre de 2026 a las 14:00 (hora de Ecuador)"
+  }
+}
