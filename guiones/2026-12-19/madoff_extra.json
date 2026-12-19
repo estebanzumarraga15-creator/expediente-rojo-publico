@@ -1,0 +1,323 @@
+{
+ "titulo_archivo": "Madoff el fraude mas grande de Wall Street",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "etiqueta": "Historia real",
+   "titulo": [
+    "Le confiaron",
+    "su dinero…",
+    "y se lo robó todo"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "65.000 MILLONES DE DÓLARES",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "tipo": "detective",
+     "animo": "sorprendido",
+     "lupa": true,
+     "x": 540,
+     "y": 1130,
+     "escala": 0.85,
+     "anim": "fija",
+     "flotar": true
+    }
+   ],
+   "voz": "Miles de personas le confiaron todos sus ahorros… y él se los robó durante décadas."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "tipo": "palito",
+     "pose": "brazos_arriba",
+     "animo": "feliz",
+     "x": 540,
+     "y": 1040,
+     "escala": 1.0,
+     "anim": "subir",
+     "en": 0.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 640,
+     "texto": "BERNIE MADOFF",
+     "anim": "caer",
+     "en": 0.4
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1520,
+     "texto": "EXPRESIDENTE DEL NASDAQ",
+     "color": "amarillo",
+     "anim": "subir",
+     "en": 1.6
+    }
+   ],
+   "voz": "Bernie Madoff era una estrella de Wall Street. Hasta había presidido el Nasdaq.",
+   "subtitulo": "Bernie Madoff era una estrella de Wall Street. Hasta había presidido el NASDAQ."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 850,
+     "texto": "+1% AL MES",
+     "tamano": 140,
+     "color": "verde",
+     "anim": "caer",
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1050,
+     "texto": "pasara lo que pasara",
+     "tamano": 64,
+     "anim": "aparecer",
+     "en": 1.4
+    },
+    {
+     "cosa": "personaje",
+     "tipo": "chispa",
+     "animo": "feliz",
+     "x": 540,
+     "y": 1380,
+     "escala": 0.6,
+     "anim": "subir",
+     "en": 2.0,
+     "flotar": true
+    }
+   ],
+   "voz": "Su secreto: ganancias de casi uno por ciento al mes, sin falta, aunque la bolsa se hundiera.",
+   "subtitulo": "Su secreto: ganancias de casi 1% al mes, sin falta, aunque la bolsa se hundiera."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "radar",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 540,
+     "y": 880,
+     "anim": "aparecer",
+     "en": 0.2,
+     "parpadear": true
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "ESQUEMA PONZI",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 1.2
+    }
+   ],
+   "voz": "Demasiado perfecto, ¿no? Es que no invertía nada. Pagaba a los viejos clientes con la plata de los nuevos."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cabina",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "tipo": "detective",
+     "animo": "enojado",
+     "lupa": true,
+     "x": 540,
+     "y": 1150,
+     "escala": 0.85,
+     "anim": "subir",
+     "en": 0.1
+    },
+    {
+     "cosa": "cita",
+     "x": 540,
+     "y": 700,
+     "texto": "Esto es un fraude.",
+     "autor": "Harry Markopolos a la SEC",
+     "anim": "caer",
+     "en": 0.8
+    }
+   ],
+   "voz": "Un analista, Harry Markopolos, avisó a las autoridades desde el año dos mil. Nadie le hizo caso.",
+   "subtitulo": "Un analista, Harry Markopolos, avisó a las autoridades desde el año 2000. Nadie le hizo caso."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 800,
+     "mes": "Diciembre",
+     "dia": 11,
+     "anio": 2008,
+     "anim": "caer",
+     "en": 0.1,
+     "flotar": true
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1350,
+     "texto": "LO DELATARON SUS HIJOS",
+     "color": "amarillo",
+     "anim": "subir",
+     "en": 1.8
+    }
+   ],
+   "voz": "Con la crisis de dos mil ocho, los clientes pidieron su dinero… y no había. Sus propios hijos lo denunciaron.",
+   "subtitulo": "Con la crisis de 2008, los clientes pidieron su dinero… y no había. Sus propios hijos lo denunciaron."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 860,
+     "texto": "65.000",
+     "tamano": 170,
+     "color": "rojo",
+     "anim": "caer",
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1020,
+     "texto": "millones en papel",
+     "tamano": 64,
+     "anim": "aparecer",
+     "en": 1.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1350,
+     "texto": "MILES DE VÍCTIMAS",
+     "anim": "subir",
+     "en": 1.8
+    }
+   ],
+   "voz": "Las cuentas falsas sumaban sesenta y cinco mil millones de dólares. El fraude más grande de la historia.",
+   "subtitulo": "Las cuentas falsas sumaban 65.000 millones de dólares. El fraude más grande de la historia."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cabina",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "tipo": "palito",
+     "pose": "normal",
+     "animo": "preocupado",
+     "x": 540,
+     "y": 1110,
+     "escala": 1.0,
+     "anim": "caer",
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 720,
+     "texto": "150 AÑOS",
+     "tamano": 150,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 1.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1560,
+     "texto": "MURIÓ PRESO · 2021",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 2.4
+    }
+   ],
+   "voz": "En dos mil nueve lo condenaron a ciento cincuenta años de cárcel. Murió preso en dos mil veintiuno.",
+   "subtitulo": "En 2009 lo condenaron a 150 años de cárcel. Murió preso en 2021."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 880,
+     "texto": "¿Tú habrías",
+     "tamano": 105,
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1010,
+     "texto": "caído?",
+     "tamano": 105,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.4
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1380,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.2
+    }
+   ],
+   "voz": "Y tú, ¿le habrías dado tu plata? Te leo en los comentarios."
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "Le confiaron su dinero… y se lo robó todo: Madoff",
+   "descripcion": "Bernie Madoff era una estrella de Wall Street, pero durante décadas pagó a sus clientes con el dinero de los nuevos. En 2008 todo se vino abajo: 65.000 millones en cuentas falsas y una condena de 150 años. ¿Tú habrías caído? 👇\nFuentes: Departamento de Justicia de EE. UU., SEC, BBC.\n#shorts #expedienterojo #wallstreet #madoff #historiasreales",
+   "etiquetas": [
+    "bernie madoff",
+    "wall street",
+    "esquema ponzi",
+    "fraude",
+    "estafa",
+    "historias reales",
+    "expediente rojo"
+   ]
+  },
+  "comentario_fijado": "¿Qué otra gran estafa quieres que abra en el expediente? 🔎",
+  "hora": "Sábado 19 de diciembre, apenas esté listo"
+ }
+}
