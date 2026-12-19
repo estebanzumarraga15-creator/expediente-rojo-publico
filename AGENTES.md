@@ -46,3 +46,6 @@ Desde el 2026-12-19 todos los videos usan el **estilo "cine"** (`"estilo": "cine
 
 ## Voz del canal
 Todos los videos usan la voz **"expediente"** (la que eligió Esteban: mezcla de Alex y Nicola, amigable y un poco chistosa). El motor la usa por defecto: **no pongas `"voz"` ni `"velocidad"` en los guiones**. Escribe la narración con ese tono: cercano, con alguna broma ligera, sin burlarse de las víctimas.
+
+## Miniaturas (pedido de Esteban, 2026-12-19)
+Cada video lleva una **miniatura propia y muy diferente** a las anteriores: nada de repetir la portada con el muñeco/detective en todas. Cambia composición, colores, fondo y elemento central según el tema (cifra gigante, objeto del caso, sello, mapa, gráfico…). El detective puede salir en el video, pero no como protagonista fijo de la miniatura. Hazla aparte (por ejemplo, un script cairo) y súbela con `videoThumbnailUrl`. Ejemplo: `videos/2026-12-19/madoff_extra/miniatura_madoff_v2.jpg`.
