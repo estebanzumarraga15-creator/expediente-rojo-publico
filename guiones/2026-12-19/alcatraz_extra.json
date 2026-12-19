@@ -1,0 +1,455 @@
+{
+ "titulo_archivo": "Escaparon de Alcatraz con cucharas",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "isla",
+   "voz": "Tres presos escaparon de la cárcel más segura de Estados Unidos… con cucharas.",
+   "elementos": [
+    {
+     "cosa": "cuchara",
+     "x": 540,
+     "y": 1170,
+     "escala": 0.95,
+     "giro": 28,
+     "anim": "cruzar",
+     "desde": [
+      540,
+      1170
+     ],
+     "hasta": [
+      540,
+      1170
+     ],
+     "visible_desde_inicio": true,
+     "flotar": true
+    }
+   ],
+   "camara": "acercar",
+   "etiqueta": "Fuga real",
+   "titulo": [
+    "Escaparon de",
+    "Alcatraz…",
+    "con cucharas"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "JUNIO 1962 · CASO ABIERTO"
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "isla",
+   "voz": "Alcatraz: una isla de agua helada en la bahía de San Francisco.",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 640,
+     "texto": "LA ROCA",
+     "tamano": 130,
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1480,
+     "texto": "AGUA A 12 °C",
+     "color": "azul",
+     "anim": "subir",
+     "en": 1.2
+    }
+   ],
+   "camara": "acercar",
+   "foco": [
+    540,
+    1000
+   ]
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "Frank Morris y los hermanos Anglin tenían celdas vecinas… y un plan.",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 620,
+     "texto": "FRANK MORRIS",
+     "anim": "aparecer",
+     "en": 0.15
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 760,
+     "texto": "JOHN ANGLIN",
+     "anim": "aparecer",
+     "en": 0.8
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 900,
+     "texto": "CLARENCE ANGLIN",
+     "anim": "aparecer",
+     "en": 1.4
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1100,
+     "texto": "UN PLAN",
+     "tamano": 70,
+     "anim": "aparecer",
+     "en": 3.0
+    }
+   ],
+   "camara": "acercar"
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "Durante meses rasparon el cemento de la rejilla con cucharas afiladas. Sí, cucharas.",
+   "elementos": [
+    {
+     "cosa": "cuchara",
+     "x": 700,
+     "y": 1080,
+     "escala": 0.75,
+     "giro": -25,
+     "anim": "caer",
+     "en": 0.1,
+     "raspar": true
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 620,
+     "texto": "CUCHARAS AFILADAS",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 1.3
+    }
+   ],
+   "camara": "acercar",
+   "foco": [
+    760,
+    1250
+   ]
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "En sus camas dejaron cabezas falsas con pelo de verdad.",
+   "elementos": [
+    {
+     "cosa": "cabeza",
+     "x": 360,
+     "y": 1320,
+     "anim": "aparecer",
+     "en": 0.15,
+     "zzz": true
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 640,
+     "texto": "CABEZAS FALSAS",
+     "anim": "subir",
+     "en": 0.9
+    }
+   ],
+   "camara": "acercar",
+   "foco": [
+    360,
+    1320
+   ],
+   "rejilla_abierta": true
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "Y con más de cincuenta impermeables armaron una balsa.",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 760,
+     "texto": "+50",
+     "tamano": 200,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.1,
+     "sub": "IMPERMEABLES"
+    },
+    {
+     "cosa": "balsa",
+     "x": 420,
+     "y": 1260,
+     "anim": "subir",
+     "en": 0.9
+    }
+   ],
+   "camara": "alejar",
+   "catre": false,
+   "rejilla_abierta": true,
+   "subtitulo": "Y con más de 50 impermeables armaron una balsa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "isla",
+   "voz": "El once de junio de mil novecientos sesenta y dos salieron por el techo… y se perdieron en la bahía.",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 270,
+     "y": 640,
+     "escala": 0.75,
+     "mes": "Junio",
+     "dia": 11,
+     "anio": 1962,
+     "anim": "caer",
+     "en": 0.1
+    },
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       480,
+       850
+      ],
+      [
+       620,
+       1100
+      ],
+      [
+       700,
+       1300
+      ],
+      [
+       900,
+       1560
+      ]
+     ],
+     "en": 1.6,
+     "dur_mov": 3.5
+    },
+    {
+     "cosa": "balsa",
+     "escala": 0.3,
+     "anim": "cruzar",
+     "desde": [
+      700,
+      1320
+     ],
+     "hasta": [
+      960,
+      1600
+     ],
+     "en": 3.6,
+     "dur_mov": 2.5
+    }
+   ],
+   "camara": "fija",
+   "subtitulo": "El 11 de junio de 1962 salieron por el techo… y se perdieron en la bahía."
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "En el conteo de la mañana, los guardias solo encontraron tres cabezas muy tranquilas.",
+   "elementos": [
+    {
+     "cosa": "cabeza",
+     "x": 360,
+     "y": 1320,
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 700,
+     "texto": "12 DE JUNIO: ¡FUGA!",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 1.6,
+     "parpadear": true
+    }
+   ],
+   "camara": "acercar",
+   "foco": [
+    360,
+    1320
+   ],
+   "rejilla_abierta": true
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "isla",
+   "voz": "Cerca de la isla Ángel flotaba un remo. De ellos, nada.",
+   "elementos": [
+    {
+     "cosa": "balsa",
+     "x": 320,
+     "y": 1520,
+     "escala": 0.45,
+     "giro": -12,
+     "anim": "desvanecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 640,
+     "texto": "ISLA ÁNGEL",
+     "anim": "aparecer",
+     "en": 0.6
+    },
+    {
+     "cosa": "signo",
+     "x": 760,
+     "y": 1380,
+     "escala": 0.6,
+     "anim": "aparecer",
+     "en": 3.0
+    }
+   ],
+   "camara": "alejar"
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "celda",
+   "voz": "El FBI cerró el caso en mil novecientos setenta y nueve. Los alguaciles, todavía no.",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 680,
+     "texto": "FBI: CERRADO EN 1979",
+     "color": "gris",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1050,
+     "texto": "CASO ABIERTO",
+     "anim": "aparecer",
+     "en": 2.6
+    }
+   ],
+   "camara": "acercar",
+   "catre": false,
+   "subtitulo": "El FBI cerró el caso en 1979. Los alguaciles, todavía no."
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "cielo_noche",
+   "voz": "En dos mil trece llegó una carta a nombre de John Anglin: decía que sobrevivieron. Nunca se confirmó.",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 780,
+     "texto": "2013",
+     "tamano": 210,
+     "anim": "aparecer",
+     "en": 0.1,
+     "sub": "UNA CARTA"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1200,
+     "texto": "¿SOBREVIVIERON?",
+     "anim": "subir",
+     "en": 1.6
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1400,
+     "texto": "NUNCA SE CONFIRMÓ",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 3.2
+    }
+   ],
+   "camara": "acercar",
+   "subtitulo": "En 2013 llegó una carta a nombre de John Anglin: decía que sobrevivieron. Nunca se confirmó."
+  },
+  {
+   "tipo": "python",
+   "archivo": "alcatraz_cine.py",
+   "escenario": "cielo_noche",
+   "voz": "¿Tú crees que llegaron vivos? Te leo en los comentarios.",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 900,
+     "texto": "¿Llegaron",
+     "tamano": 120,
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1040,
+     "texto": "vivos?",
+     "tamano": 120,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.4
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1380,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.2
+    }
+   ],
+   "camara": "acercar"
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "Escaparon de Alcatraz con cucharas… ¿y sobrevivieron?",
+   "descripcion": "El 11 de junio de 1962, Frank Morris y los hermanos John y Clarence Anglin escaparon de Alcatraz: cavaron con cucharas afiladas, dejaron cabezas falsas en sus camas y huyeron en una balsa hecha con más de 50 impermeables. Nunca los encontraron. ¿Crees que llegaron vivos? 👇\nFuentes: FBI (Famous Cases), PBS, History.com.\n#shorts #misterio #alcatraz #fugas #expedienterojo",
+   "etiquetas": [
+    "fuga de alcatraz",
+    "alcatraz",
+    "frank morris",
+    "hermanos anglin",
+    "fugas imposibles",
+    "casos sin resolver",
+    "historia real",
+    "expediente rojo"
+   ]
+  },
+  "tiktok": "Cavaron con cucharas y dejaron cabezas falsas en sus camas. ¿Llegaron vivos? 👇 #alcatraz #misterio #expedienterojo",
+  "instagram": "Alcatraz, 1962: tres presos, cucharas afiladas, cabezas falsas y una balsa de impermeables. Nunca los encontraron.\n¿Crees que sobrevivieron? 👇\n#alcatraz #misterio #historiareal #fugas #expedienterojo",
+  "comentario_fijado": "¿Llegaron vivos o se los llevó la bahía? 🔎 Dime qué otra fuga imposible abro.",
+  "hora": "Sábado 19 de diciembre a las 20:00 (hora de Ecuador)"
+ }
+}
