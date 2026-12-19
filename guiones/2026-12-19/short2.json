@@ -1,0 +1,104 @@
+{
+ "titulo_archivo": "Por que los aviones no vuelan en linea recta",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "etiqueta": "El expediente de…",
+   "titulo": [
+    "Tu avión no",
+    "va en línea recta…",
+    "y está bien"
+   ],
+   "destacar": [
+    1
+   ],
+   "personaje": {
+    "tipo": "detective",
+    "animo": "pensando"
+   },
+   "dato": "EL MAPA TE ENGAÑA",
+   "voz": "¿Viste la ruta de tu vuelo en la pantallita y pensaste que el piloto se perdió? Tranquilo. No se perdió."
+  },
+  {
+   "tipo": "personaje",
+   "titulo": "El culpable: el mapa",
+   "texto": "La Tierra es una bola. Al aplanarla, todo se estira cerca de los polos.",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "feliz"
+   },
+   "voz": "El culpable es el mapa. La Tierra es una bola, y al aplanarla en un rectángulo todo se estira, sobre todo cerca de los polos."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "¿Cuál es más corto?",
+   "izq": {
+    "etiqueta": "Mapa plano",
+    "texto": "La recta parece más corta",
+    "color": "rojo"
+   },
+   "der": {
+    "etiqueta": "Globo",
+    "texto": "El arco hacia el norte gana",
+    "color": "verde"
+   },
+   "voz": "En el mapa, la recta parece el atajo. Pero sobre la esfera, el camino más corto es un arco llamado círculo máximo. Por eso hay vuelos de Europa a California que pasan sobre Groenlandia."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Y además…",
+   "icono": "numero",
+   "items": [
+    "Corriente en chorro",
+    "Aeropuertos de emergencia",
+    "Espacios aéreos cerrados"
+   ],
+   "voz": "Y hay más. Los pilotos aprovechan la corriente en chorro, un viento enorme allá arriba que empuja hacia el este. Y evitan los espacios aéreos cerrados."
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Siempre con plan B",
+   "numero": "330 min",
+   "color": "amarillo",
+   "texto": "puede alejarse un Boeing 787 del aeropuerto alterno más cercano",
+   "fuente": "Certificación ETOPS-330",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "sorprendido"
+   },
+   "voz": "Además, un avión de dos motores debe tener siempre un aeropuerto de emergencia a cierta distancia. Un Boeing setecientos ochenta y siete puede alejarse hasta trescientos treinta minutos."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "La curva es el atajo",
+   "texto": "La próxima vez que veas la curva, ya sabes por qué.",
+   "pill": "¿Qué más investigo?",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "feliz",
+    "lupa": false
+   },
+   "voz": "Así que la curva es el atajo. ¿Qué otro misterio aéreo investigo? Sígueme en Expediente Rojo."
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "¿Por qué los aviones no vuelan en línea recta?",
+   "descripcion": "En un mapa plano la ruta de tu vuelo parece una curva, pero sobre la Tierra es el camino más corto: el círculo máximo. Súmale la corriente en chorro y las reglas de aeropuertos de emergencia (ETOPS). ¿Qué otro misterio de los aviones investigo? 👇\nFuentes: CNN en Español, Univ. Lyon 1 (Great Circles), blog de Iberia.\n#shorts #aviones #curiosidades #viajes #expedienterojo",
+   "etiquetas": [
+    "por que los aviones no vuelan recto",
+    "circulo maximo",
+    "rutas de avion",
+    "curiosidades",
+    "aviacion",
+    "corriente en chorro",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Si alguna vez miraste la ruta de tu vuelo y pensaste que el piloto daba una vuelta enorme… no, era el camino más corto. El mapa plano engaña.\n¿Ya sabías esto o te voló la cabeza? 👇 #expedienterojo",
+  "comentario_fijado": "¿Cuál es el vuelo más largo que has hecho? ✈️ Dime qué otro misterio de los aviones investigo.",
+  "hora": "Sábado 19 de diciembre de 2026 a las 16:00 (hora de Ecuador)"
+ }
+}

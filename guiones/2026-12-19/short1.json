@@ -1,0 +1,120 @@
+{
+ "titulo_archivo": "El barco que aparecio sin nadie a bordo",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "etiqueta": "Caso sin resolver",
+   "titulo": [
+    "Velas arriba…",
+    "comida a bordo…",
+    "y ni un alma"
+   ],
+   "destacar": [
+    2
+   ],
+   "personaje": {
+    "tipo": "detective",
+    "animo": "sorprendido"
+   },
+   "dato": "ATLÁNTICO, 1872",
+   "voz": "Un barco con las velas puestas… y nadie al timón. Ni el capitán, ni su familia, ni un marinero."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "El viaje del Mary Celeste",
+   "eventos": [
+    {
+     "fecha": "Nov. 1872",
+     "texto": "Sale de Nueva York rumbo a Génova con 10 personas."
+    },
+    {
+     "fecha": "25 nov.",
+     "texto": "Última anotación del diario, cerca de las Azores."
+    },
+    {
+     "fecha": "4 dic.",
+     "texto": "El Dei Gratia lo encuentra a la deriva."
+    }
+   ],
+   "voz": "En noviembre de mil ochocientos setenta y dos, el Mary Celeste sale de Nueva York con diez personas: el capitán Briggs, su esposa, su hija de dos años y siete marineros."
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Encontrado a la deriva",
+   "numero": "0",
+   "color": "acento",
+   "texto": "personas a bordo cuando lo abordaron",
+   "fuente": "Dei Gratia, 4 de diciembre de 1872",
+   "voz": "El cuatro de diciembre, otro barco lo encuentra a la deriva cerca de las Azores. Suben… y no hay nadie."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo que encontraron",
+   "icono": "check",
+   "items": [
+    "Comida y agua para meses",
+    "1.701 barriles de alcohol",
+    "Sin bote salvavidas",
+    "Sin instrumentos de navegación"
+   ],
+   "voz": "Había comida para meses y mil setecientos un barriles de alcohol. Pero faltaban el bote salvavidas y los instrumentos para navegar."
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Leyenda vs. registros",
+   "izq": {
+    "etiqueta": "Leyenda",
+    "texto": "Mesa servida y té caliente",
+    "color": "rojo"
+   },
+   "der": {
+    "etiqueta": "Registros",
+    "texto": "Agua en la bodega y bote ausente",
+    "color": "verde"
+   },
+   "voz": "Ojo: lo de la mesa servida no sale de los informes. Gran parte de la leyenda la infló Conan Doyle, el papá de Sherlock Holmes, con un cuento."
+  },
+  {
+   "tipo": "personaje",
+   "titulo": "Una teoría",
+   "texto": "¿Y si temieron que el barco se hundiera… y se fueron en el bote?",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "pensando"
+   },
+   "voz": "Una teoría: entraba agua y el capitán temió hundirse. Todos subieron al bote… y el barco siguió sin ellos."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "Nunca aparecieron",
+   "texto": "Ninguna de las 10 personas fue encontrada jamás.",
+   "pill": "¿Qué crees que pasó?",
+   "personaje": {
+    "tipo": "detective",
+    "animo": "preocupado",
+    "lupa": false
+   },
+   "voz": "Nunca encontraron a nadie. ¿Tú qué crees que pasó? Sígueme en Expediente Rojo."
+  }
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "El barco que apareció sin nadie a bordo: el Mary Celeste",
+   "descripcion": "En diciembre de 1872 el Mary Celeste apareció a la deriva cerca de las Azores, con comida y carga, pero sin bote salvavidas y sin sus 10 ocupantes. Nunca se los encontró. ¿Qué crees que pasó? 👇\nFuentes: Royal Museums Greenwich, History.com, Smithsonian Magazine.\n#shorts #misterio #maryceleste #barcofantasma #expedienterojo",
+   "etiquetas": [
+    "mary celeste",
+    "barco fantasma",
+    "misterios del mar",
+    "casos sin resolver",
+    "historia real",
+    "misterios sin resolver",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Hace 154 años encontraron un barco navegando solo en el Atlántico: comida a bordo, carga intacta… y ni una sola persona. El capitán, su esposa, su hija y siete marineros desaparecieron para siempre.\n¿Tú qué crees que pasó en el Mary Celeste? 👇 #expedienterojo",
+  "comentario_fijado": "¿Teoría del bote, motín o algo más raro? 🔎 Dime qué otro barco fantasma investigo.",
+  "hora": "Sábado 19 de diciembre de 2026 a las 12:00 (hora de Ecuador)"
+ }
+}
