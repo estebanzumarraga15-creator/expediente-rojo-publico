@@ -17,9 +17,17 @@ def ensure_tts():
     except ImportError:
         subprocess.run(["pip", "install", "-q", "--break-system-packages", "kokoro-onnx", "soundfile", "scipy"], check=True)
 
+# Voces con nombre. "expediente" es la voz oficial del canal (la n.º 10 que eligió Esteban el 2026-12-18):
+# mezcla de em_alex e im_nicola, un poco más rápida y con el tono subido un 4 %.
+VOCES = {
+    "expediente": {"mezcla": {"em_alex": 0.5, "im_nicola": 0.5}, "velocidad": 1.1, "tono": 1.04},
+}
+VOZ_POR_DEFECTO = "expediente"
+
 _K = None
-def tts(text, out_wav, voice="em_alex", speed=1.18):
-    """genera la voz de una escena; devuelve duración en segundos"""
+def tts(text, out_wav, voice=VOZ_POR_DEFECTO, speed=None):
+    """genera la voz de una escena; devuelve duración en segundos.
+    voice: nombre de VOCES o una voz de Kokoro (p. ej. "em_alex"); speed None = la de la voz."""
     global _K
     if _K is None:
         ensure_tts()  # instala kokoro-onnx y soundfile antes de importarlos
@@ -27,8 +35,21 @@ def tts(text, out_wav, voice="em_alex", speed=1.18):
     from kokoro_onnx import Kokoro
     if _K is None:
         _K = Kokoro(os.path.join(CACHE, "kokoro.onnx"), os.path.join(CACHE, "voices.bin"))
-    s, sr = _K.create(text, voice=voice, speed=speed, lang="es")
+    preset = VOCES.get(voice)
+    tono = 1.0
+    if preset:
+        style = sum(w * _K.get_voice_style(n) for n, w in preset["mezcla"].items())
+        speed = speed or preset["velocidad"]; tono = preset.get("tono", 1.0)
+    else:
+        style = voice; speed = speed or 1.18
+    s, sr = _K.create(text, voice=style, speed=speed, lang="es")
     sf.write(out_wav, s, sr)
+    if abs(tono - 1.0) > 1e-3:  # sube/baja el tono sin cambiar la duración
+        tmp = out_wav + ".tono.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_wav, "-af",
+                        f"asetrate={sr}*{tono},aresample={sr},atempo={1/tono:.6f}", tmp], check=True)
+        os.replace(tmp, out_wav)
+        s, sr = sf.read(out_wav)
     return len(s) / sr
 
 def _read(path):

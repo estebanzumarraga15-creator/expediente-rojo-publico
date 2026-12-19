@@ -5,8 +5,8 @@
   "titulo_archivo": "Nombre sin tildes ni signos",
   "marca": "expediente_rojo",   // por defecto; "general" (azul) queda solo como alternativa
   "formato": "short | horizontal | largo",   // short = 1080x1920; horizontal = 1920x1080 (largos 5–7 min); largo = largo vertical
-  "voz": "em_alex",          // opcional: em_alex (hombre, por defecto), em_santa (hombre), ef_dora (mujer)
-  "velocidad": 1.18,         // opcional
+  "voz": "expediente",       // NO lo cambies: "expediente" es la voz oficial del canal (por defecto). Otras: em_alex, em_santa, ef_dora
+  "velocidad": 1.1,          // opcional; si no se pone, usa la de la voz
   "musica": "misterio | general",   // opcional; por defecto la de la marca
   "marca_extra": {"accent": "#E2262E"},  // opcional: cambiar colores puntuales
   "escenas": [ { "tipo": "portada", ... }, { "tipo": "...", "voz": "texto narrado", ... } ],

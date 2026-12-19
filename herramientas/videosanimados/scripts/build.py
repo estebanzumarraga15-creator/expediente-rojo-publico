@@ -24,7 +24,7 @@ def ensure_deps():
 def plan(spec, out):
     """voz por escena y duraciones"""
     os.makedirs(os.path.join(out, "voz"), exist_ok=True)
-    voice = spec.get("voz", "em_alex"); speed = spec.get("velocidad", 1.18)
+    voice = spec.get("voz", audio.VOZ_POR_DEFECTO); speed = spec.get("velocidad")
     durs, vstarts, vfiles = [], [], []
     n = len(spec["escenas"])
     cache_p = os.path.join(out, "voz", "cache.json")
