@@ -1,276 +1,276 @@
 {
- "titulo_archivo": "Que pasaria si se apaga internet un dia",
- "marca": "expediente_rojo",
- "formato": "short",
- "estilo": "cine",
- "escenas": [
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "ciudad",
-   "camara": "acercar",
-   "etiqueta": "EXPEDIENTE #2",
-   "titulo": [
-    "Se apaga internet",
-    "en todo el planeta",
-    "por 24 horas"
-   ],
-   "destacar": [
-    1
-   ],
-   "dato": "¿QUÉ PASARÍA SI…?",
-   "elementos": [
+  "titulo_archivo": "Que pasaria si se apaga internet un dia",
+  "marca": "expediente_rojo",
+  "formato": "short",
+  "estilo": "cine",
+  "escenas": [
     {
-     "cosa": "celular",
-     "x": 540,
-     "y": 1130,
-     "escala": 0.95,
-     "anim": "cruzar",
-     "desde": [
-      540,
-      1130
-     ],
-     "hasta": [
-      540,
-      1130
-     ],
-     "visible_desde_inicio": true,
-     "texto": "SIN CONEXIÓN",
-     "flotar": true
-    }
-   ],
-   "voz": "Despiertas, abres el celular… y no hay internet. En ningún país."
-  },
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "ciudad",
-   "camara": "acercar",
-   "elementos": [
-    {
-     "cosa": "tarjeta",
-     "x": 540,
-     "y": 1050,
-     "anim": "caer",
-     "en": 0.2
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "ciudad",
+      "camara": "acercar",
+      "etiqueta": "EXPEDIENTE #2",
+      "titulo": [
+        "Se apaga internet",
+        "en todo el planeta",
+        "por 24 horas"
+      ],
+      "destacar": [
+        1
+      ],
+      "dato": "¿QUÉ PASARÍA SI…?",
+      "elementos": [
+        {
+          "cosa": "celular",
+          "x": 540,
+          "y": 1130,
+          "escala": 0.95,
+          "anim": "cruzar",
+          "desde": [
+            540,
+            1130
+          ],
+          "hasta": [
+            540,
+            1130
+          ],
+          "visible_desde_inicio": true,
+          "texto": "SIN CONEXIÓN",
+          "flotar": true
+        }
+      ],
+      "voz": "Despiertas, abres el celular… y no hay internet. En ningún país."
     },
     {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 1450,
-     "texto": "PAGO RECHAZADO",
-     "color": "rojo",
-     "anim": "aparecer",
-     "en": 2.6,
-     "parpadear": true
-    }
-   ],
-   "voz": "Pagas con tarjeta: el datáfono piensa… y nada."
-  },
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "ciudad",
-   "camara": "alejar",
-   "elementos": [
-    {
-     "cosa": "wifi",
-     "x": 540,
-     "y": 900,
-     "anim": "aparecer",
-     "en": 0.2
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "ciudad",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "tarjeta",
+          "x": 540,
+          "y": 1050,
+          "anim": "caer",
+          "en": 0.2
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1450,
+          "texto": "PAGO RECHAZADO",
+          "color": "rojo",
+          "anim": "aparecer",
+          "en": 2.6,
+          "parpadear": true
+        }
+      ],
+      "voz": "Pagas con tarjeta: el datáfono piensa… y nada."
     },
     {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 1350,
-     "texto": "TODO EN PAUSA",
-     "anim": "subir",
-     "en": 1.6
-    }
-   ],
-   "voz": "Bancos, compras en línea, apps de taxi y de comida: todo congelado."
-  },
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "ciudad",
-   "camara": "acercar",
-   "elementos": [
-    {
-     "cosa": "texto",
-     "x": 540,
-     "y": 1000,
-     "texto": "$43.000 M",
-     "tamano": 150,
-     "color": "amarillo",
-     "anim": "aparecer",
-     "en": 0.3,
-     "sub": "por día · estimación de 2023"
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "ciudad",
+      "camara": "alejar",
+      "elementos": [
+        {
+          "cosa": "wifi",
+          "x": 540,
+          "y": 900,
+          "anim": "aparecer",
+          "en": 0.2
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1350,
+          "texto": "TODO EN PAUSA",
+          "anim": "subir",
+          "en": 1.6
+        }
+      ],
+      "voz": "Bancos, compras, apps de taxi y de comida: todo congelado."
     },
     {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 1400,
-     "texto": "SOLO EE. UU.: ~$11.000 M",
-     "color": "rojo",
-     "anim": "subir",
-     "en": 3.0
-    }
-   ],
-   "voz": "Una estimación de Atlas VPN: cuarenta y tres mil millones de dólares perdidos por día.",
-   "subtitulo": "Una estimación de Atlas VPN: 43.000 millones de dólares perdidos por día."
-  },
-  {
-   "tipo": "cine",
-   "escenario": "cielo_noche",
-   "elementos": [
-    {
-     "cosa": "avion",
-     "x": 540,
-     "y": 1150,
-     "escala": 0.7,
-     "anim": "cruzar",
-     "desde": [
-      -300,
-      1200
-     ],
-     "hasta": [
-      1350,
-      1100
-     ]
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "ciudad",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 1000,
+          "texto": "$43.000 M",
+          "tamano": 150,
+          "color": "amarillo",
+          "anim": "aparecer",
+          "en": 0.3,
+          "sub": "por día · estimación de 2023"
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1400,
+          "texto": "SOLO EE. UU.: ~$11.000 M",
+          "color": "rojo",
+          "anim": "subir",
+          "en": 3.0
+        }
+      ],
+      "voz": "Una estimación de Atlas VPN: cuarenta y tres mil millones de dólares perdidos por día.",
+      "subtitulo": "Una estimación de Atlas VPN: 43.000 millones de dólares perdidos por día."
     },
     {
-     "cosa": "texto",
-     "x": 540,
-     "y": 850,
-     "texto": "8,5 MILLONES",
-     "tamano": 120,
-     "color": "rojo",
-     "anim": "aparecer",
-     "en": 1.4,
-     "sub": "de PC con Windows"
-    }
-   ],
-   "voz": "¿Exagero? En dos mil veinticuatro, una actualización fallida de CrowdStrike tumbó ocho millones y medio de computadoras.",
-   "subtitulo": "¿Exagero? En 2024, una actualización fallida de CrowdStrike tumbó 8,5 millones de computadoras."
-  },
-  {
-   "tipo": "cine",
-   "escenario": "cielo_noche",
-   "camara": "alejar",
-   "elementos": [
-    {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 900,
-     "texto": "+3.000 VUELOS EN EE. UU.",
-     "color": "rojo",
-     "anim": "aparecer",
-     "en": 0.3
+      "tipo": "cine",
+      "escenario": "cielo_noche",
+      "elementos": [
+        {
+          "cosa": "avion",
+          "x": 540,
+          "y": 1150,
+          "escala": 0.7,
+          "anim": "cruzar",
+          "desde": [
+            -300,
+            1200
+          ],
+          "hasta": [
+            1350,
+            1100
+          ]
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 850,
+          "texto": "8,5 MILLONES",
+          "tamano": 120,
+          "color": "rojo",
+          "anim": "aparecer",
+          "en": 1.4,
+          "sub": "de PC con Windows"
+        }
+      ],
+      "voz": "¿Exagero? En dos mil veinticuatro, una actualización fallida de CrowdStrike tumbó ocho millones y medio de computadoras.",
+      "subtitulo": "¿Exagero? En 2024, una actualización fallida de CrowdStrike tumbó 8,5 millones de computadoras."
     },
     {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 1150,
-     "texto": "HOSPITALES CON PAPEL",
-     "anim": "subir",
-     "en": 2.6
-    }
-   ],
-   "voz": "Y ni siquiera fue internet. Se cancelaron más de tres mil vuelos en Estados Unidos y hospitales volvieron al papel.",
-   "subtitulo": "Y ni siquiera fue internet. Se cancelaron más de 3.000 vuelos en Estados Unidos y hospitales volvieron al papel."
-  },
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "oceano",
-   "camara": "acercar",
-   "elementos": [
-    {
-     "cosa": "cable",
-     "x": 540,
-     "y": 1200,
-     "largo": 1000,
-     "anim": "desvanecer",
-     "en": 0.1
+      "tipo": "cine",
+      "escenario": "cielo_noche",
+      "camara": "alejar",
+      "elementos": [
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 900,
+          "texto": "+3.000 VUELOS EN EE. UU.",
+          "color": "rojo",
+          "anim": "aparecer",
+          "en": 0.3
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1150,
+          "texto": "HOSPITALES CON PAPEL",
+          "anim": "subir",
+          "en": 2.6
+        }
+      ],
+      "voz": "Y ni siquiera fue internet. Más de tres mil vuelos cancelados en Estados Unidos y hospitales volvieron al papel.",
+      "subtitulo": "Y ni siquiera fue internet. Más de 3.000 vuelos cancelados en Estados Unidos y hospitales volvieron al papel."
     },
     {
-     "cosa": "texto",
-     "x": 540,
-     "y": 820,
-     "texto": "99 %",
-     "tamano": 170,
-     "color": "azul",
-     "anim": "aparecer",
-     "en": 0.6,
-     "sub": "del tráfico internacional"
-    }
-   ],
-   "voz": "Tranquilo: no hay un solo botón. El tráfico entre continentes viaja por cientos de cables bajo el mar."
-  },
-  {
-   "tipo": "python",
-   "archivo": "extras_cine.py",
-   "escenario": "ciudad",
-   "camara": "alejar",
-   "elementos": [
-    {
-     "cosa": "texto",
-     "x": 540,
-     "y": 900,
-     "texto": "¿AGUANTARÍAS",
-     "tamano": 105,
-     "anim": "aparecer",
-     "en": 0.1
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "oceano",
+      "camara": "acercar",
+      "elementos": [
+        {
+          "cosa": "cable",
+          "x": 540,
+          "y": 1200,
+          "largo": 1000,
+          "anim": "desvanecer",
+          "en": 0.1
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 820,
+          "texto": "99 %",
+          "tamano": 170,
+          "color": "azul",
+          "anim": "aparecer",
+          "en": 0.6,
+          "sub": "del tráfico internacional"
+        }
+      ],
+      "voz": "Tranquilo: no hay un solo botón. El tráfico entre continentes viaja por cientos de cables bajo el mar."
     },
     {
-     "cosa": "texto",
-     "x": 540,
-     "y": 1030,
-     "texto": "24 HORAS?",
-     "tamano": 120,
-     "color": "amarillo",
-     "anim": "aparecer",
-     "en": 0.4
-    },
-    {
-     "cosa": "etiqueta",
-     "x": 540,
-     "y": 1400,
-     "texto": "Sígueme en EXPEDIENTE ROJO",
-     "anim": "subir",
-     "en": 1.3
+      "tipo": "python",
+      "archivo": "extras_cine.py",
+      "escenario": "ciudad",
+      "camara": "alejar",
+      "elementos": [
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 900,
+          "texto": "¿AGUANTARÍAS",
+          "tamano": 105,
+          "anim": "aparecer",
+          "en": 0.1
+        },
+        {
+          "cosa": "texto",
+          "x": 540,
+          "y": 1030,
+          "texto": "24 HORAS?",
+          "tamano": 120,
+          "color": "amarillo",
+          "anim": "aparecer",
+          "en": 0.4
+        },
+        {
+          "cosa": "etiqueta",
+          "x": 540,
+          "y": 1400,
+          "texto": "Sígueme en EXPEDIENTE ROJO",
+          "anim": "subir",
+          "en": 1.3
+        }
+      ],
+      "voz": "¿Aguantarías un día entero sin internet? Comenta SÍ o NO. Sígueme en Expediente Rojo."
     }
-   ],
-   "voz": "¿Aguantarías un día entero sin internet? Comenta SÍ o NO. Sígueme en Expediente Rojo."
+  ],
+  "fuentes": [
+    "https://www.accountingtoday.com/news/report-says-a-day-without-the-internet-would-cost-43-billion",
+    "https://www.npr.org/2024/07/19/g-s1-12222/microsoft-outage-banks-airlines-broadcasters",
+    "https://www.techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next",
+    "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
+    "https://blog.telegeography.com/2023-mythbusting-part-3"
+  ],
+  "publicacion": {
+    "youtube": {
+      "titulo": "¿Qué pasaría si internet se apaga en todo el mundo?",
+      "descripcion": "Un día sin internet costaría unos 43.000 millones de dólares, según una estimación de Atlas VPN (2023). La falla de CrowdStrike en 2024 tumbó 8,5 millones de PC y canceló miles de vuelos… y ni siquiera fue internet. ¿Aguantarías 24 horas sin conexión? SÍ o NO 👇\nFuentes: Atlas VPN/NetBlocks, NPR, TechTarget, UIT, TeleGeography.\n#shorts #expedienterojo #internet #quepasariasi #tecnologia",
+      "etiquetas": [
+        "que pasaria si",
+        "apagon de internet",
+        "internet mundial",
+        "crowdstrike",
+        "cables submarinos",
+        "curiosidades",
+        "expediente rojo"
+      ]
+    },
+    "facebook": "Despiertas y no hay internet en ningún país. Tarjetas rechazadas, apps congeladas y unos 43.000 millones de dólares perdidos por día, según una estimación.\n¿Tú aguantarías 24 horas sin internet? Comenta SÍ o NO 👇 #expedienterojo",
+    "tiktok": "¿Qué pasaría si internet se apaga en todo el planeta? ¿Aguantarías 24 horas? SÍ o NO 👇 #internet #quepasariasi #expedienterojo",
+    "instagram": "Un día sin internet: tarjetas rechazadas, vuelos en tierra y unos 43.000 millones de dólares perdidos (estimación).\n¿Aguantarías 24 horas? SÍ o NO 👇\n#internet #tecnologia #quepasariasi #curiosidades #expedienterojo",
+    "comentario_fijado": "¿Aguantarías un día entero sin internet? Comenta SÍ o NO 🔎 ¿Qué otro \"qué pasaría si\" investigo?",
+    "hora": "Domingo 20 de diciembre de 2026 a las 16:00 (hora de Ecuador)"
   }
- ],
- "fuentes": [
-  "https://www.accountingtoday.com/news/report-says-a-day-without-the-internet-would-cost-43-billion",
-  "https://www.npr.org/2024/07/19/g-s1-12222/microsoft-outage-banks-airlines-broadcasters",
-  "https://www.techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next",
-  "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
-  "https://blog.telegeography.com/2023-mythbusting-part-3"
- ],
- "publicacion": {
-  "youtube": {
-   "titulo": "¿Qué pasaría si internet se apaga en todo el mundo?",
-   "descripcion": "Un día sin internet costaría unos 43.000 millones de dólares, según una estimación de Atlas VPN (2023). La falla de CrowdStrike en 2024 tumbó 8,5 millones de PC y canceló miles de vuelos… y ni siquiera fue internet. ¿Aguantarías 24 horas sin conexión? SÍ o NO 👇\nFuentes: Atlas VPN/NetBlocks, NPR, TechTarget, UIT, TeleGeography.\n#shorts #expedienterojo #internet #quepasariasi #tecnologia",
-   "etiquetas": [
-    "que pasaria si",
-    "apagon de internet",
-    "internet mundial",
-    "crowdstrike",
-    "cables submarinos",
-    "curiosidades",
-    "expediente rojo"
-   ]
-  },
-  "facebook": "Despiertas y no hay internet en ningún país. Tarjetas rechazadas, apps congeladas y unos 43.000 millones de dólares perdidos por día, según una estimación.\n¿Tú aguantarías 24 horas sin internet? Comenta SÍ o NO 👇 #expedienterojo",
-  "tiktok": "¿Qué pasaría si internet se apaga en todo el planeta? ¿Aguantarías 24 horas? SÍ o NO 👇 #internet #quepasariasi #expedienterojo",
-  "instagram": "Un día sin internet: tarjetas rechazadas, vuelos en tierra y unos 43.000 millones de dólares perdidos (estimación).\n¿Aguantarías 24 horas? SÍ o NO 👇\n#internet #tecnologia #quepasariasi #curiosidades #expedienterojo",
-  "comentario_fijado": "¿Aguantarías un día entero sin internet? Comenta SÍ o NO 🔎 ¿Qué otro \"qué pasaría si\" investigo?",
-  "hora": "Domingo 20 de diciembre de 2026 a las 16:00 (hora de Ecuador)"
- }
 }
