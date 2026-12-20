@@ -13,3 +13,8 @@ Una línea por pieza: `AAAA-MM-DD | id | tipo | tema`. El Planificador la comple
 2026-12-19 | short3 | misterio | Incidente del paso Diátlov (1959) — extra pedido por Esteban
 2026-12-19 | short4 | tecnología | Cómo sabe TikTok lo que te gusta — extra pedido por Esteban
 2026-12-19 | prueba_cine | misterio | Vuelo MH370 (primer video con estilo cine) — publicado 10:35
+2026-12-19 | madoff_extra | misterio | Bernie Madoff: el fraude piramidal — extra pedido por Esteban (agregado por el Planificador el 20)
+2026-12-19 | alcatraz_extra | misterio | La fuga de Alcatraz, re-subida en estilo cine — pedido de Esteban (agregado por el Planificador el 20)
+2026-12-20 | short1 | misterio | El tesoro de los Llanganates, Parte 1 de 3: el oro de Atahualpa y Rumiñahui | Expediente #1
+2026-12-20 | short2 | curiosidad | ¿Qué pasaría si internet se apagara un día? | Expediente #2
+2026-12-20 | largo | misterio | El robo al Banco Central de Fortaleza (2005) — video largo horizontal
