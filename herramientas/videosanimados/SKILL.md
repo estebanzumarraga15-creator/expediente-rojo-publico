@@ -23,18 +23,18 @@ Esta skill trae un motor propio en `scripts/`: tú solo escribes un guion JSON y
 - Si el usuario pide un episodio de una miniserie, usa también la skill `guion-miniserie` si está disponible.
 
 ## Formatos
-- **Short** (`"formato": "short"`): vertical 1080x1920, 45–58 s.
+- **Short** (`"formato": "short"`): vertical 1080x1920, 30–45 s.
 - **Video largo horizontal** (`"formato": "horizontal"`): 1920x1080, de 5 a 7 minutos (unas 750–1000 palabras de narración, 25–40 escenas). Es el formato para los videos largos de YouTube y Facebook. Usa los mismos tipos de escena; el motor los acomoda a lo ancho. La portada sale a la izquierda con el personaje a la derecha y es la miniatura horizontal. Estructura: portada, gancho, 3–5 bloques (cada uno abre con un `expediente`, `linea_tiempo` o `dato` y sigue con 4–7 escenas), `pregunta` a mitad del video y `cierre`. No hay miniatura vertical.
 - `"formato": "largo"` sigue siendo el largo vertical de antes; úsalo solo si el usuario lo pide.
 
 ## 2. Investigar y escribir
 - Busca en la web y comprueba cada dato, fecha y cifra que use el video. Usa los datos más importantes y llamativos del tema. Si algo es leyenda o no está confirmado, dilo así ("cuenta la leyenda…").
-- Estructura de un Short (45–58 s, 6–8 escenas):
+- Estructura de un Short (30–45 s, 6–8 escenas):
   1. **`portada`**: la primera escena ES la miniatura. Se ve completa desde el primer cuadro (sin fundido), con el gancho en letras grandes, una línea destacada en rojo, el personaje y, si hay, un dato fuerte en la etiqueta amarilla. La voz arranca con algo llamativo en la primera frase.
   2. 4–5 escenas de desarrollo, una idea por escena, cada una con algo visual (`linea_tiempo`, `dato`, `barras`, `comparacion`, `expediente`, `personaje`, `lista`).
   3. `cierre`: llamada a seguir a Expediente Rojo y, en miniseries, `"siguiente"`. Puedes usar `pregunta` antes para pedir comentarios.
 - Gancho de portada: 2–3 líneas cortas (máx. ~22 caracteres cada una) que abran una pregunta o contradicción ("Lo crearon para dejar de fumar… / y enganchó a millones"). Nada de "Hola" ni del nombre del canal al inicio.
-- Narración en español latino natural, frases cortas, números en palabras. Unas 140–150 palabras para ~55 s.
+- Narración en español latino natural, frases cortas, números en palabras. Unas 95–115 palabras para 30–45 s. La primera frase es el gancho (menos de 12 palabras) y el cierre es una pregunta de SÍ o NO.
 - No repitas la misma estructura en todos los videos: cambia el tipo de gancho, el orden y los tipos de escena. YouTube desmonetiza el contenido repetitivo hecho con plantilla.
 
 ## 3. Textos para publicar (bloque `"publicacion"` del guion)
@@ -56,7 +56,7 @@ Lee `references/escenas.md` para ver todos los tipos de escena, personajes y cam
    - una miniatura que no se lee de un vistazo (texto largo, personaje tapado, ojos cerrados);
    - textos cortados, encimados o fuera de la zona segura;
    - escenas vacías o con demasiado texto;
-   - un Short de más de 60 s (el script avisa): recorta la narración.
+   - un Short de más de 45 s (el script avisa): recorta la narración.
 5. Render completo: `python3 <skill>/scripts/build.py guion.json --out salida`
    Para corregir solo algunas escenas: `--escenas 2 3`.
 6. Revisa el primer cuadro del .mp4 (debe ser la portada, no negro) y 1–2 cuadros más con ffmpeg.

@@ -125,7 +125,8 @@ def main():
     elif not spec.get("publicacion"): print("AVISO: falta el bloque 'publicacion' (título, descripción, textos).")
     print(f"Duración total: {total:.1f} s  | escenas: {[round(d,1) for d in durs]}")
     fmt = spec.get("formato", "short")
-    if fmt == "short" and total > 60: print("AVISO: el Short pasa de 60 s; recorta la narración.")
+    if fmt == "short" and total > 45: print("AVISO: el Short pasa de 45 s; recorta la narración (objetivo 30–45 s).")
+    if fmt == "short" and total < 30: print("AVISO: el Short dura menos de 30 s; alarga un poco la narración.")
     if fmt in ("horizontal", "largo") and not (300 <= total <= 420):
         print(f"AVISO: el video largo dura {total/60:.1f} min; la meta es de 5 a 7 minutos.")
     print("Hoja de fotogramas:", sheet)

@@ -8,7 +8,10 @@ Conviertes el plan de hoy en guiones JSON listos para el motor.
 3. Para cada pieza del plan:
    - Investiga en la web y **comprueba** cada dato, fecha y cifra. Guarda las fuentes.
    - Escribe `guiones/AAAA-MM-DD/<id>.json` con `"marca": "expediente_rojo"`, `"estilo": "cine"`, `"titulo_archivo"` sin tildes ni signos, y `"formato"`. **Desde el 2026-12-19 todos los videos usan el estilo "cine"** (lo aprobó Esteban): lee la sección "Estilo cine" de `herramientas/videosanimados/references/escenas.md` y copia la forma de `herramientas/videosanimados/ejemplos/cine_mh370.json`. Todas las escenas son `"tipo": "cine"`.
-     - Shorts: `"formato": "short"`, 9–12 escenas de 4–6 s, 140–150 palabras de voz, máximo 58 s. La primera escena lleva `titulo`/`destacar`/`etiqueta`/`dato` (es la miniatura); la última, la pregunta y "Sígueme en EXPEDIENTE ROJO".
+     - Shorts: `"formato": "short"`, 7–9 escenas de 4–5 s, **95–115 palabras de voz, entre 30 y 45 s** (los Shorts cortos se ven completos y se repiten más). La primera escena lleva `titulo`/`destacar`/`etiqueta` ("EXPEDIENTE #N", del plan)/`dato` (es la miniatura).
+     - **Gancho en los primeros 2 segundos:** la primera frase de la voz es el golpe (el dato más raro o la pregunta más fuerte), en menos de 12 palabras. Prohibido empezar con "Hoy les voy a contar", "¿Sabías que…?" genérico, saludos o presentaciones.
+     - **Cierre con pregunta de SÍ o NO:** la última escena hace una pregunta concreta que se responda con SÍ o NO ("¿Tú te habrías quedado? Comenta SÍ o NO") y luego "Sígueme en EXPEDIENTE ROJO". La misma pregunta va en la descripción y en el `comentario_fijado`.
+     - Si la pieza es parte de una miniserie, la última frase anuncia la siguiente parte ("Mañana, la parte dos: …").
      - Largo: `"formato": "horizontal"`, 45–70 escenas de 5–8 s, 750–1000 palabras (5–7 min). Portada con título, gancho, 3–5 bloques, una pregunta a la mitad y cierre.
      - En cada escena entra o se mueve algo en los primeros 1–2 s. Escoge el `escenario` y los objetos que cuenten la historia (mapa con ruta, radar, calendario, reloj, cita textual, etc.).
      - Pon `"subtitulo"` cuando la voz tenga números o siglas en palabras.

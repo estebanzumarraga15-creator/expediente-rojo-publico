@@ -5,14 +5,29 @@
     "marca": "rolas_new",
     "blogId": "3160853",
     "modo": "automatico",
-    "redes_deseadas": ["youtube", "facebook"]
+    "redes_deseadas": [
+      "youtube",
+      "facebook"
+    ]
   },
   "produccion": {
     "shorts_por_dia": 2,
     "largo_horizontal_cada_dias": 2,
-    "duracion_short_seg": [45, 58],
-    "duracion_largo_min": [5, 7],
-    "mezcla": "2 de cada 3 videos del tipo base (misterio, historia oscura, casos sin resolver); 1 de cada 3 de otros temas (curiosidad, tecnología, marcas, ¿qué pasaría si…?)"
+    "duracion_short_seg": [
+      30,
+      45
+    ],
+    "duracion_largo_min": [
+      5,
+      7
+    ],
+    "mezcla": "2 de cada 3 videos del tipo base (misterio, historia oscura, casos sin resolver); 1 de cada 3 de otros temas (curiosidad, tecnología, marcas, ¿qué pasaría si…?)",
+    "palabras_short": [
+      95,
+      115
+    ],
+    "tope_shorts_por_dia": 4,
+    "nota_tope": "Máximo 4 Shorts por día contando TODO (agentes + extras pedidos por Esteban en cualquier chat). El video largo (día de por medio) no cuenta en el tope."
   },
   "horarios_publicacion": {
     "short_1": "12:00",

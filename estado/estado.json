@@ -1,4 +1,9 @@
 {
  "ultimo_largo": "2026-12-18",
- "conteo_tipos": {"misterio": 4, "curiosidad": 2, "tecnologia": 2}
+ "conteo_tipos": {
+  "misterio": 4,
+  "curiosidad": 2,
+  "tecnologia": 2
+ },
+ "ultimo_expediente": 0
 }

@@ -15,7 +15,7 @@ Todo va a un solo canal: **Expediente Rojo** (`expediente_rojo`).
 
 ## Planear una miniserie
 1. Investiga el tema en la web antes de dividirlo. Separa lo comprobado de la leyenda.
-2. Divide en 3–5 partes de Short (45–58 s) que juntas formen el video largo de 5–7 min.
+2. Divide en 3–5 partes de Short (30–45 s) que juntas formen el video largo de 5–7 min.
 3. Para cada parte entrega: título, gancho de la primera frase, 3–4 ideas clave, el suspenso final y el título de la siguiente parte.
 4. Incluye las fuentes de los datos principales.
 
@@ -25,7 +25,7 @@ Todo va a un solo canal: **Expediente Rojo** (`expediente_rojo`).
 - **Desarrollo**: una idea por escena, cada una con algo visual (dato, ficha de expediente, línea de tiempo, comparación, barras, personaje hablando).
 - **Suspenso o remate final**: en misterios y miniseries, cortar justo antes de la revelación; en los otros temas, cerrar con un dato sorpresa o un consejo.
 - **Cierre**: llamada a seguir y, si hay, "Siguiente: Parte N…".
-- Narración en español latino natural, frases cortas, unas 140–150 palabras por Short; números escritos en palabras en la voz.
+- Narración en español latino natural, frases cortas, unas 95–115 palabras por Short (30–45 s), con gancho en la primera frase y pregunta de SÍ o NO al final; números escritos en palabras en la voz.
 - Cambia la forma del gancho y el orden de escenas entre episodios para no repetir plantilla.
 - Si un dato no está confirmado, dilo ("cuenta la leyenda", "según los registros de…").
 

@@ -52,3 +52,8 @@ Cada video lleva una **miniatura propia y muy diferente** a las anteriores: nada
 - **El primer cuadro del video ES la miniatura.** Por si YouTube no usa la miniatura personalizada (pasa en Shorts), el Productor pone la miniatura nueva como primer cuadro: después del render, la superpone durante los primeros 0,7 s sin tocar el audio:
   `ffmpeg -i video.mp4 -i miniatura.jpg -filter_complex "[1:v]scale=W:H[m];[0:v][m]overlay=0:0:enable='lt(t,0.7)'" -c:a copy salida.mp4` (W:H = 1080:1920 en Shorts, 1920:1080 en largos).
   Comprueba con ffmpeg que el cuadro 0 del .mp4 final es la miniatura y no la portada con el muñeco. Al programar, además de `videoThumbnailUrl`, deja `videoCoverMilliseconds: 0` como respaldo si Metricool rechaza la miniatura.
+
+## Tope diario y video largo
+- **Máximo 4 Shorts por día en total**, contando los extras que Esteban pida en cualquier chat o sesión. Antes de programar uno, cuenta lo que ya hay ese día en `publicaciones/` y en Metricool. Si se pasa, prográmalo para el día siguiente y díselo a Esteban.
+- **Video largo horizontal día de por medio, siempre** (5–7 min, 19:30). No cuenta en el tope.
+- Shorts de 30–45 s, gancho en los primeros 2 s, número de "EXPEDIENTE #N" y cierre con pregunta de SÍ o NO.
