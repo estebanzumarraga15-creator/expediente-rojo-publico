@@ -1,0 +1,1413 @@
+{
+ "titulo_archivo": "El tunel de 80 metros que vacio el Banco Central de Brasil",
+ "marca": "expediente_rojo",
+ "formato": "horizontal",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "etiqueta": "Robo real · 2005",
+   "titulo": [
+    "Cavaron 80 metros",
+    "bajo la calle…",
+    "y vaciaron el banco"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "FORTALEZA · R$164,7 MILLONES",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 1560,
+     "y": 600,
+     "escala": 1.1,
+     "anim": "cruzar",
+     "desde": [
+      1560,
+      600
+     ],
+     "hasta": [
+      1560,
+      600
+     ],
+     "visible_desde_inicio": true,
+     "fajos": 6
+    }
+   ],
+   "voz": "Ochenta metros de túnel, tres meses cavando… y nadie en la calle se dio cuenta."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 800,
+     "y": 430,
+     "mes": "Agosto",
+     "dia": 8,
+     "anio": 2005,
+     "anim": "caer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Un lunes de agosto de dos mil cinco, los empleados del Banco Central en Fortaleza abren la bóveda.",
+   "subtitulo": "Un lunes de agosto de 2005, los empleados del Banco Central en Fortaleza abren la bóveda."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 800,
+     "y": 520,
+     "texto": "?",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 800,
+     "y": 300,
+     "texto": "3,5 TONELADAS",
+     "tamano": 110,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "Y encuentran un hueco en el piso. Por ahí se fueron más de tres toneladas de billetes.",
+   "subtitulo": "Y encuentran un hueco en el piso. Por ahí se fueron más de 3 toneladas de billetes."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 180,
+     "texto": "0 DISPAROS",
+     "color": "verde",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 300,
+     "texto": "0 ALARMAS",
+     "color": "verde",
+     "anim": "aparecer",
+     "en": 1.6
+    }
+   ],
+   "voz": "Sin un solo disparo, sin rehenes y sin que sonara una alarma. Esto es lo que pasó."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 470,
+     "texto": "EXPEDIENTE ABIERTO",
+     "tamano": 100,
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Abramos el expediente del robo al Banco Central de Fortaleza."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 200,
+     "texto": "FORTALEZA · BRASIL",
+     "anim": "subir",
+     "en": 0.2
+    },
+    {
+     "cosa": "punto",
+     "x": 1300,
+     "y": 560,
+     "texto": "BANCO CENTRAL",
+     "anim": "aparecer",
+     "en": 2.0,
+     "parpadear": true
+    }
+   ],
+   "voz": "Fortaleza, al noreste de Brasil. Una de las ciudades más grandes del país, con playa, sol… y una sede del Banco Central."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 960,
+     "y": 520,
+     "fajos": 5,
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Ahí se guardaba dinero de verdad: billetes que llegaban de los bancos para ser revisados, contados o destruidos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "casa",
+     "x": 960,
+     "y": 560,
+     "anim": "caer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 160,
+     "texto": "RUA 25 DE MARÇO",
+     "anim": "aparecer",
+     "en": 1.8
+    }
+   ],
+   "voz": "A pocas cuadras, en la calle Veinticinco de Marzo, alguien alquila una casa a inicios de ese año.",
+   "subtitulo": "A pocas cuadras, en la calle 25 de Marzo, alguien alquila una casa a inicios de ese año."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "foco": [
+    960,
+    500
+   ],
+   "elementos": [
+    {
+     "cosa": "casa",
+     "x": 960,
+     "y": 560,
+     "texto": "GRAMA SINTÉTICA",
+     "anim": "aparecer",
+     "en": 0.1
+    }
+   ],
+   "voz": "En la fachada ponen un letrero: una empresa que vende césped sintético."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "casa",
+     "x": 700,
+     "y": 560,
+     "texto": "GRAMA SINTÉTICA",
+     "anim": "aparecer",
+     "en": 0.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1450,
+     "y": 380,
+     "texto": "SACOS DE TIERRA",
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 1.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1450,
+     "y": 520,
+     "texto": "= ROLLOS DE CÉSPED",
+     "color": "verde",
+     "anim": "aparecer",
+     "en": 2.6
+    }
+   ],
+   "voz": "¿Por qué césped? Porque explica perfecto los camiones, los sacos y la tierra que entra y sale todo el día."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 1450,
+     "y": 600,
+     "tipo": "palito",
+     "pose": "normal",
+     "anim": "subir",
+     "en": 0.3
+    },
+    {
+     "cosa": "casa",
+     "x": 650,
+     "y": 560,
+     "texto": "GRAMA SINTÉTICA",
+     "anim": "aparecer",
+     "en": 0.0
+    }
+   ],
+   "voz": "Los vecinos ven a hombres trabajando. Nada raro. Al fin y al cabo, es una empresa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "pala",
+     "x": 960,
+     "y": 520,
+     "anim": "aparecer",
+     "en": 0.2
+    }
+   ],
+   "voz": "Pero lo que de verdad pasaba estaba debajo del piso."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "x": 0,
+     "y": 0,
+     "puntos": [
+      [
+       200,
+       620
+      ],
+      [
+       1720,
+       620
+      ]
+     ],
+     "dur_mov": 3.5,
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 330,
+     "texto": "~80 m",
+     "tamano": 140,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 1.5
+    }
+   ],
+   "voz": "Desde la casa empiezan a cavar un túnel en dirección al banco. Mide unos ochenta metros.",
+   "subtitulo": "Desde la casa empiezan a cavar un túnel en dirección al banco. Mide unos 80 metros."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 300,
+     "texto": "3 MESES CAVANDO",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Pasa por debajo de calles con tráfico, durante unos tres meses de trabajo.",
+   "subtitulo": "Pasa por debajo de calles con tráfico, durante unos 3 meses de trabajo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 340,
+     "texto": "VIGAS DE MADERA",
+     "anim": "subir",
+     "en": 0.4
+    }
+   ],
+   "voz": "Y no es un hueco cualquiera. Tiene vigas de madera para que no se derrumbe."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 700,
+     "y": 330,
+     "texto": "LUZ ELÉCTRICA",
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1250,
+     "y": 330,
+     "texto": "AIRE ACONDICIONADO",
+     "color": "azul",
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "Tiene luz eléctrica a lo largo del camino… y, según los reportes, hasta aire acondicionado."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 760,
+     "y": 650,
+     "tipo": "palito",
+     "pose": "brazos_arriba",
+     "escala": 0.45,
+     "anim": "cruzar",
+     "desde": [
+      300,
+      650
+     ],
+     "hasta": [
+      1500,
+      650
+     ],
+     "dur_mov": 5
+    }
+   ],
+   "voz": "Era tan estrecho que había que avanzar casi arrastrándose. Ni hablar de la claustrofobia."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "pala",
+     "x": 600,
+     "y": 520,
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 1300,
+     "y": 450,
+     "texto": "TONELADAS",
+     "tamano": 110,
+     "sub": "de tierra en sacos",
+     "anim": "aparecer",
+     "en": 1.5
+    }
+   ],
+   "voz": "Imagínate el trabajo: sacar toneladas de tierra en sacos, sin que nadie en la calle sospeche."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "camara": "acercar",
+   "foco": [
+    1500,
+    400
+   ],
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "x": 0,
+     "y": 0,
+     "puntos": [
+      [
+       200,
+       620
+      ],
+      [
+       1600,
+       620
+      ],
+      [
+       1600,
+       200
+      ]
+     ],
+     "dur_mov": 3.5,
+     "en": 0.2,
+     "color": "rojo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1300,
+     "y": 160,
+     "texto": "BÓVEDA",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 3.0
+    }
+   ],
+   "voz": "El túnel termina justo debajo de la bóveda. Ahora falta lo más difícil: atravesar el piso de concreto."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 500,
+     "y": 450,
+     "mes": "Agosto",
+     "dia": "6-7",
+     "anio": 2005,
+     "anim": "caer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1050,
+     "y": 450,
+     "texto": "FIN DE SEMANA",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 2.0
+    }
+   ],
+   "voz": "Eligen un fin de semana. Entre el sábado seis y el domingo siete de agosto, rompen el piso y entran.",
+   "subtitulo": "Eligen un fin de semana. Entre el sábado 6 y el domingo 7 de agosto, rompen el piso y entran."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 800,
+     "y": 600,
+     "texto": "R$50",
+     "fajos": 6,
+     "anim": "subir",
+     "en": 0.4
+    }
+   ],
+   "voz": "Adentro hay contenedores llenos de billetes de cincuenta reales. Billetes usados.",
+   "subtitulo": "Adentro hay contenedores llenos de billetes de 50 reales. Billetes usados."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 500,
+     "y": 600,
+     "texto": "R$50",
+     "fajos": 3,
+     "anim": "aparecer"
+    },
+    {
+     "cosa": "sello",
+     "x": 1050,
+     "y": 450,
+     "texto": "SIN RASTRO",
+     "anim": "aparecer",
+     "en": 2.2
+    }
+   ],
+   "voz": "Y ahí está el detalle: esos billetes no tenían números en secuencia. Rastrearlos sería casi imposible."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 600,
+     "y": 620,
+     "escala": 0.6,
+     "fajos": 3,
+     "anim": "cruzar",
+     "desde": [
+      1600,
+      620
+     ],
+     "hasta": [
+      300,
+      620
+     ],
+     "dur_mov": 4
+    },
+    {
+     "cosa": "texto",
+     "x": 1300,
+     "y": 330,
+     "texto": "3.500 kg",
+     "tamano": 130,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 2.6
+    }
+   ],
+   "voz": "Cargan billete tras billete por el túnel. Al final se llevan unos tres mil quinientos kilos.",
+   "subtitulo": "Cargan billete tras billete por el túnel. Al final se llevan unos 3.500 kilos."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 420,
+     "texto": "= 2 AUTOS",
+     "tamano": 150,
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 640,
+     "texto": "…EN BILLETES",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 1.3
+    }
+   ],
+   "voz": "Más o menos lo que pesan dos autos. En papel."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 300,
+     "texto": "R$156 M",
+     "tamano": 100,
+     "color": "gris",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 560,
+     "texto": "R$164,7 M",
+     "tamano": 170,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 3.5
+    }
+   ],
+   "voz": "La policía estimó primero ciento cincuenta y seis millones de reales. Luego el banco dio la cifra oficial: ciento sesenta y cuatro coma siete millones.",
+   "subtitulo": "La policía estimó primero 156 millones de reales. Luego el banco dio la cifra oficial: 164,7 millones."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "sello",
+     "x": 800,
+     "y": 470,
+     "texto": "RÉCORD EN BRASIL",
+     "tamano": 100,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.4
+    }
+   ],
+   "voz": "Se convirtió en el mayor robo a un banco en la historia de Brasil."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 650,
+     "y": 450,
+     "texto": "ROBO",
+     "tamano": 130,
+     "color": "gris",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "texto",
+     "x": 1300,
+     "y": 450,
+     "texto": "FURTO",
+     "tamano": 150,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "Un detalle curioso: en Brasil no lo llaman robo, sino furto. Porque nadie fue amenazado ni herido."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "casa",
+     "x": 600,
+     "y": 560,
+     "texto": "GRAMA SINTÉTICA",
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 1350,
+     "y": 420,
+     "texto": "¿SÍ o NO?",
+     "tamano": 130,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 1.4
+    }
+   ],
+   "voz": "Antes de seguir, dime: ¿tú habrías sospechado de esa casa de césped sintético? Comenta SÍ o NO."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 500,
+     "y": 450,
+     "mes": "Agosto",
+     "dia": 8,
+     "anio": 2005,
+     "anim": "caer",
+     "en": 0.2
+    },
+    {
+     "cosa": "signo",
+     "x": 1100,
+     "y": 450,
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "El lunes ocho de agosto llegan los empleados. Y encuentran el hueco en el piso de la bóveda.",
+   "subtitulo": "El lunes 8 de agosto llegan los empleados. Y encuentran el hueco en el piso de la bóveda."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "x": 0,
+     "y": 0,
+     "puntos": [
+      [
+       1650,
+       200
+      ],
+      [
+       1650,
+       620
+      ],
+      [
+       250,
+       620
+      ]
+     ],
+     "dur_mov": 3.5,
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 450,
+     "y": 330,
+     "texto": "CASA VACÍA",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 3.0
+    }
+   ],
+   "voz": "Siguen el túnel… y salen en la casa de césped sintético. Ya no hay nadie."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 1350,
+     "y": 620,
+     "tipo": "detective",
+     "animo": "pensando",
+     "lupa": true,
+     "anim": "subir",
+     "en": 0.3
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 650,
+     "y": 380,
+     "texto": "POLICÍA FEDERAL",
+     "color": "azul",
+     "anim": "aparecer",
+     "en": 1.2
+    }
+   ],
+   "voz": "La Policía Federal abre la investigación. Y encuentra rastros: herramientas, tierra, huellas."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "x": 0,
+     "y": 0,
+     "puntos": [
+      [
+       400,
+       600
+      ],
+      [
+       900,
+       450
+      ],
+      [
+       1500,
+       300
+      ]
+     ],
+     "dur_mov": 3,
+     "en": 0.3
+    },
+    {
+     "cosa": "billetes",
+     "x": 1500,
+     "y": 560,
+     "escala": 0.6,
+     "fajos": 3,
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "Pero el dinero ya está repartido. Y empieza a salir de Fortaleza hacia otros estados."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 960,
+     "y": 470,
+     "anim": "aparecer",
+     "en": 0.3,
+     "flotar": true
+    }
+   ],
+   "voz": "¿Cómo encuentras billetes usados, sin números en secuencia, repartidos por medio país?"
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 700,
+     "y": 600,
+     "tipo": "palito",
+     "pose": "brazos_arriba",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1350,
+     "y": 400,
+     "texto": "PAGO EN EFECTIVO",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 2.0
+    }
+   ],
+   "voz": "La pista llegó rápido: alguien compró varios carros en una concesionaria… pagando en efectivo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 260,
+     "texto": "MINAS GERAIS",
+     "anim": "subir",
+     "en": 0.2
+    },
+    {
+     "cosa": "billetes",
+     "x": 960,
+     "y": 600,
+     "fajos": 4,
+     "anim": "aparecer",
+     "en": 1.8
+    }
+   ],
+   "voz": "Cuatro días después del robo, en Minas Gerais, la policía detiene un camión cargado de carros… con millones escondidos."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 450,
+     "texto": "EL BOTÍN",
+     "tamano": 150,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.4
+    }
+   ],
+   "voz": "Y aquí la historia se pone oscura. Porque cuando robas tanto dinero, otros criminales también lo quieren."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 260,
+     "texto": "SÃO PAULO · 2005",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "signo",
+     "x": 960,
+     "y": 560,
+     "texto": "!",
+     "anim": "aparecer",
+     "en": 2.0
+    }
+   ],
+   "voz": "Unos dos meses después, uno de los señalados como financistas del túnel es secuestrado en São Paulo.",
+   "subtitulo": "Unos 2 meses después, uno de los señalados como financistas del túnel es secuestrado en São Paulo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 450,
+     "texto": "R$2 MILLONES",
+     "tamano": 130,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 720,
+     "texto": "SIN VIDA",
+     "tamano": 70,
+     "anim": "aparecer",
+     "en": 3.0
+    }
+   ],
+   "voz": "Su familia paga cerca de dos millones de reales de rescate. Aun así, lo encuentran sin vida.",
+   "subtitulo": "Su familia paga cerca de 2 millones de reales de rescate. Aun así, lo encuentran sin vida."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 400,
+     "texto": "SECUESTROS POR EL BOTÍN",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.4
+    }
+   ],
+   "voz": "No fue el único. Durante años hubo extorsiones y secuestros entre criminales por quedarse con el botín."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 960,
+     "y": 600,
+     "tipo": "detective",
+     "animo": "enojado",
+     "lupa": true,
+     "anim": "subir",
+     "en": 0.2
+    }
+   ],
+   "voz": "Mientras tanto, la policía sigue cayendo sobre la banda, uno por uno."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 650,
+     "y": 480,
+     "texto": "FEB. 2008",
+     "tamano": 140,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 450,
+     "texto": "BRASILIA",
+     "anim": "aparecer",
+     "en": 2.0
+    }
+   ],
+   "voz": "En febrero de dos mil ocho detienen en Brasilia a uno de los señalados como líderes, apodado Alemão.",
+   "subtitulo": "En febrero de 2008 detienen en Brasilia a uno de los señalados como líderes, apodado Alemão."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 450,
+     "texto": "17 AÑOS",
+     "tamano": 160,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.3,
+     "sub": "después, seguían las capturas"
+    }
+   ],
+   "voz": "Y las capturas siguieron por casi dos décadas. Una mujer fue detenida diecisiete años después del robo.",
+   "subtitulo": "Y las capturas siguieron por casi dos décadas. Una mujer fue detenida 17 años después del robo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 500,
+     "y": 450,
+     "texto": "133",
+     "tamano": 170,
+     "color": "blanco",
+     "anim": "aparecer",
+     "en": 0.3,
+     "sub": "acusados"
+    },
+    {
+     "cosa": "texto",
+     "x": 1100,
+     "y": 450,
+     "texto": "28",
+     "tamano": 170,
+     "color": "gris",
+     "anim": "aparecer",
+     "en": 2.3,
+     "sub": "procesos"
+    }
+   ],
+   "voz": "Según la Justicia Federal en Ceará, hubo ciento treinta y tres acusados en veintiocho procesos.",
+   "subtitulo": "Según la Justicia Federal en Ceará, hubo 133 acusados en 28 procesos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 500,
+     "y": 450,
+     "texto": "119",
+     "tamano": 170,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.3,
+     "sub": "condenados"
+    },
+    {
+     "cosa": "texto",
+     "x": 1100,
+     "y": 450,
+     "texto": "31",
+     "tamano": 170,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 2.5,
+     "sub": "por el robo"
+    }
+   ],
+   "voz": "Ciento diecinueve fueron condenados. Treinta y uno, por el robo en sí. Los demás, por esconder o mover el dinero.",
+   "subtitulo": "119 fueron condenados. 31, por el robo en sí. Los demás, por esconder o mover el dinero."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 500,
+     "y": 560,
+     "fajos": 2,
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "texto",
+     "x": 1100,
+     "y": 450,
+     "texto": "R$25 M",
+     "tamano": 150,
+     "color": "verde",
+     "anim": "aparecer",
+     "en": 2.4,
+     "sub": "recuperados"
+    }
+   ],
+   "voz": "¿Y el dinero? Según el diario O Povo, el banco recuperó unos veinticinco millones de reales.",
+   "subtitulo": "¿Y el dinero? Según el diario O Povo, el banco recuperó unos 25 millones de reales."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 800,
+     "y": 380,
+     "texto": "15 %",
+     "tamano": 170,
+     "color": "verde",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 800,
+     "y": 640,
+     "texto": "EL RESTO: NUNCA APARECIÓ",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 2.4
+    }
+   ],
+   "voz": "Eso es apenas un quince por ciento. El resto, más de cien millones, nunca apareció.",
+   "subtitulo": "Eso es apenas un 15 %. El resto, más de 100 millones, nunca apareció."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 450,
+     "texto": "DEL EXPEDIENTE A LA PANTALLA",
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Una historia así no podía quedarse en los periódicos."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 380,
+     "texto": "2011",
+     "tamano": 150,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 620,
+     "texto": "PELÍCULA",
+     "anim": "subir",
+     "en": 1.8
+    }
+   ],
+   "voz": "En dos mil once se estrenó la película Asalto al Banco Central, rodada en Ceará y en Río de Janeiro.",
+   "subtitulo": "En 2011 se estrenó la película Asalto al Banco Central, rodada en Ceará y en Río de Janeiro."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 380,
+     "texto": "3 TONELADA$",
+     "tamano": 130,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 620,
+     "texto": "SERIE DOCUMENTAL · 2022",
+     "anim": "subir",
+     "en": 2.0
+    }
+   ],
+   "voz": "Y en dos mil veintidós, Netflix lanzó la serie documental Tres Toneladas, en tres episodios.",
+   "subtitulo": "Y en 2022, Netflix lanzó la serie documental 3 Tonelada$, en 3 episodios."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 330,
+     "texto": "20 AÑOS DESPUÉS",
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Hoy el túnel ya no existe, pero en Fortaleza todavía se habla de él como si hubiera sido ayer."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "camara": "fija",
+   "sin_puerta": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 500,
+     "y": 250,
+     "texto": "CASA FALSA",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 250,
+     "texto": "80 m DE TÚNEL",
+     "anim": "aparecer",
+     "en": 1.6
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 500,
+     "y": 650,
+     "texto": "3 MESES",
+     "anim": "aparecer",
+     "en": 3.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 650,
+     "texto": "R$164,7 M",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 4.2
+    }
+   ],
+   "voz": "Repasemos: una casa falsa, ochenta metros de túnel, tres meses cavando y ciento sesenta y cuatro millones de reales.",
+   "subtitulo": "Repasemos: una casa falsa, 80 metros de túnel, 3 meses cavando y 164 millones de reales."
+  },
+  {
+   "tipo": "cine",
+   "escenario": "cielo_noche",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 960,
+     "y": 470,
+     "anim": "aparecer",
+     "en": 0.3
+    }
+   ],
+   "voz": "Un plan casi perfecto para entrar. El problema fue todo lo que vino después de salir."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "boveda",
+   "elementos": [
+    {
+     "cosa": "sello",
+     "x": 800,
+     "y": 470,
+     "texto": "CASO ABIERTO",
+     "anim": "aparecer",
+     "en": 0.5
+    }
+   ],
+   "voz": "Porque esconder un túnel fue fácil. Esconder ciento cuarenta millones de reales… no tanto.",
+   "subtitulo": "Porque esconder un túnel fue fácil. Esconder 140 millones de reales… no tanto."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "tunel",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 300,
+     "texto": "¿APARECERÁ",
+     "tamano": 110,
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 430,
+     "texto": "EL RESTO?",
+     "tamano": 120,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.4
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 760,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.4
+    }
+   ],
+   "voz": "¿Crees que algún día encontrarán el resto del dinero? Comenta SÍ o NO. Y sígueme en Expediente Rojo para el próximo caso."
+  }
+ ],
+ "fuentes": [
+  "https://www.meionews.com/ceara/policia/r-165-milhoes-e-mais-de-100-presos-maior-furto-do-brasil-completa-20-anos-538385",
+  "https://mais.opovo.com.br/reportagens-especiais/furto-banco-central-fortaleza-15-anos/2020/08/07/do-que-a-quadrilha-levou--banco-central-conseguiu-recuperar-r--24-9-milhoes.html",
+  "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+  "https://diariodonordeste.verdesmares.com.br/seguranca/furto-ao-banco-central-em-fortaleza-o-crime-que-entrou-para-a-historia-completa-20-anos-relembre-1.3677472",
+  "https://diariodonordeste.verdesmares.com.br/seguranca/justica-federal-condenou-119-reus-por-ligacao-com-o-furto-ao-bc-1.2973450",
+  "https://www2.senado.leg.br/jspui/bitstream/id/392539/2/complemento_1.htm",
+  "https://about.netflix.com/es_es/news/the-documentary-3-tonusd-the-great-robbery-of-brazils-central-bank-is-now",
+  "https://en.wikipedia.org/wiki/Banco_Central_burglary_at_Fortaleza"
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "El túnel de 80 metros que vació el Banco Central de Brasil",
+   "descripcion": "Agosto de 2005, Fortaleza: una banda alquila una casa, la disfraza de empresa de césped sintético y cava un túnel de unos 80 metros hasta la bóveda del Banco Central. Se llevan R$164,7 millones en billetes de 50 sin disparar un tiro. Solo se recuperó cerca del 15 %. ¿Crees que algún día aparecerá el resto? SÍ o NO 👇\nFuentes: Banco Central (vía Senado), O Povo, Diário do Nordeste, Justicia Federal de Ceará, Netflix.\n#expedienterojo #robos #brasil #truecrime #historiareal",
+   "etiquetas": [
+    "robo al banco central",
+    "fortaleza brasil",
+    "tunel banco central",
+    "3 toneladas netflix",
+    "robos famosos",
+    "true crime en español",
+    "historia real",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Alquilaron una casa, pusieron un letrero de césped sintético y cavaron 80 metros por debajo de la calle hasta la bóveda del Banco Central de Brasil. Se llevaron 3,5 toneladas de billetes… y casi todo sigue sin aparecer.\n¿Crees que algún día encontrarán el resto? Comenta SÍ o NO 👇 #expedienterojo",
+  "tiktok": "Cavaron 80 metros bajo la calle y vaciaron el Banco Central de Brasil. ¿Aparecerá el resto del dinero? SÍ o NO 👇 #truecrime #brasil #expedienterojo",
+  "instagram": "Fortaleza, 2005: una casa falsa, un túnel de 80 metros y R$164,7 millones que salieron de la bóveda sin un solo disparo.\n¿Crees que algún día encontrarán el resto? SÍ o NO 👇\n#truecrime #robos #brasil #historiareal #misterio #expedienterojo",
+  "comentario_fijado": "¿Crees que algún día encontrarán los más de 100 millones que faltan? Comenta SÍ o NO 🔎 ¿Qué otro robo famoso abro?",
+  "hora": "Domingo 20 de diciembre de 2026 a las 19:30 (hora de Ecuador)"
+ }
+}

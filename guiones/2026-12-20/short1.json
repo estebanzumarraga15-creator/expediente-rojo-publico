@@ -1,0 +1,329 @@
+{
+ "titulo_archivo": "El oro de Atahualpa Llanganates parte 1",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "camara": "acercar",
+   "etiqueta": "EXPEDIENTE #1",
+   "titulo": [
+    "Pagó un cuarto",
+    "lleno de oro…",
+    "y lo mataron igual"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "LLANGANATES · PARTE 1 DE 3",
+   "y_mano": 760,
+   "elementos": [
+    {
+     "cosa": "oro",
+     "x": 540,
+     "y": 1150,
+     "escala": 1.25,
+     "anim": "cruzar",
+     "desde": [
+      540,
+      1150
+     ],
+     "hasta": [
+      540,
+      1150
+     ],
+     "visible_desde_inicio": true,
+     "flotar": true
+    }
+   ],
+   "voz": "Llenó un cuarto de oro para salvarse… y lo mataron igual."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 860,
+     "mes": "Noviembre",
+     "dia": 16,
+     "anio": 1532,
+     "anim": "caer",
+     "en": 0.1,
+     "flotar": true
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1420,
+     "texto": "CAJAMARCA",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 1.6
+    }
+   ],
+   "voz": "Mil quinientos treinta y dos. En Cajamarca, Pizarro captura al inca Atahualpa.",
+   "subtitulo": "1532. En Cajamarca, Pizarro captura al inca Atahualpa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "y_mano": 700,
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 980,
+     "texto": "1× ORO",
+     "tamano": 140,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.3
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1220,
+     "texto": "2× PLATA",
+     "tamano": 140,
+     "color": "blanco",
+     "anim": "aparecer",
+     "en": 2.0
+    }
+   ],
+   "voz": "Ofrece llenar el cuarto de oro una vez, y de plata dos veces."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1100
+   ],
+   "elementos": [
+    {
+     "cosa": "oro",
+     "x": 540,
+     "y": 1150,
+     "escala": 0.8,
+     "anim": "cruzar",
+     "desde": [
+      -250,
+      1250
+     ],
+     "hasta": [
+      540,
+      1120
+     ],
+     "dur_mov": 2.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 760,
+     "texto": "EL RESCATE",
+     "anim": "aparecer",
+     "en": 1.4
+    }
+   ],
+   "voz": "Y cumple. Llega oro de todo el imperio."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "marca_mano": false,
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 900,
+     "mes": "Julio",
+     "dia": 26,
+     "anio": 1533,
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1320,
+     "texto": "EJECUTADO",
+     "anim": "aparecer",
+     "en": 2.4
+    }
+   ],
+   "voz": "Spoiler: no sirvió. En julio de mil quinientos treinta y tres lo ejecutan.",
+   "subtitulo": "Spoiler: no sirvió. En julio de 1533 lo ejecutan."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 700,
+     "texto": "RUMIÑAHUI",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 0.2
+    },
+    {
+     "cosa": "oro",
+     "x": 540,
+     "y": 1200,
+     "escala": 0.7,
+     "anim": "cruzar",
+     "desde": [
+      700,
+      1200
+     ],
+     "hasta": [
+      1350,
+      1100
+     ],
+     "en": 1.8,
+     "dur_mov": 2.5
+    }
+   ],
+   "voz": "Cuenta la leyenda que Rumiñahui traía más oro… y dio media vuelta."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "foco": [
+    540,
+    900
+   ],
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 540,
+     "y": 950,
+     "anim": "aparecer",
+     "en": 0.3,
+     "flotar": true
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1400,
+     "texto": "LEYENDA",
+     "color": "amarillo",
+     "tamano": 80,
+     "anim": "aparecer",
+     "en": 1.6
+    }
+   ],
+   "voz": "Lo habría escondido en los Llanganates, montañas de niebla del Ecuador."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "marca_mano": false,
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 1000,
+     "texto": "1535",
+     "tamano": 170,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1300,
+     "texto": "NUNCA HABLÓ",
+     "anim": "subir",
+     "en": 2.6
+    }
+   ],
+   "voz": "Lo torturaron. Murió en mil quinientos treinta y cinco sin hablar.",
+   "subtitulo": "Lo torturaron. Murió en 1535 sin hablar."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "pergamino",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.9,
+     "anim": "subir",
+     "en": 0.2,
+     "dur_mov": 3.0
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 700,
+     "texto": "¿SIGUE AHÍ?",
+     "tamano": 110,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.4
+    }
+   ],
+   "voz": "¿El oro sigue ahí? Comenta SÍ o NO. Mañana, parte dos: el español que se hizo rico de la nada. Sígueme en Expediente Rojo."
+  }
+ ],
+ "fuentes": [
+  "https://www.elcomercio.com/tendencias/cultura/llanganates-tesoro-inca-atahualpa/",
+  "https://www.worldhistory.org/trans/es/2-704/pizarro-y-atahualpa-la-maldicion-inca-del-oro-perd/",
+  "https://en.wikipedia.org/wiki/Treasure_of_the_Llanganatis",
+  "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)",
+  "https://www.elcomercio.com/tendencias/buscadores-tesoro-inca-atahualpa-incas/"
+ ],
+ "publicacion": {
+  "youtube": {
+   "titulo": "Pagó un cuarto lleno de oro… y lo mataron igual",
+   "descripcion": "Cajamarca, 1532: Atahualpa ofrece llenar un cuarto de oro y dos de plata por su libertad. Lo ejecutan el 26 de julio de 1533. Cuenta la leyenda que Rumiñahui escondió el resto del oro en los Llanganates (Ecuador) y murió en 1535 sin revelar dónde. ¿Crees que sigue ahí? SÍ o NO 👇 Parte 1 de 3.\nFuentes: El Comercio (Ecuador), World History Encyclopedia, Wikipedia.\n#shorts #expedienterojo #llanganates #tesoroinca #ecuador",
+   "etiquetas": [
+    "tesoro de los llanganates",
+    "oro de atahualpa",
+    "rumiñahui",
+    "tesoro inca",
+    "misterios de ecuador",
+    "leyendas ecuatorianas",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Atahualpa llenó un cuarto de oro para salvar su vida… y lo ejecutaron igual. Cuenta la leyenda que Rumiñahui escondió el resto en los Llanganates y nunca dijo dónde. Parte 1 de 3: mañana, el español que se hizo rico de la nada.\n¿Crees que ese oro sigue ahí? Comenta SÍ o NO 👇 #expedienterojo",
+  "tiktok": "Pagó un cuarto lleno de oro… y lo mataron igual. ¿El resto sigue escondido en los Llanganates? SÍ o NO 👇 #llanganates #tesoroinca #expedienterojo",
+  "instagram": "Cajamarca, 1532: un cuarto de oro y dos de plata por la vida de Atahualpa. No sirvió.\nCuenta la leyenda que Rumiñahui escondió el resto en los Llanganates.\n¿Crees que sigue ahí? SÍ o NO 👇\n#llanganates #tesoroinca #ecuador #misterio #expedienterojo",
+  "comentario_fijado": "¿Crees que el oro de Rumiñahui sigue en los Llanganates? Comenta SÍ o NO 🔎 Mañana, parte 2: el derrotero de Valverde.",
+  "hora": "Domingo 20 de diciembre de 2026 a las 12:00 (hora de Ecuador)"
+ }
+}
