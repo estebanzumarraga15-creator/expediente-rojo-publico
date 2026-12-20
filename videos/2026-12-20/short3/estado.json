@@ -1,6 +1,6 @@
 {
   "revision": "ok",
-  "duracion_seg": 45.2,
-  "archivo": "Por que salen las ojeras.mp4",
-  "notas": "Hecho en el chat con Esteban (estilo ilustrado, inspirado en reels de Proyecto Atom). 1080x1920 con audio. Programado a las 18:00 a pedido de Esteban, entre short2 (16:00) y el largo (19:30)."
+  "duracion_seg": 56.0,
+  "archivo": "Por que salen las ojeras voz Antonio.mp4",
+  "notas": "Hecho en el chat con Esteban (estilo ilustrado, inspirado en reels de Proyecto Atom). 1080x1920 con audio. Programado a las 18:00 a pedido de Esteban, entre short2 (16:00) y el largo (19:30). Voz cambiada a ElevenLabs (Antonio) a las 14:20; pausas largas acortadas para quedar en 56 s."
 }
