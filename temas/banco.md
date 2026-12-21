@@ -17,3 +17,14 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - ¿Por qué los aviones no vuelan en línea recta? (hecho 2026-12-19)
 - ¿Qué pasaría si internet se apagara un día? (hecho 2026-12-20)
 - Serie "Por dentro de…": tu celular, un cajero automático, el microondas.
+
+**Sugeridos por el analista (2026-12-20, por tendencia)**
+- El Mencho: ascenso y caída del líder del CJNG (abatido el 22/02/2026; top de búsquedas en México 2026) — largo del 22/12 (sugerido por el analista)
+- Los niños Sodder: desaparecieron la Nochebuena de 1945 y nunca se supo de ellos (sugerido por el analista)
+- La tregua de Navidad de 1914: cuando los soldados dejaron de disparar (sugerido por el analista)
+- ¿Qué es un "therian"? El viral más buscado de 2026, explicado (sugerido por el analista)
+- El expediente de GTA VI: el juego más esperado y sus filtraciones (sugerido por el analista)
+- Hantavirus: qué es y por qué fue tan buscado en 2026 (curiosidad de ciencia, sin alarmismo) (sugerido por el analista)
+- Pablo Escobar y sus hipopótamos: el problema que dejó en Colombia (sugerido por el analista)
+- Celebrity Number Six: la cara misteriosa que internet tardó años en identificar (sugerido por el analista)
+- "Farmear aura": de dónde salió la frase del año (sugerido por el analista)

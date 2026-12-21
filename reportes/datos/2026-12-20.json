@@ -1,0 +1,44 @@
+{
+  "fecha_reporte": "2026-12-20",
+  "fuente": "Metricool (marca rolas_new, blogId 3160853), consultado 2026-12-20 20:15 hora Ecuador",
+  "periodo_actual": ["2026-12-14", "2026-12-20"],
+  "periodo_anterior": ["2026-12-07", "2026-12-13"],
+  "youtube_evolucion": {
+    "columnas": ["subscribers", "videoViews", "videos", "gained", "lost", "evdate"],
+    "filas": [
+      ["790.0", "244.0", "1.0", "1.0", "0.0", "20261215"],
+      ["790.0", "2211.0", null, "0.0", "0.0", "20261216"],
+      ["790.0", "31.0", null, "0.0", "0.0", "20261217"],
+      ["790.0", null, null, null, null, "20261218"],
+      ["794.0", null, null, null, null, "20261219"],
+      ["803.0", null, null, null, null, "20261220"]
+    ],
+    "semana_anterior": [["0.0", "0.0", "0.0", "0.0", "0.0", "20261206"]]
+  },
+  "youtube_videos_publicados_en_rango": [
+    ["20261215160529", "LjfmE8S8a6U", "¿Quién fue el narco mas temido del planeta?", null, null, null, null, null, null]
+  ],
+  "youtube_videos_18_al_20": [],
+  "instagram_reels_14_al_21": [],
+  "facebook_reels_14_al_21": [],
+  "nota": "Metricool aún no devuelve métricas por video de los Shorts publicados del 18 al 20 (ni vistas, ni duración media, ni vistos/deslizados). Las vistas diarias del canal llegan solo hasta el 17. No hay acceso directo a YouTube Studio desde la rutina.",
+  "piezas": [
+    {"fecha": "2026-12-15", "id": "narco", "tipo": "historia oscura (narco)", "origen": "tendencia", "titulo": "¿Quién fue el narco mas temido del planeta?"},
+    {"fecha": "2026-12-18", "id": "short1", "tipo": "misterio", "origen": "cronograma", "titulo": "Villa Epecuén"},
+    {"fecha": "2026-12-18", "id": "carceles", "tipo": "curiosidad", "origen": "tendencia", "titulo": "Las 5 cárceles más seguras del mundo"},
+    {"fecha": "2026-12-18", "id": "alcatraz", "tipo": "misterio", "origen": "tendencia", "titulo": "Escaparon de Alcatraz con cucharas"},
+    {"fecha": "2026-12-18", "id": "earhart", "tipo": "misterio", "origen": "tendencia", "titulo": "Amelia Earhart"},
+    {"fecha": "2026-12-19", "id": "prueba_cine", "tipo": "misterio", "origen": "tendencia", "titulo": "MH370"},
+    {"fecha": "2026-12-19", "id": "short1", "tipo": "misterio", "origen": "cronograma", "titulo": "Mary Celeste"},
+    {"fecha": "2026-12-19", "id": "short3", "tipo": "misterio", "origen": "tendencia", "titulo": "Paso Diátlov"},
+    {"fecha": "2026-12-19", "id": "short2", "tipo": "curiosidad", "origen": "cronograma", "titulo": "Aviones no vuelan en línea recta"},
+    {"fecha": "2026-12-19", "id": "madoff_extra", "tipo": "historia oscura (fraude)", "origen": "tendencia", "titulo": "Madoff"},
+    {"fecha": "2026-12-19", "id": "short4", "tipo": "tecnología", "origen": "tendencia", "titulo": "Cómo sabe TikTok lo que te gusta"},
+    {"fecha": "2026-12-19", "id": "alcatraz_extra", "tipo": "misterio", "origen": "tendencia", "titulo": "Alcatraz (cine)"},
+    {"fecha": "2026-12-20", "id": "short1", "tipo": "misterio", "origen": "cronograma", "titulo": "Llanganates parte 1"},
+    {"fecha": "2026-12-20", "id": "short2", "tipo": "curiosidad", "origen": "cronograma", "titulo": "¿Qué pasaría si se apaga internet?"},
+    {"fecha": "2026-12-20", "id": "short3", "tipo": "curiosidad", "origen": "tendencia", "titulo": "Por qué salen las ojeras"},
+    {"fecha": "2026-12-20", "id": "largo", "tipo": "misterio", "origen": "cronograma", "titulo": "Robo al Banco Central de Fortaleza (largo)"}
+  ],
+  "criterio_origen": "tendencia = tema elegido por estar viral o por pedido directo de Esteban siguiendo lo que pega (extras); cronograma = tema del plan diario (efeméride, banco, miniserie)."
+}
