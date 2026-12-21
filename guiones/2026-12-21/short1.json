@@ -1,0 +1,313 @@
+{
+ "titulo_archivo": "El derrotero de Valverde Llanganates parte 2",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "etiqueta": "EXPEDIENTE #3",
+   "titulo": [
+    "Pobre un día…",
+    "millonario al otro",
+    "y dejó la ruta escrita"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "LLANGANATES · PARTE 2 DE 3",
+   "elementos": [
+    {
+     "cosa": "pergamino",
+     "x": 540,
+     "y": 1180,
+     "escala": 0.95,
+     "anim": "cruzar",
+     "desde": [
+      540,
+      1180
+     ],
+     "hasta": [
+      540,
+      1180
+     ],
+     "visible_desde_inicio": true,
+     "dur_mov": 0.01,
+     "flotar": true
+    }
+   ],
+   "voz": "Un español pobre se casó en Píllaro… y de pronto era millonario."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "casa",
+     "x": 540,
+     "y": 1180,
+     "escala": 0.9,
+     "anim": "subir",
+     "en": 0.1,
+     "texto": "PÍLLARO"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 700,
+     "texto": "¿VALVERDE?",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 1.4
+    }
+   ],
+   "voz": "Cuenta la leyenda que se llamaba Valverde y su suegro era el cacique."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "camara": "acercar",
+   "y_mano": 700,
+   "elementos": [
+    {
+     "cosa": "oro",
+     "x": 540,
+     "y": 1180,
+     "escala": 1.0,
+     "anim": "cruzar",
+     "desde": [
+      -300,
+      1220
+     ],
+     "hasta": [
+      540,
+      1180
+     ],
+     "dur_mov": 2.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "EL ORO DE RUMIÑAHUI",
+     "anim": "subir",
+     "en": 1.8
+    }
+   ],
+   "voz": "El suegro le habría mostrado el oro escondido de Rumiñahui."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1050
+   ],
+   "elementos": [
+    {
+     "cosa": "pergamino",
+     "x": 540,
+     "y": 1050,
+     "escala": 1.0,
+     "anim": "caer",
+     "en": 0.1,
+     "dur_mov": 3.0,
+     "texto": "DERROTERO"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 620,
+     "texto": "PARA EL REY",
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 2.2
+    }
+   ],
+   "voz": "Volvió rico a España y, antes de morir, le dejó al rey la ruta: el derrotero."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "camara": "fija",
+   "marca_mano": false,
+   "elementos": [
+    {
+     "cosa": "cita",
+     "x": 540,
+     "y": 1000,
+     "texto": "Puesto en el pueblo de Píllaro, pregunta por la hacienda de Moya…",
+     "autor": "Así empieza el derrotero",
+     "anim": "subir",
+     "en": 0.2
+    }
+   ],
+   "voz": "Empieza así: puesto en el pueblo de Píllaro…"
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 820,
+     "texto": "RICHARD SPRUCE",
+     "tamano": 96,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.2,
+     "sub": "botánico inglés"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1250,
+     "texto": "ARCHIVOS DE LATACUNGA",
+     "anim": "subir",
+     "en": 1.6
+    }
+   ],
+   "voz": "Siglos después, el botánico Richard Spruce halló una copia en Latacunga."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cuarto_inca",
+   "camara": "alejar",
+   "marca_mano": false,
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 860,
+     "texto": "1861",
+     "tamano": 190,
+     "color": "rojo",
+     "anim": "caer",
+     "en": 0.1,
+     "sub": "LONDRES"
+    },
+    {
+     "cosa": "pergamino",
+     "x": 540,
+     "y": 1280,
+     "escala": 0.6,
+     "anim": "subir",
+     "en": 1.0,
+     "dur_mov": 2.0,
+     "texto": "MAPA DE GUZMÁN"
+    }
+   ],
+   "voz": "Y en mil ochocientos sesenta y uno la publicó en Londres, con un mapa.",
+   "subtitulo": "Y en 1861 la publicó en Londres, con un mapa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "foco": [
+    540,
+    950
+   ],
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 540,
+     "y": 900,
+     "anim": "aparecer",
+     "en": 0.2,
+     "flotar": true
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1380,
+     "texto": "SIN DOCUMENTOS",
+     "color": "amarillo",
+     "tamano": 76,
+     "anim": "aparecer",
+     "en": 1.8
+    }
+   ],
+   "voz": "Ojo: nadie ha hallado documentos de su vida. Ni las fechas cuadran."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 760,
+     "texto": "¿EXISTIÓ?",
+     "tamano": 130,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "oro",
+     "x": 540,
+     "y": 1120,
+     "escala": 0.6,
+     "anim": "subir",
+     "en": 0.6
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.6
+    }
+   ],
+   "voz": "¿Existió? Comenta SÍ o NO. Mañana, parte tres: los que siguieron la ruta. Sígueme en Expediente Rojo."
+  }
+ ],
+ "fuentes": [
+  "https://www.elcomercio.com/tendencias/buscadores-tesoro-inca-atahualpa-incas/",
+  "https://es.wikipedia.org/wiki/P%C3%ADllaro",
+  "https://en.wikipedia.org/wiki/Treasure_of_the_Llanganatis",
+  "https://www.archive.org/download/notesofbotanisto21908spru/notesofbotanisto21908spru_bw.pdf",
+  "https://www.bookwire.com/book/USA/Valverde-Gold-9781479240555-Richard-Spruce-41280530",
+  "https://leyendasdeecuador.com/el-derrotero-de-valverde/"
+ ],
+ "notas_verificacion": "Comprobado: Spruce consiguió en los archivos de Latacunga copia del derrotero y el mapa de Guzmán, y lo publicó en el Journal of the Royal Geographical Society (Londres, 1861; reeditado como 'Valverde's Gold: The RGS Llanganati Papers'). El derrotero empieza en Píllaro ('puesto en el pueblo de Píllaro, preguntar por la hacienda de Moya'). Leyenda (dicho como leyenda): el matrimonio con la hija del cacique, la riqueza y que el suegro le mostró el oro. Las fuentes no coinciden en la época (siglo XVI vs. ~1770) ni en quién fue Valverde, y no se ha hallado documento de su vida.",
+ "publicacion": {
+  "youtube": {
+   "titulo": "Pobre un día, millonario al otro: el derrotero de Valverde",
+   "descripcion": "Cuenta la leyenda que un español llamado Valverde se casó con la hija del cacique de Píllaro, se hizo rico con el oro de Rumiñahui y le dejó al rey la ruta escrita. El botánico Richard Spruce publicó una copia en Londres en 1861. ¿Valverde existió? SÍ o NO 👇 Parte 2 de 3.\nFuentes: R. Spruce (Journal of the RGS, 1861), El Comercio (Ecuador), Wikipedia.\n#shorts #expedienterojo #llanganates #tesoroinca #ecuador",
+   "etiquetas": [
+    "derrotero de valverde",
+    "tesoro de los llanganates",
+    "oro de rumiñahui",
+    "richard spruce",
+    "píllaro",
+    "leyendas de ecuador",
+    "tesoro inca",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Pobre un día, millonario al otro… y antes de morir dejó la ruta escrita para el rey. Es el derrotero de Valverde, la guía hacia el oro de los Llanganates que empieza en Píllaro. Parte 2 de 3: mañana, los que siguieron la ruta.\n¿Crees que Valverde existió? Comenta SÍ o NO 👇 #expedienterojo",
+  "tiktok": "Se casó en Píllaro, se hizo millonario y dejó la ruta al oro escrita. ¿Valverde existió? SÍ o NO 👇 #llanganates #derroterodevalverde #expedienterojo",
+  "instagram": "El derrotero de Valverde: una ruta escrita hacia el oro de los Llanganates que empieza en Píllaro.\nRichard Spruce publicó una copia en 1861.\n¿Valverde existió? SÍ o NO 👇\n#llanganates #tesoroinca #ecuador #misterio #expedienterojo",
+  "comentario_fijado": "¿Crees que Valverde existió de verdad? Comenta SÍ o NO 🔎 Mañana, parte 3: los que siguieron la ruta.",
+  "hora": "Lunes 21 de diciembre de 2026 a las 12:00 (hora de Ecuador)"
+ }
+}

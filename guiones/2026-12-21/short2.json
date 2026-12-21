@@ -1,0 +1,284 @@
+{
+ "titulo_archivo": "La foto real detras de los Backrooms",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "pasillo_amarillo",
+   "camara": "acercar",
+   "etiqueta": "EXPEDIENTE #4",
+   "titulo": [
+    "Esta foto asustó",
+    "a millones…",
+    "y nadie sabía dónde era"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "THE BACKROOMS · 2019",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 540,
+     "y": 1180,
+     "anim": "cruzar",
+     "desde": [
+      540,
+      1180
+     ],
+     "hasta": [
+      540,
+      1180
+     ],
+     "visible_desde_inicio": true,
+     "flotar": true
+    }
+   ],
+   "voz": "Esta foto asustó a millones… y nadie sabía dónde la tomaron."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 760,
+     "mes": "Mayo",
+     "dia": 12,
+     "anio": 2019,
+     "anim": "caer",
+     "en": 0.1,
+     "flotar": true
+    },
+    {
+     "cosa": "monitor",
+     "x": 540,
+     "y": 1260,
+     "escala": 0.8,
+     "titulo": "4chan · /x/ paranormal",
+     "texto": "Suban imágenes que se sientan raras…",
+     "anim": "subir",
+     "en": 0.8,
+     "dur_mov": 2.0
+    }
+   ],
+   "voz": "Mayo de dos mil diecinueve: en el foro paranormal de cuatro chan piden imágenes que se sientan raras.",
+   "subtitulo": "Mayo de 2019: en el foro paranormal de 4chan piden imágenes que se sientan raras."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1050
+   ],
+   "elementos": [
+    {
+     "cosa": "foto",
+     "x": 540,
+     "y": 1000,
+     "escala": 1.2,
+     "anim": "caer",
+     "en": 0.1,
+     "texto": "anónimo · 2019"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1500,
+     "texto": "LUZ QUE ZUMBA",
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 2.2
+    }
+   ],
+   "voz": "Alguien sube esta: paredes amarillas y luces que zumban."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "pasillo_amarillo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "cita",
+     "x": 540,
+     "y": 1050,
+     "texto": "Si te sales de la realidad en el lugar equivocado, terminas aquí.",
+     "autor": "El texto original (traducido)",
+     "anim": "subir",
+     "en": 0.3
+    }
+   ],
+   "voz": "Si te sales de la realidad en el lugar equivocado, terminas aquí: los Backrooms."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "pasillo_amarillo",
+   "camara": "alejar",
+   "parpadeo": true,
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 900,
+     "texto": "81 M USD",
+     "tamano": 150,
+     "color": "rojo",
+     "anim": "aparecer",
+     "en": 0.3,
+     "sub": "primer fin de semana"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1250,
+     "texto": "RÉCORD DE A24",
+     "anim": "subir",
+     "en": 1.8
+    }
+   ],
+   "voz": "Hoy es película, y ganó ochenta y un millones de dólares en su primer fin de semana.",
+   "subtitulo": "Hoy es película, y ganó 81 millones de dólares en su primer fin de semana."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "monitor",
+     "x": 540,
+     "y": 1000,
+     "escala": 0.85,
+     "titulo": "web.archive.org",
+     "texto": "Error 404… ¿y si buscamos en el archivo?",
+     "anim": "aparecer",
+     "en": 0.1,
+     "dur_mov": 2.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "MAYO DE 2024",
+     "color": "rojo",
+     "anim": "subir",
+     "en": 2.0
+    }
+   ],
+   "voz": "Cinco años después, unos internautas abrieron un enlace roto en el Internet Archive."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1100
+   ],
+   "elementos": [
+    {
+     "cosa": "chincheta",
+     "x": 540,
+     "y": 1100,
+     "anim": "caer",
+     "en": 0.2,
+     "texto": "OSHKOSH, WISCONSIN"
+    },
+    {
+     "cosa": "foto",
+     "x": 540,
+     "y": 640,
+     "escala": 0.6,
+     "inclinar": 5,
+     "anim": "aparecer",
+     "en": 1.8,
+     "texto": "HobbyTown · 2003"
+    }
+   ],
+   "voz": "Era una tienda de hobbies y autos a control remoto en Oshkosh, Estados Unidos, en remodelación."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "pasillo_amarillo",
+   "camara": "alejar",
+   "parpadeo": false,
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 760,
+     "texto": "¿ENTRARÍAS?",
+     "tamano": 125,
+     "color": "amarillo",
+     "anim": "aparecer",
+     "en": 0.1
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1100,
+     "texto": "FICCIÓN",
+     "tamano": 80,
+     "anim": "aparecer",
+     "en": 0.8
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1450,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "anim": "subir",
+     "en": 1.6
+    }
+   ],
+   "voz": "La historia es ficción; la tienda, real. ¿Entrarías? Comenta SÍ o NO. Sígueme en Expediente Rojo."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/The_Backrooms",
+  "https://knowyourmeme.com/memes/the-backrooms",
+  "https://blog.archive.org/2024/06/01/the-backrooms-of-the-internet-archive/",
+  "https://lostmediawiki.com/The_Backrooms_(found_original_source_of_image_from_Creepypasta;_2002)",
+  "https://boingboing.net/2024/05/30/original-backrooms-photo-of-yellowing-office-dungeon-finally-identified-as-oshkosh-hobbytown.html",
+  "https://pbswisconsin.org/article/how-a-furniture-store-in-oshkosh-became-a-portal-to-another-dimension/",
+  "https://forbes.cl/life/2026-06-01/backrooms-establece-record-para-a24-con-81-millones-de-dolares-en-su-primer-fin-de-semana-superando-a-obsession-y-the-mandalorian/",
+  "https://www.screendaily.com/news/youtube-creators-rule-us-box-office-backrooms-opens-on-a24-record-82m-obsession-hits-100m/5217268.article",
+  "https://services.google.com/fh/files/misc/youtube_listas_2026_mx.pdf"
+ ],
+ "notas_verificacion": "Comprobado: hilo de 4chan /x/ del 12/05/2019 pidiendo imágenes 'disquieting' que se sienten 'off'; foto de oficina amarilla con luces fluorescentes y texto sobre 'noclip'. En mayo de 2024 (29-30/05) internautas de un servidor de Discord abrieron con la Wayback Machine un enlace roto de un tuit y llegaron a la web de HobbyTown Oshkosh (807 Oregon St.), foto de la remodelación de su pista de autos RC (tomada en 2002, publicada en 2003). Película de A24 dirigida por Kane Parsons: 81 M USD en Norteamérica el primer fin de semana (Forbes; Screen Daily: 81,5-82 M), récord de A24. Tendencia: The Backrooms es el 3.er tema en tendencia de YouTube México 2026. Dato descartado: '15.000 M de vistas' (no se pudo confirmar).",
+ "publicacion": {
+  "youtube": {
+   "titulo": "La foto real detrás de los Backrooms: 5 años de misterio",
+   "descripcion": "El 12 de mayo de 2019 una foto de pasillos amarillos en 4chan creó los Backrooms. En mayo de 2024, unos internautas la ubicaron con el Internet Archive: era una tienda HobbyTown de Oshkosh (Wisconsin) en remodelación. Los Backrooms son ficción; la tienda es real. ¿Entrarías? SÍ o NO 👇\nFuentes: Internet Archive, Know Your Meme, PBS Wisconsin, Forbes.\n#shorts #expedienterojo #backrooms #misteriosdeinternet #creepypasta",
+   "etiquetas": [
+    "backrooms",
+    "the backrooms",
+    "backrooms foto real",
+    "backrooms pelicula",
+    "kane parsons",
+    "creepypasta",
+    "misterios de internet",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Esta foto de pasillos amarillos asustó a millones y durante 5 años nadie supo dónde la tomaron. En 2024 lo resolvieron con un enlace roto y el Internet Archive: era una tienda real en Oshkosh, Wisconsin.\n¿Entrarías a ese pasillo? Comenta SÍ o NO 👇 #expedienterojo #backrooms",
+  "tiktok": "La foto de los Backrooms es real… y en 2024 por fin encontraron dónde la tomaron. ¿Entrarías? SÍ o NO 👇 #backrooms #misteriosdeinternet #expedienterojo",
+  "instagram": "4chan, 12 de mayo de 2019: una foto de pasillos amarillos crea los Backrooms.\nMayo de 2024: la ubican en una tienda de Oshkosh, Wisconsin.\n¿Entrarías a ese pasillo? SÍ o NO 👇\n#backrooms #creepypasta #misterio #internet #expedienterojo",
+  "comentario_fijado": "¿Entrarías a ese pasillo amarillo? Comenta SÍ o NO 🔎 ¿Qué otro misterio de internet abro?",
+  "hora": "Lunes 21 de diciembre de 2026 a las 16:00 (hora de Ecuador)"
+ }
+}
