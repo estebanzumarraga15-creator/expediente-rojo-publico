@@ -18,3 +18,6 @@ Una línea por pieza: `AAAA-MM-DD | id | tipo | tema`. El Planificador la comple
 2026-12-20 | short1 | misterio | El tesoro de los Llanganates, Parte 1 de 3: el oro de Atahualpa y Rumiñahui | Expediente #1
 2026-12-20 | short2 | curiosidad | ¿Qué pasaría si internet se apagara un día? | Expediente #2
 2026-12-20 | largo | misterio | El robo al Banco Central de Fortaleza (2005) — video largo horizontal
+2026-12-20 | short3 | curiosidad | ¿Por qué salen las ojeras? — extra pedido por Esteban (agregado por el Planificador el 21)
+2026-12-21 | short1 | misterio | El tesoro de los Llanganates, Parte 2 de 3: el Derrotero de Valverde | Expediente #3
+2026-12-21 | short2 | curiosidad | El expediente de los Backrooms: la foto real del creepypasta (tendencia) | Expediente #4

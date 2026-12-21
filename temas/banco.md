@@ -26,5 +26,6 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - El expediente de GTA VI: el juego más esperado y sus filtraciones (sugerido por el analista)
 - Hantavirus: qué es y por qué fue tan buscado en 2026 (curiosidad de ciencia, sin alarmismo) (sugerido por el analista)
 - Pablo Escobar y sus hipopótamos: el problema que dejó en Colombia (sugerido por el analista)
+- The Backrooms: la foto real del creepypasta (hecho 2026-12-21, por tendencia)
 - Celebrity Number Six: la cara misteriosa que internet tardó años en identificar (sugerido por el analista)
 - "Farmear aura": de dónde salió la frase del año (sugerido por el analista)
