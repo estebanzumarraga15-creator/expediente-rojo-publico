@@ -81,7 +81,7 @@
      "anim": "subir",
      "en": 2.6,
      "texto": "CASI IGUAL A SU BONO",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "Su madre halla una nota de rescate. La cifra: casi igual al bono del padre."
@@ -99,7 +99,7 @@
      "y": 760,
      "anim": "aparecer",
      "en": 0.1,
-     "texto": "~13:00"
+     "texto": "13:00"
     },
     {
      "cosa": "etiqueta",
@@ -108,7 +108,7 @@
      "anim": "subir",
      "en": 1.8,
      "texto": "LA MISMA CASA",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "Horas después, su padre la halla sin vida, en el sótano de la misma casa."

@@ -1048,7 +1048,7 @@
      ],
      "en": 0.1,
      "texto": "DEPORTADO",
-     "color": "rojo"
+     "color": "amarillo"
     },
     {
      "cosa": "etiqueta",
@@ -1108,24 +1108,24 @@
     {
      "cosa": "personaje",
      "x": 700,
-     "y": 560,
+     "y": 520,
      "anim": "subir",
      "en": 0.1,
      "tipo": "palito",
      "pose": "normal",
      "color": "azul",
-     "escala": 0.6
+     "escala": 0.5
     },
     {
      "cosa": "personaje",
      "x": 1220,
-     "y": 560,
+     "y": 520,
      "anim": "subir",
      "en": 0.5,
      "tipo": "palito",
      "pose": "normal",
      "color": "azul",
-     "escala": 0.6
+     "escala": 0.5
     },
     {
      "cosa": "etiqueta",
@@ -1551,7 +1551,7 @@
     {
      "cosa": "texto",
      "x": 960,
-     "y": 420,
+     "y": 370,
      "anim": "aparecer",
      "en": 0.1,
      "texto": "JULIO DE 2010",
@@ -1561,7 +1561,7 @@
     {
      "cosa": "sello",
      "x": 960,
-     "y": 740,
+     "y": 590,
      "anim": "aparecer",
      "en": 2.6,
      "texto": "VACÍO DE PODER",
@@ -1594,7 +1594,7 @@
      "anim": "subir",
      "en": 1.4,
      "texto": "LOS TORCIDOS",
-     "color": "rojo"
+     "color": "azul"
     },
     {
      "cosa": "etiqueta",
@@ -2058,7 +2058,7 @@
      "anim": "subir",
      "en": 2.0,
      "texto": "AL MENOS 9 MILITARES",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "Un helicóptero militar es derribado con un lanzacohetes. Mueren al menos nueve militares.",
@@ -2078,7 +2078,7 @@
      "anim": "subir",
      "en": 0.6,
      "texto": "NARCOBLOQUEOS",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "Mientras tanto, las carreteras amanecen bloqueadas. Una jugada que se repetiría once años después.",
@@ -2371,7 +2371,7 @@
      "y": 650,
      "anim": "aparecer",
      "en": 2.6,
-     "color": "rojo",
+     "color": "amarillo",
      "texto": "CABAÑAS"
     }
    ],
@@ -2410,7 +2410,7 @@
      "anim": "subir",
      "en": 2.2,
      "texto": "ÉL SE QUEDA",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "El veintiuno, la mujer se va. Él se queda, con su círculo de seguridad.",
@@ -2540,7 +2540,7 @@
      "anim": "subir",
      "en": 2.6,
      "texto": "LO ENCUENTRAN HERIDO",
-     "color": "rojo"
+     "color": "amarillo"
     }
    ],
    "voz": "El Mencho huye hacia el bosque. Ahí lo encuentran, entre la maleza, herido."
@@ -2588,22 +2588,23 @@
     {
      "cosa": "recompensa",
      "x": 960,
-     "y": 525,
+     "y": 430,
      "anim": "desvanecer",
      "en": 0,
      "titulo": "SE BUSCABA",
      "texto": "15 M USD",
      "inclinar": 0,
-     "escala": 0.85
+     "escala": 0.65
     },
     {
      "cosa": "sello",
      "x": 960,
-     "y": 440,
+     "y": 700,
      "anim": "aparecer",
      "en": 1.5,
      "texto": "CASO CERRADO",
-     "tamano": 90
+     "tamano": 62,
+     "color": "amarillo"
     }
    ],
    "voz": "Tenía unos sesenta años, y más de diez siendo uno de los hombres más buscados del mundo.",
@@ -2847,13 +2848,13 @@
    "elementos": [
     {
      "cosa": "texto",
-     "x": 960,
-     "y": 400,
+     "x": 1460,
+     "y": 300,
      "anim": "aparecer",
      "en": 2.4,
      "texto": "252 BLOQUEOS",
-     "tamano": 150,
-     "color": "rojo",
+     "tamano": 88,
+     "color": "amarillo",
      "sub": "en 20 estados"
     },
     {
@@ -2985,7 +2986,8 @@
     }
    ],
    "voz": "Ese domingo mueren veinticinco guardias nacionales, un custodio, un agente de la fiscalía y una mujer.",
-   "subtitulo": "Ese domingo mueren 25 guardias nacionales, un custodio, un agente de la fiscalía y una mujer."
+   "subtitulo": "Ese domingo mueren 25 guardias nacionales, un custodio, un agente de la fiscalía y una mujer.",
+   "duracion_min": 8.5
   },
   {
    "tipo": "python",
@@ -3006,7 +3008,8 @@
     }
    ],
    "voz": "Con los presuntos delincuentes, la cuenta pasa de sesenta muertos.",
-   "subtitulo": "Con los presuntos delincuentes, la cuenta pasa de 60 muertos."
+   "subtitulo": "Con los presuntos delincuentes, la cuenta pasa de 60 muertos.",
+   "duracion_min": 6.5
   },
   {
    "tipo": "python",
@@ -3447,7 +3450,7 @@
      "texto": "13 MANDOS",
      "tamano": 170,
      "color": "amarillo",
-     "sub": "detenidos en Jalisco"
+     "sub": "caídos en Jalisco"
     },
     {
      "cosa": "sello",
