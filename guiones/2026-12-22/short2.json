@@ -1,0 +1,284 @@
+{
+ "titulo_archivo": "El caso JonBenet Ramsey 30 anos despues",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "casa_nevada",
+   "camara": "acercar",
+   "etiqueta": "EXPEDIENTE #6",
+   "titulo": [
+    "Pedían $118.000",
+    "por ella…",
+    "y nunca salió de casa"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "CASO RAMSEY · 1996",
+   "elementos": [],
+   "voz": "Pedían ciento dieciocho mil dólares… y ella nunca salió de casa.",
+   "subtitulo": "Pedían 118.000 dólares… y ella nunca salió de casa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "casa_nevada",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1200
+   ],
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 820,
+     "anim": "caer",
+     "en": 0.1,
+     "mes": "Diciembre",
+     "dia": 26,
+     "anio": 1996
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1480,
+     "anim": "subir",
+     "en": 1.0,
+     "texto": "BOULDER, COLORADO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Bóulder, Colorado, diciembre de mil novecientos noventa y seis. A Yonbenét Ramsey, de seis años, la creen secuestrada.",
+   "subtitulo": "Boulder, Colorado, diciembre de 1996. A JonBenét Ramsey, de 6 años, la creen secuestrada."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "papel",
+     "x": 540,
+     "y": 960,
+     "anim": "caer",
+     "en": 0.1,
+     "ancho": 720,
+     "alto": 380,
+     "texto": "Nota de rescate: 118.000 dólares",
+     "tamano": 62,
+     "dur_mov": 1.6
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1350,
+     "anim": "subir",
+     "en": 2.6,
+     "texto": "CASI IGUAL A SU BONO",
+     "color": "rojo"
+    }
+   ],
+   "voz": "Su madre halla una nota de rescate. La cifra: casi igual al bono del padre."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "casa_nevada",
+   "camara": "acercar",
+   "ventana": 99,
+   "elementos": [
+    {
+     "cosa": "reloj",
+     "x": 540,
+     "y": 760,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "~13:00"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1480,
+     "anim": "subir",
+     "en": 1.8,
+     "texto": "LA MISMA CASA",
+     "color": "rojo"
+    }
+   ],
+   "voz": "Horas después, su padre la halla sin vida, en el sótano de la misma casa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "tubo_adn",
+     "x": 540,
+     "y": 960,
+     "anim": "subir",
+     "en": 0.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1400,
+     "anim": "subir",
+     "en": 2.4,
+     "texto": "HOMBRE DESCONOCIDO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "En dos mil ocho, la fiscalía exculpó a la familia: había ADN de un hombre desconocido.",
+   "subtitulo": "En 2008, la fiscalía exculpó a la familia: había ADN de un hombre desconocido."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 860,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "30 AÑOS",
+     "tamano": 170,
+     "color": "amarillo",
+     "sub": "sin un juicio"
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1250,
+     "anim": "aparecer",
+     "en": 1.6,
+     "color": "amarillo",
+     "texto": "SIN RESOLVER",
+     "tamano": 92
+    }
+   ],
+   "voz": "Treinta años después, nadie ha ido a juicio. Y una serie de Netflix reabrió el debate.",
+   "subtitulo": "30 años después, nadie ha ido a juicio. Y una serie de Netflix reabrió el debate."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "tubo_adn",
+     "x": 250,
+     "y": 1000,
+     "anim": "subir",
+     "en": 0.1,
+     "escala": 0.75
+    },
+    {
+     "cosa": "tubo_adn",
+     "x": 540,
+     "y": 1000,
+     "anim": "subir",
+     "en": 0.5,
+     "escala": 0.75
+    },
+    {
+     "cosa": "tubo_adn",
+     "x": 830,
+     "y": 1000,
+     "anim": "subir",
+     "en": 0.9,
+     "escala": 0.75
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1400,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "NOVIEMBRE DE 2026",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "En noviembre, la policía confirmó que repite pruebas con tecnología nueva."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "casa_nevada",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 680,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "¿EL ADN LO",
+     "tamano": 120,
+     "color": "blanco"
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 820,
+     "anim": "aparecer",
+     "en": 0.5,
+     "texto": "RESOLVERÁ?",
+     "tamano": 140,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1500,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "¿El ADN resolverá el caso? Comenta SÍ o NO. Sígueme en Expediente Rojo."
+  }
+ ],
+ "fuentes": [
+  "https://www.denver7.com/news/local-news/what-happened-to-jonbenet-ramsey-a-timeline-of-the-murder-and-investigation",
+  "https://www.biography.com/crime/jonbenet-ramsey-murder-investigation-timeline",
+  "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-investigators-retesting-evidence-newer-technology-police-chief-says",
+  "https://www.tmz.com/2026/11/13/jonbenet-ramsey-murder-dna-retest-newer-technology/",
+  "https://www.tmz.com/2026/12/21/jonbenet-ramsey-family-still-fighting-for-her/",
+  "https://bouldercolorado.gov/jonbenet-ramsey-homicide",
+  "https://deadline.com/2026/12/the-murder-of-jonbenet-ramsey-premiere-viewership-netflix-1237251117/"
+ ],
+ "notas_verificacion": "Datos cruzados en resúmenes de búsqueda (no se pudieron abrir los artículos). Nota de rescate por 118.000 USD, cifra que coincide o casi con el bono de John Ramsey; llamada al 911 a las 5:52; John la encuentra poco después de las 13:00 en el sótano (el reloj 13:00 es aproximado). Julio de 2008: la fiscal Mary Lacy exculpa a la familia por ADN masculino desconocido; el fiscal actual ha dicho que él no habría dado ese paso con el caso abierto. Noviembre de 2026: el jefe de policía Stephen Redfearn confirma que se repiten pruebas con tecnología más nueva; no hay resultados ni acusados. No se menciona el gran jurado (votó por acusar a los padres; el fiscal Hunter no firmó por falta de pruebas) porque no cabe con su contexto. 'Yonbenét' y 'Bóulder' en la voz son solo para la pronunciación. LÍMITES para la miniatura: no usar a la niña, ni concursos, ni lesiones; no señalar a nadie.",
+ "publicacion": {
+  "youtube": {
+   "titulo": "JonBenét Ramsey: 30 años y el ADN vuelve al laboratorio",
+   "descripcion": "Boulder, Colorado, 26 de diciembre de 1996: una nota pedía 118.000 dólares por JonBenét Ramsey, de 6 años, pero nunca había salido de su casa. Nadie ha sido juzgado. En noviembre de 2026 la policía confirmó que repite pruebas con tecnología nueva. ¿El ADN resolverá el caso? SÍ o NO 👇\nFuentes: Denver7, Biography, Policía de Boulder, Fox News, Deadline.\n#shorts #expedienterojo #jonbenetramsey #casosinresolver #truecrime",
+   "etiquetas": [
+    "jonbenet ramsey",
+    "caso jonbenet",
+    "jonbenet ramsey netflix",
+    "caso sin resolver",
+    "adn",
+    "true crime en español",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Pedían 118.000 dólares por ella, pero nunca había salido de su casa. 30 años después, el caso JonBenét Ramsey sigue sin un juicio, y la policía de Boulder está repitiendo pruebas con tecnología nueva.\n¿El ADN resolverá el caso? Comenta SÍ o NO 👇 (con respeto: es una familia real) #expedienterojo",
+  "tiktok": "30 años después, el caso JonBenét Ramsey vuelve al laboratorio. ¿El ADN lo resolverá? SÍ o NO 👇 #jonbenetramsey #truecrime #casosinresolver #expedienterojo",
+  "instagram": "26 de diciembre de 1996: una nota de rescate por 118.000 dólares… y ella nunca salió de casa.\nEn 2026 la policía repite pruebas con tecnología nueva. Nadie ha sido juzgado.\n¿El ADN resolverá el caso? SÍ o NO 👇\n#jonbenetramsey #truecrime #casosinresolver #misterio #expedienterojo",
+  "comentario_fijado": "¿El ADN resolverá el caso? Comenta SÍ o NO 🔎 Con respeto: es una víctima real y nadie ha sido condenado.",
+  "hora": "Martes 22 de diciembre de 2026 a las 16:00 (hora de Ecuador)"
+ }
+}

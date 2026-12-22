@@ -1,0 +1,3585 @@
+{
+ "titulo_archivo": "El Mencho el ascenso y la caida del mas buscado de Mexico",
+ "marca": "expediente_rojo",
+ "formato": "horizontal",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "etiqueta": "Historia real · 2026",
+   "titulo": [
+    "El más buscado",
+    "de México…",
+    "y una visita"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "EL MENCHO · CASO CJNG",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 1480,
+     "y": 500,
+     "anim": "cruzar",
+     "desde": [
+      1480,
+      500
+     ],
+     "hasta": [
+      1480,
+      500
+     ],
+     "visible_desde_inicio": true,
+     "titulo": "SE BUSCABA",
+     "texto": "15 M USD",
+     "sub": "recompensa de EE. UU.",
+     "escala": 1.1
+    }
+   ],
+   "voz": "Quince millones de dólares por su cabeza… y cayó por una visita.",
+   "subtitulo": "15 millones de dólares por su cabeza… y cayó por una visita."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "cabanas": true,
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 960,
+     "y": 440,
+     "anim": "caer",
+     "en": 0.1,
+     "mes": "Febrero",
+     "dia": 22,
+     "anio": 2026
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 720,
+     "anim": "subir",
+     "en": 1.8,
+     "texto": "TAPALPA, JALISCO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Domingo veintidós de febrero de dos mil veintiséis. Tapalpa, un pueblo turístico en la sierra de Jalisco.",
+   "subtitulo": "Domingo 22 de febrero de 2026. Tapalpa, un pueblo turístico en la sierra de Jalisco."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "cabanas": true,
+   "elementos": [
+    {
+     "cosa": "helicoptero",
+     "x": 350,
+     "y": 300,
+     "anim": "cruzar",
+     "desde": [
+      350,
+      410
+     ],
+     "hasta": [
+      1350,
+      370
+     ],
+     "en": 0,
+     "faro": true,
+     "escala": 0.9
+    }
+   ],
+   "voz": "Fuerzas especiales del Ejército llegan por tierra y por aire. Buscan a un solo hombre."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 620,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.1,
+     "titulo": "EL MENCHO",
+     "texto": "CJNG",
+     "escala": 0.85
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1270,
+     "y": 360,
+     "anim": "subir",
+     "en": 1.2,
+     "texto": "NEMESIO OSEGUERA",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1270,
+     "y": 480,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "CERVANTES",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Nemesio Oseguera Cervantes, alias El Mencho. Señalado como fundador y jefe del Cártel Jalisco Nueva Generación."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "acercar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "cosa": "punto",
+     "x": 900,
+     "y": 590,
+     "anim": "aparecer",
+     "en": 0.2,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 964,
+     "y": 636,
+     "anim": "aparecer",
+     "en": 0.45,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 984,
+     "y": 582,
+     "anim": "aparecer",
+     "en": 0.7,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 785,
+     "y": 478,
+     "anim": "aparecer",
+     "en": 0.95,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1094,
+     "y": 369,
+     "anim": "aparecer",
+     "en": 1.2,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1098,
+     "y": 661,
+     "anim": "aparecer",
+     "en": 1.45,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1045,
+     "y": 732,
+     "anim": "aparecer",
+     "en": 1.7,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 384,
+     "y": 107,
+     "anim": "aparecer",
+     "en": 1.95,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 846,
+     "y": 557,
+     "anim": "aparecer",
+     "en": 2.2,
+     "color": "rojo"
+    }
+   ],
+   "voz": "Ese mismo día, medio país se llena de bloqueos. ¿Cómo llegó a tener tanto poder?"
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 450,
+     "anim": "aparecer",
+     "en": 0.3,
+     "texto": "EXPEDIENTE ABIERTO",
+     "tamano": 100,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Abramos el expediente. Sin corridos y sin héroes: solo lo que está documentado."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "acercar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "foco": [
+    930,
+    670
+   ],
+   "elementos": [
+    {
+     "cosa": "chincheta",
+     "x": 930,
+     "y": 670,
+     "anim": "caer",
+     "en": 0.2,
+     "texto": "AGUILILLA"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.2,
+     "texto": "AÑOS 60",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Nace en los años sesenta en Aguililla, Michoacán, en una familia pobre que cultivaba aguacate.",
+   "subtitulo": "Nace en los años 60 en Aguililla, Michoacán, en una familia pobre que cultivaba aguacate."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "fija",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       930,
+       670
+      ],
+      [
+       620,
+       420
+      ],
+      [
+       480,
+       220
+      ],
+      [
+       430,
+       60
+      ]
+     ],
+     "dur_mov": 2.6,
+     "en": 0.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 690,
+     "y": 75,
+     "anim": "subir",
+     "en": 2.2,
+     "texto": "CALIFORNIA",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "De joven emigra a California, sin papeles, como tantos otros."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "chincheta",
+     "x": 960,
+     "y": 680,
+     "anim": "caer",
+     "en": 0.2,
+     "texto": "SAN FRANCISCO"
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 370,
+     "anim": "aparecer",
+     "en": 1.0,
+     "texto": "1986",
+     "tamano": 150,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Pero en mil novecientos ochenta y seis, la policía de San Francisco lo detiene por intentar vender droga.",
+   "subtitulo": "Pero en 1986, la policía de San Francisco lo detiene por intentar vender droga."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 500,
+     "y": 350,
+     "anim": "cruzar",
+     "desde": [
+      500,
+      350
+     ],
+     "hasta": [
+      1400,
+      350
+     ],
+     "en": 0.1,
+     "texto": "DEPORTADO",
+     "color": "rojo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 500,
+     "anim": "cruzar",
+     "desde": [
+      1400,
+      500
+     ],
+     "hasta": [
+      500,
+      500
+     ],
+     "en": 1.2,
+     "texto": "REGRESA",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Lo deportan. Y vuelve a cruzar."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 370,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "1992",
+     "tamano": 150,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 520,
+     "anim": "subir",
+     "en": 1.2,
+     "texto": "BAR · SAN FRANCISCO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "En mil novecientos noventa y dos, él y su hermano Abraham intentan vender heroína en un bar.",
+   "subtitulo": "En 1992, él y su hermano Abraham intentan vender heroína en un bar."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "personaje",
+     "x": 700,
+     "y": 560,
+     "anim": "subir",
+     "en": 0.1,
+     "tipo": "palito",
+     "pose": "normal",
+     "color": "azul",
+     "escala": 0.6
+    },
+    {
+     "cosa": "personaje",
+     "x": 1220,
+     "y": 560,
+     "anim": "subir",
+     "en": 0.5,
+     "tipo": "palito",
+     "pose": "normal",
+     "color": "azul",
+     "escala": 0.6
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 700,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.2,
+     "texto": "POLICÍA",
+     "color": "azul"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1220,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.7,
+     "texto": "TAMBIÉN POLICÍA",
+     "color": "azul"
+    }
+   ],
+   "voz": "Los compradores eran policías encubiertos. Mal día para el negocio."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "barrotes",
+     "x": 960,
+     "y": 530,
+     "anim": "aparecer",
+     "en": 0.1,
+     "escala": 0.8
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 440,
+     "y": 430,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "CONDENA: 5 AÑOS",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1490,
+     "y": 430,
+     "anim": "subir",
+     "en": 3.2,
+     "texto": "CUMPLE UNOS 3",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Se declara culpable y recibe cinco años de prisión. Sale antes, a los tres, y lo deportan otra vez.",
+   "subtitulo": "Se declara culpable y recibe 5 años de prisión. Sale antes, a los 3, y lo deportan otra vez."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 960,
+     "y": 440,
+     "anim": "aparecer",
+     "en": 0.2
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 720,
+     "anim": "subir",
+     "en": 3.0,
+     "texto": "¿POLICÍA?",
+     "color": "azul"
+    }
+   ],
+   "voz": "De regreso en México viene el giro más raro de su vida: según varias biografías, se hizo policía en Jalisco."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 560,
+     "y": 330,
+     "anim": "subir",
+     "en": 0.6,
+     "texto": "CÁRTEL DEL MILENIO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1360,
+     "y": 330,
+     "anim": "subir",
+     "en": 2.6,
+     "texto": "CÁRTEL DE SINALOA",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       560,
+       430
+      ],
+      [
+       960,
+       560
+      ],
+      [
+       1360,
+       430
+      ]
+     ],
+     "dur_mov": 2.2,
+     "en": 1.4
+    }
+   ],
+   "voz": "Después entra al mundo del Cártel del Milenio, un grupo que trabajaba con el Cártel de Sinaloa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "billetes",
+     "x": 960,
+     "y": 520,
+     "anim": "aparecer",
+     "en": 1.2,
+     "fajos": 6,
+     "texto": "US$"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 2.6,
+     "texto": "LOS CUINIS",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "También se casa con Rosalinda González Valencia. Su familia, según las autoridades, manejaba el dinero."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "acercar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "foco": [
+    900,
+    590
+   ],
+   "elementos": [
+    {
+     "cosa": "chincheta",
+     "x": 900,
+     "y": 590,
+     "anim": "caer",
+     "en": 0.1,
+     "texto": "JALISCO"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1400,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "NACHO CORONEL",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "En Jalisco, el hombre fuerte era Ignacio Coronel, Nacho Coronel, socio de Sinaloa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 420,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "JULIO DE 2010",
+     "tamano": 150,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 740,
+     "anim": "aparecer",
+     "en": 2.6,
+     "texto": "VACÍO DE PODER",
+     "tamano": 70,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "En julio de dos mil diez, el Ejército lo abate. Y de pronto, la plaza se queda sin dueño.",
+   "subtitulo": "En julio de 2010, el Ejército lo abate. Y de pronto, la plaza se queda sin dueño."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 560,
+     "y": 400,
+     "anim": "subir",
+     "en": 0.5,
+     "texto": "LA RESISTENCIA",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1360,
+     "y": 400,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "LOS TORCIDOS",
+     "color": "rojo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1360,
+     "y": 560,
+     "anim": "subir",
+     "en": 2.8,
+     "texto": "EL MENCHO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "El grupo se parte en dos: La Resistencia y Los Torcidos. El Mencho queda con los segundos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 480,
+     "anim": "aparecer",
+     "en": 0.3,
+     "texto": "CJNG",
+     "tamano": 210,
+     "color": "rojo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 650,
+     "anim": "subir",
+     "en": 2.8,
+     "texto": "¿2007? ¿2009? ¿2010?",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "De ahí sale el Cártel Jalisco Nueva Generación. Ni las fuentes se ponen de acuerdo en el año exacto."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "alejar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       900,
+       590
+      ],
+      [
+       800,
+       286
+      ],
+      [
+       700,
+       60
+      ]
+     ],
+     "dur_mov": 2.5,
+     "en": 0.2,
+     "color": "rojo"
+    },
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       900,
+       590
+      ],
+      [
+       1106,
+       599
+      ],
+      [
+       1411,
+       620
+      ]
+     ],
+     "dur_mov": 2.5,
+     "en": 0.8,
+     "color": "rojo"
+    },
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       900,
+       590
+      ],
+      [
+       762,
+       703
+      ],
+      [
+       420,
+       800
+      ]
+     ],
+     "dur_mov": 2.5,
+     "en": 1.4,
+     "color": "rojo"
+    }
+   ],
+   "voz": "En pocos años pasa de grupo local a tener presencia en gran parte del país, y a vender droga en el extranjero."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "vela",
+     "x": 960,
+     "y": 560,
+     "anim": "subir",
+     "en": 0.2,
+     "cantidad": 7,
+     "escala": 1.2
+    }
+   ],
+   "voz": "Y el costo lo paga la gente: asesinatos, desapariciones, extorsión. Eso no sale en los corridos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 480,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "2015",
+     "tamano": 220,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Dos mil quince. El año en que todo México aprende su nombre.",
+   "subtitulo": "2015. El año en que todo México aprende su nombre."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 0.3,
+     "texto": "6 DE ABRIL DE 2015",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 480,
+     "anim": "aparecer",
+     "en": 2.0,
+     "texto": "15 POLICÍAS",
+     "tamano": 140,
+     "color": "rojo"
+    }
+   ],
+   "voz": "El seis de abril, una emboscada en una carretera de Jalisco deja quince policías muertos.",
+   "subtitulo": "El 6 de abril, una emboscada en una carretera de Jalisco deja 15 policías muertos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "helicoptero",
+     "x": 300,
+     "y": 360,
+     "anim": "cruzar",
+     "desde": [
+      300,
+      470
+     ],
+     "hasta": [
+      1300,
+      390
+     ],
+     "en": 0,
+     "escala": 0.95
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 640,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "1 DE MAYO DE 2015",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Menos de un mes después, el primero de mayo, el Ejército intenta atraparlo.",
+   "subtitulo": "Menos de un mes después, el 1 de mayo, el Ejército intenta atraparlo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "vela",
+     "x": 960,
+     "y": 560,
+     "anim": "subir",
+     "en": 0.2,
+     "cantidad": 9
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 2.0,
+     "texto": "AL MENOS 9 MILITARES",
+     "color": "rojo"
+    }
+   ],
+   "voz": "Un helicóptero militar es derribado con un lanzacohetes. Mueren al menos nueve militares.",
+   "subtitulo": "Un helicóptero militar es derribado con un lanzacohetes. Mueren al menos 9 militares."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "bloqueo": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 300,
+     "anim": "subir",
+     "en": 0.6,
+     "texto": "NARCOBLOQUEOS",
+     "color": "rojo"
+    }
+   ],
+   "voz": "Mientras tanto, las carreteras amanecen bloqueadas. Una jugada que se repetiría once años después.",
+   "subtitulo": "Mientras tanto, las carreteras amanecen bloqueadas. Una jugada que se repetiría 11 años después."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 420,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "¿DÓNDE ESTÁ?",
+     "tamano": 170,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Él, otra vez, se escapa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 620,
+     "y": 470,
+     "anim": "caer",
+     "en": 0.1,
+     "mes": "Junio",
+     "dia": 26,
+     "anio": 2020
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1290,
+     "y": 330,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "CIUDAD DE MÉXICO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1290,
+     "y": 470,
+     "anim": "subir",
+     "en": 3.4,
+     "texto": "OMAR GARCÍA HARFUCH",
+     "color": "azul"
+    }
+   ],
+   "voz": "Junio de dos mil veinte. Un comando ataca en Ciudad de México al jefe de la policía, Omar García Harfuch.",
+   "subtitulo": "Junio de 2020. Un comando ataca en Ciudad de México al jefe de la policía, Omar García Harfuch."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "vela",
+     "x": 960,
+     "y": 540,
+     "anim": "subir",
+     "en": 0.2,
+     "cantidad": 3,
+     "escala": 1.3
+    }
+   ],
+   "voz": "Mueren dos escoltas y una mujer que pasaba por ahí. Él sobrevive, y culpa al cártel de Jalisco.",
+   "subtitulo": "Mueren 2 escoltas y una mujer que pasaba por ahí. Él sobrevive, y culpa al cártel de Jalisco."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 360,
+     "anim": "subir",
+     "en": 0.1,
+     "texto": "OMAR GARCÍA HARFUCH",
+     "color": "azul"
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 600,
+     "anim": "aparecer",
+     "en": 1.0,
+     "texto": "RECUÉRDALO",
+     "tamano": 80,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Guarda ese nombre, porque vuelve al final de esta historia."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 620,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.1,
+     "texto": "10 M USD",
+     "escala": 0.85
+    },
+    {
+     "cosa": "recompensa",
+     "x": 1300,
+     "y": 525,
+     "anim": "caer",
+     "en": 3.2,
+     "texto": "15 M USD",
+     "inclinar": 4,
+     "sub": "diciembre de 2024",
+     "escala": 0.85
+    }
+   ],
+   "voz": "Estados Unidos ofrece diez millones de dólares por él. En diciembre de dos mil veinticuatro, sube a quince.",
+   "subtitulo": "Estados Unidos ofrece 10 millones de dólares por él. En diciembre de 2024, sube a 15."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "barrotes",
+     "x": 620,
+     "y": 530,
+     "anim": "aparecer",
+     "en": 0.1,
+     "escala": 0.8
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1290,
+     "y": 330,
+     "anim": "subir",
+     "en": 1.0,
+     "texto": "EL MENCHITO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "sello",
+     "x": 1290,
+     "y": 540,
+     "anim": "aparecer",
+     "en": 4.0,
+     "texto": "CADENA PERPETUA",
+     "tamano": 66,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "A su hijo, El Menchito, ya lo tenían. En marzo de dos mil veinticinco, un tribunal de Washington le da cadena perpetua.",
+   "subtitulo": "A su hijo, El Menchito, ya lo tenían. En marzo de 2025, un tribunal de Washington le da cadena perpetua."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 380,
+     "anim": "aparecer",
+     "en": 1.8,
+     "texto": "¿POR 15 MILLONES?",
+     "tamano": 140,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 760,
+     "y": 620,
+     "anim": "subir",
+     "en": 4.0,
+     "texto": "SÍ",
+     "color": "verde",
+     "tamano": 80
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1160,
+     "y": 620,
+     "anim": "subir",
+     "en": 4.4,
+     "texto": "NO",
+     "color": "rojo",
+     "tamano": 80
+    }
+   ],
+   "voz": "Pero al padre nadie lo encuentra. Pregunta rápida: ¿tú lo habrías delatado por quince millones? SÍ o NO.",
+   "subtitulo": "Pero al padre nadie lo encuentra. Pregunta rápida: ¿tú lo habrías delatado por 15 millones? SÍ o NO."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "signo",
+     "x": 960,
+     "y": 440,
+     "anim": "aparecer",
+     "en": 0.1
+    }
+   ],
+   "voz": "Al final, lo que lo delató fue su vida personal."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       960,
+       860
+      ],
+      [
+       960,
+       650
+      ],
+      [
+       960,
+       510
+      ]
+     ],
+     "dur_mov": 3,
+     "en": 0.2,
+     "color": "rojo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.2,
+     "texto": "OBJETIVO EN MOVIMIENTO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "La inteligencia militar seguía a una persona de confianza de una de sus parejas."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "cabanas": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 0.2,
+     "texto": "20 DE FEBRERO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "punto",
+     "x": 540,
+     "y": 650,
+     "anim": "aparecer",
+     "en": 2.6,
+     "color": "rojo",
+     "texto": "CABAÑAS"
+    }
+   ],
+   "voz": "El veinte de febrero, esa pista los lleva hasta unas cabañas en Tapalpa. Él está ahí.",
+   "subtitulo": "El 20 de febrero, esa pista los lleva hasta unas cabañas en Tapalpa. Él está ahí."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "cabanas": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 0.2,
+     "texto": "21 DE FEBRERO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 560,
+     "y": 380,
+     "anim": "subir",
+     "en": 1.0,
+     "texto": "ELLA SE VA",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1360,
+     "y": 380,
+     "anim": "subir",
+     "en": 2.2,
+     "texto": "ÉL SE QUEDA",
+     "color": "rojo"
+    }
+   ],
+   "voz": "El veintiuno, la mujer se va. Él se queda, con su círculo de seguridad.",
+   "subtitulo": "El 21, la mujer se va. Él se queda, con su círculo de seguridad."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "helicoptero",
+     "x": 420,
+     "y": 380,
+     "anim": "aparecer",
+     "en": 0.4,
+     "escala": 0.5,
+     "color": "gris"
+    },
+    {
+     "cosa": "helicoptero",
+     "x": 960,
+     "y": 380,
+     "anim": "aparecer",
+     "en": 0.75,
+     "escala": 0.5,
+     "color": "gris"
+    },
+    {
+     "cosa": "helicoptero",
+     "x": 1500,
+     "y": 380,
+     "anim": "aparecer",
+     "en": 1.1,
+     "escala": 0.5,
+     "color": "gris"
+    },
+    {
+     "cosa": "helicoptero",
+     "x": 420,
+     "y": 640,
+     "anim": "aparecer",
+     "en": 1.4499999999999997,
+     "escala": 0.5,
+     "color": "gris"
+    },
+    {
+     "cosa": "helicoptero",
+     "x": 960,
+     "y": 640,
+     "anim": "aparecer",
+     "en": 1.7999999999999998,
+     "escala": 0.5,
+     "color": "gris"
+    },
+    {
+     "cosa": "helicoptero",
+     "x": 1500,
+     "y": 640,
+     "anim": "aparecer",
+     "en": 2.15,
+     "escala": 0.5,
+     "color": "gris"
+    }
+   ],
+   "voz": "Ese mismo día, el Ejército arma el plan: fuerzas especiales, seis helicópteros y, sobre todo, sorpresa.",
+   "subtitulo": "Ese mismo día, el Ejército arma el plan: fuerzas especiales, 6 helicópteros y, sobre todo, sorpresa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "cabanas": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 0.2,
+     "texto": "22 DE FEBRERO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 510,
+     "anim": "aparecer",
+     "en": 1.8,
+     "texto": "“ENTRÉGUESE”",
+     "tamano": 140,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Domingo veintidós. Según la Defensa, le piden que se entregue. La respuesta son disparos.",
+   "subtitulo": "Domingo 22. Según la Defensa, le piden que se entregue. La respuesta son disparos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "bosque",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "helicoptero",
+     "x": 1500,
+     "y": 230,
+     "anim": "cruzar",
+     "desde": [
+      1500,
+      340
+     ],
+     "hasta": [
+      700,
+      370
+     ],
+     "en": 0,
+     "faro": true,
+     "escala": 0.9
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 740,
+     "anim": "subir",
+     "en": 2.6,
+     "texto": "LO ENCUENTRAN HERIDO",
+     "color": "rojo"
+    }
+   ],
+   "voz": "El Mencho huye hacia el bosque. Ahí lo encuentran, entre la maleza, herido."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "helicoptero",
+     "x": 350,
+     "y": 480,
+     "anim": "cruzar",
+     "desde": [
+      350,
+      590
+     ],
+     "hasta": [
+      1500,
+      430
+     ],
+     "en": 0,
+     "escala": 1.0
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 720,
+     "anim": "subir",
+     "en": 2.0,
+     "texto": "VERSIÓN OFICIAL",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Lo suben a un helicóptero. Según la versión oficial, muere en el camino."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 960,
+     "y": 525,
+     "anim": "desvanecer",
+     "en": 0,
+     "titulo": "SE BUSCABA",
+     "texto": "15 M USD",
+     "inclinar": 0,
+     "escala": 0.85
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 440,
+     "anim": "aparecer",
+     "en": 1.5,
+     "texto": "CASO CERRADO",
+     "tamano": 90
+    }
+   ],
+   "voz": "Tenía unos sesenta años, y más de diez siendo uno de los hombres más buscados del mundo.",
+   "subtitulo": "Tenía unos 60 años, y más de 10 siendo uno de los hombres más buscados del mundo."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "acercar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 400,
+     "anim": "aparecer",
+     "en": 2.4,
+     "texto": "252 BLOQUEOS",
+     "tamano": 150,
+     "color": "rojo",
+     "sub": "en 20 estados"
+    },
+    {
+     "cosa": "punto",
+     "x": 900,
+     "y": 590,
+     "anim": "aparecer",
+     "en": 0.1,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 964,
+     "y": 649,
+     "anim": "aparecer",
+     "en": 0.30000000000000004,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 991,
+     "y": 565,
+     "anim": "aparecer",
+     "en": 0.5,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 785,
+     "y": 461,
+     "anim": "aparecer",
+     "en": 0.7000000000000001,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1094,
+     "y": 378,
+     "anim": "aparecer",
+     "en": 0.9,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1106,
+     "y": 678,
+     "anim": "aparecer",
+     "en": 1.1,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1045,
+     "y": 732,
+     "anim": "aparecer",
+     "en": 1.3000000000000003,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 418,
+     "y": 128,
+     "anim": "aparecer",
+     "en": 1.5000000000000002,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 846,
+     "y": 524,
+     "anim": "aparecer",
+     "en": 1.7000000000000002,
+     "color": "rojo"
+    },
+    {
+     "cosa": "punto",
+     "x": 1297,
+     "y": 745,
+     "anim": "aparecer",
+     "en": 1.9000000000000001,
+     "color": "rojo"
+    }
+   ],
+   "voz": "Pero el país no tiene tiempo de respirar. El primer recuento habla de doscientos cincuenta y dos bloqueos en veinte estados.",
+   "subtitulo": "Pero el país no tiene tiempo de respirar. El primer recuento habla de 252 bloqueos en 20 estados."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "carretera",
+   "camara": "acercar",
+   "bloqueo": true,
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 300,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "QUÉDATE EN CASA",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Vehículos quemados, negocios cerrados y familias encerradas en sus casas."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "cielo_noche",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "vela",
+     "x": 960,
+     "y": 560,
+     "anim": "subir",
+     "en": 0.1,
+     "cantidad": 9,
+     "escala": 1.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "25 GUARDIAS NACIONALES",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Ese domingo mueren veinticinco guardias nacionales, un custodio, un agente de la fiscalía y una mujer.",
+   "subtitulo": "Ese domingo mueren 25 guardias nacionales, un custodio, un agente de la fiscalía y una mujer."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 480,
+     "anim": "aparecer",
+     "en": 0.3,
+     "texto": "+60",
+     "tamano": 220,
+     "color": "rojo",
+     "sub": "muertos en total"
+    }
+   ],
+   "voz": "Con los presuntos delincuentes, la cuenta pasa de sesenta muertos.",
+   "subtitulo": "Con los presuntos delincuentes, la cuenta pasa de 60 muertos."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 300,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "SECRETARIO DE SEGURIDAD",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 430,
+     "anim": "subir",
+     "en": 2.8,
+     "texto": "OMAR GARCÍA HARFUCH",
+     "color": "azul"
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 650,
+     "anim": "aparecer",
+     "en": 4.6,
+     "texto": "¿LO RECORDABAS?",
+     "tamano": 70,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "¿Y quién da las cifras al país? El secretario de Seguridad: Omar García Harfuch. El mismo del atentado de dos mil veinte.",
+   "subtitulo": "¿Y quién da las cifras al país? El secretario de Seguridad: Omar García Harfuch. El mismo del atentado de 2020."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 480,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.1,
+     "titulo": "¿ÉL?",
+     "texto": "?",
+     "escala": 0.85
+    },
+    {
+     "cosa": "recompensa",
+     "x": 960,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.5,
+     "titulo": "¿O ÉL?",
+     "texto": "?",
+     "inclinar": 2,
+     "escala": 0.85
+    },
+    {
+     "cosa": "recompensa",
+     "x": 1440,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.9,
+     "titulo": "¿NADIE?",
+     "texto": "?",
+     "inclinar": -2,
+     "escala": 0.85
+    }
+   ],
+   "voz": "La gran pregunta es quién manda ahora."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 275,
+     "anim": "subir",
+     "en": 0.2,
+     "texto": "EL JARDINERO",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "barrotes",
+     "x": 960,
+     "y": 590,
+     "anim": "aparecer",
+     "en": 1.4,
+     "escala": 0.7
+    }
+   ],
+   "voz": "Un candidato era El Jardinero. La Marina lo detuvo el veintisiete de abril.",
+   "subtitulo": "Un candidato era El Jardinero. La Marina lo detuvo el 27 de abril."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "archivo",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "recompensa",
+     "x": 620,
+     "y": 525,
+     "anim": "caer",
+     "en": 0.1,
+     "titulo": "EL 03",
+     "texto": "5 M USD",
+     "sub": "recompensa de EE. UU.",
+     "escala": 0.85
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1290,
+     "y": 360,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "JUAN CARLOS",
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1290,
+     "y": 480,
+     "anim": "subir",
+     "en": 2.0,
+     "texto": "VALENCIA GONZÁLEZ",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Estados Unidos señala a otro: Juan Carlos Valencia González, El Cero Tres, hijastro de El Mencho.",
+   "subtitulo": "Estados Unidos señala a otro: Juan Carlos Valencia González, El 03, hijastro de El Mencho."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "mapa",
+   "camara": "acercar",
+   "tierras": [
+    [
+     [
+      376,
+      98
+     ],
+     [
+      464,
+      94
+     ],
+     [
+      464,
+      128
+     ],
+     [
+      533,
+      153
+     ],
+     [
+      563,
+      244
+     ],
+     [
+      624,
+      290
+     ],
+     [
+      670,
+      344
+     ],
+     [
+      678,
+      386
+     ],
+     [
+      731,
+      432
+     ],
+     [
+      785,
+      486
+     ],
+     [
+      823,
+      545
+     ],
+     [
+      815,
+      603
+     ],
+     [
+      861,
+      653
+     ],
+     [
+      945,
+      707
+     ],
+     [
+      1037,
+      753
+     ],
+     [
+      1163,
+      799
+     ],
+     [
+      1236,
+      778
+     ],
+     [
+      1324,
+      845
+     ],
+     [
+      1343,
+      786
+     ],
+     [
+      1392,
+      782
+     ],
+     [
+      1373,
+      711
+     ],
+     [
+      1442,
+      707
+     ],
+     [
+      1476,
+      682
+     ],
+     [
+      1507,
+      628
+     ],
+     [
+      1534,
+      561
+     ],
+     [
+      1480,
+      553
+     ],
+     [
+      1400,
+      574
+     ],
+     [
+      1385,
+      645
+     ],
+     [
+      1316,
+      678
+     ],
+     [
+      1236,
+      695
+     ],
+     [
+      1178,
+      653
+     ],
+     [
+      1129,
+      570
+     ],
+     [
+      1113,
+      515
+     ],
+     [
+      1136,
+      374
+     ],
+     [
+      1060,
+      349
+     ],
+     [
+      1006,
+      248
+     ],
+     [
+      930,
+      215
+     ],
+     [
+      907,
+      244
+     ],
+     [
+      854,
+      215
+     ],
+     [
+      781,
+      128
+     ],
+     [
+      716,
+      128
+     ],
+     [
+      716,
+      148
+     ],
+     [
+      605,
+      148
+     ],
+     [
+      464,
+      98
+     ]
+    ],
+    [
+     [
+      376,
+      98
+     ],
+     [
+      426,
+      190
+     ],
+     [
+      491,
+      278
+     ],
+     [
+      456,
+      299
+     ],
+     [
+      560,
+      369
+     ],
+     [
+      567,
+      424
+     ],
+     [
+      647,
+      499
+     ],
+     [
+      666,
+      478
+     ],
+     [
+      598,
+      369
+     ],
+     [
+      540,
+      269
+     ],
+     [
+      468,
+      178
+     ],
+     [
+      464,
+      128
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "cosa": "chincheta",
+     "x": 900,
+     "y": 590,
+     "anim": "caer",
+     "en": 0.3,
+     "tamano": 0.7
+    },
+    {
+     "cosa": "chincheta",
+     "x": 957,
+     "y": 661,
+     "anim": "caer",
+     "en": 0.8,
+     "tamano": 0.7
+    },
+    {
+     "cosa": "chincheta",
+     "x": 846,
+     "y": 540,
+     "anim": "caer",
+     "en": 1.3,
+     "tamano": 0.7
+    },
+    {
+     "cosa": "chincheta",
+     "x": 1144,
+     "y": 636,
+     "anim": "caer",
+     "en": 1.8,
+     "tamano": 0.7
+    },
+    {
+     "cosa": "chincheta",
+     "x": 991,
+     "y": 553,
+     "anim": "caer",
+     "en": 2.3,
+     "tamano": 0.7
+    }
+   ],
+   "voz": "Pero otros expertos ven algo distinto: no un jefe, sino varios jefes regionales."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 380,
+     "anim": "aparecer",
+     "en": 0.8,
+     "texto": "13 MANDOS",
+     "tamano": 170,
+     "color": "amarillo",
+     "sub": "detenidos en Jalisco"
+    },
+    {
+     "cosa": "sello",
+     "x": 960,
+     "y": 680,
+     "anim": "aparecer",
+     "en": 3.2,
+     "texto": "EXPEDIENTE ABIERTO",
+     "tamano": 70,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Hasta noviembre, solo en Jalisco habían caído trece mandos del grupo. Y el cártel sigue ahí.",
+   "subtitulo": "Hasta noviembre, solo en Jalisco habían caído 13 mandos del grupo. Y el cártel sigue ahí."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "vela",
+     "x": 960,
+     "y": 600,
+     "anim": "subir",
+     "en": 0.2,
+     "cantidad": 7,
+     "escala": 1.1
+    }
+   ],
+   "voz": "Cayó el hombre. Falta saber si cayó lo que construyó, y cuántas familias siguen esperando justicia."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "ciudad",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 340,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "¿SU CAÍDA",
+     "tamano": 130,
+     "color": "blanco"
+    },
+    {
+     "cosa": "texto",
+     "x": 960,
+     "y": 490,
+     "anim": "aparecer",
+     "en": 0.5,
+     "texto": "CAMBIÓ ALGO?",
+     "tamano": 140,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 760,
+     "y": 600,
+     "anim": "subir",
+     "en": 2.4,
+     "texto": "SÍ",
+     "color": "verde",
+     "tamano": 70
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 1160,
+     "y": 600,
+     "anim": "subir",
+     "en": 2.7,
+     "texto": "NO",
+     "color": "rojo",
+     "tamano": 70
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 960,
+     "y": 770,
+     "anim": "subir",
+     "en": 3.6,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "¿Crees que su caída cambió algo en México? Comenta SÍ o NO. Y sígueme en Expediente Rojo para el próximo caso."
+  }
+ ],
+ "fuentes": [
+  "https://elimparcial.com/mexico/2026/02/23/defensa-detalla-paso-a-paso-el-operativo-en-el-que-murio-el-mencho-en-jalisco/",
+  "https://politica.expansion.mx/mexico/2026/03/10/el-mencho-se-nego-a-entregarse-y-abrio-fuego-sedena",
+  "https://politica.expansion.mx/mexico/2026/02/22/mencho-nemesio-oseguera-cervantes-muere-jalisco",
+  "https://www.vanguardia.com/mundo/2026/02/23/una-mujer-seis-helicopteros-y-un-bosque-la-caida-final-de-alias-el-mencho/",
+  "https://grupoanimal.mx/estados/enfrentamientos-bloqueos-jalisco-michoacan-operativo-fuerzas-federales",
+  "https://zetatijuana.com/2026/02/bloqueos-persisten-en-jalisco-y-michoacan-tras-operativo-que-mato-a-el-mencho-van-62-personas-fallecidas/",
+  "https://www.aol.com/articles/cartel-leader-el-mencho-started-003208132.html",
+  "https://www.foxnews.com/us/el-mencho-deported-from-us-multiple-times-before-he-became-cartel-power-figure",
+  "https://insightcrime.org/es/noticias-crimen-organizado-mexico/nemesio-oseguera-cervantes-alias-mencho/",
+  "https://www.elfinanciero.com.mx/nacional/2026/02/21/la-historia-de-los-torcidos-la-faccion-del-cartel-de-sinaloa-que-dio-origen-al-cjng-17-anos-atras/",
+  "https://www.excelsior.com.mx/nacional/2015/05/10/1023429",
+  "https://www.elfinanciero.com.mx/nacional/emboscada-en-jalisco-deja-15-policias-muertos/",
+  "https://www.telemundo.com/noticias/noticias-telemundo/varios-muertos-en-ataque-contra-el-jefe-de-seguridad-de-ciudad-de-mexico-que-culpa-al-cjng-tmna3813136",
+  "https://dea.gov/stories/2024/2024-12/2024-12-04/statement-administrator-milgram-increased-reward-for-dea-priority",
+  "https://www.justice.gov/opa/pr/notorious-violent-mexican-cartel-leader-sentenced-life-plus-30-years-prison-international",
+  "https://www.elfinanciero.com.mx/nacional/2026/07/08/cjng-tiene-nuevo-lider-el-03-toma-mando-tras-muerte-del-mencho-segun-eu/",
+  "https://insightcrime.org/news/us-names-el-mencho-successr-cjng-other-plans/",
+  "https://www.elimparcial.com/mexico/2026/11/23/que-pasa-dentro-del-cjng-tras-la-muerte-de-el-mencho-caen-13-mandos-en-jalisco-en-nueve-meses/"
+ ],
+ "notas_verificacion": "Datos cruzados en resúmenes de búsqueda (la red de la sesión no deja abrir los artículos). RESUELTO: arresto por heroína en 1992 (San Francisco, con su hermano Abraham, a policías encubiertos); se declaró culpable (una fuente dice abril de 1993, otras 1994: no se da año); condena de 5 años, salida a los ~3 y deportación. Recompensa: 10 M y 15 M USD desde el 04/12/2024 (DEA). Muerte: Expansión y la Defensa dicen que fue herido y murió en el traslado; otras notas dicen 'abatido' en el lugar; el guion lo atribuye a la versión oficial. Bloqueos: 252 en 20 estados (Animal Político) frente a 85 en carreteras federales de 11 estados (Harfuch); se dice 'el primer recuento'. Víctimas del 22/02: 25 guardias nacionales, un custodio, un agente de la fiscalía estatal y una mujer; total de más de 60 con presuntos delincuentes (Zeta: 62). NO COINCIDEN y no se afirman: año de fundación del CJNG, lugar y año exactos de nacimiento (1964 o 1966), cifra final de muertos del helicóptero de 2015 (entre 7 y 13; Sedena dio 9 el 10/05/2015, por eso 'al menos nueve'), día de la muerte de Nacho Coronel (29 o 31 de julio). ATRIBUIDO: que fue policía ('según varias biografías'), el dinero de Los Cuinis ('según las autoridades'), el ataque de 2020 (lo culpa Harfuch). La emboscada del 06/04/2015 se cuenta sin autor. Lo más reciente sobre la sucesión es de julio (NCTC de EE. UU., InSight Crime) y noviembre de 2026 (13 mandos). El sello 'CASO CERRADO' se contradice a propósito con 'EXPEDIENTE ABIERTO' al final.",
+ "publicacion": {
+  "youtube": {
+   "titulo": "El Mencho: así cayó el más buscado de México",
+   "descripcion": "De vender droga en San Francisco a tener una recompensa de 15 millones de dólares. El ascenso de Nemesio Oseguera Cervantes, el operativo de Tapalpa del 22 de febrero de 2026, los 252 bloqueos y la pregunta que sigue abierta: quién manda ahora en el CJNG. ¿Crees que su caída cambió algo en México? SÍ o NO 👇\nFuentes: Defensa (vía El Imparcial y Expansión), DEA, Departamento de Justicia de EE. UU., InSight Crime, Zeta, El Financiero, Animal Político.\n#expedienterojo #elmencho #cjng #mexico #historiareal",
+   "etiquetas": [
+    "el mencho",
+    "cjng",
+    "nemesio oseguera cervantes",
+    "tapalpa",
+    "cartel jalisco nueva generacion",
+    "el 03",
+    "documental en español",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "15 millones de dólares de recompensa… y lo encontraron por una visita. Esta es la historia documentada de El Mencho: de San Francisco al operativo de Tapalpa, y lo que pasó después. Sin corridos y sin héroes, con memoria de las víctimas.\n¿Crees que su caída cambió algo en México? Comenta SÍ o NO 👇 #expedienterojo",
+  "tiktok": "El Mencho: 15 millones de recompensa y una visita que lo delató. ¿Su caída cambió algo? SÍ o NO 👇 #elmencho #mexico #historiareal #expedienterojo",
+  "instagram": "22 de febrero de 2026, Tapalpa: cae el hombre más buscado de México.\nCómo llegó ahí, qué pasó ese día y quién queda.\n¿Crees que su caída cambió algo? SÍ o NO 👇\n#elmencho #mexico #historiareal #truecrime #expedienterojo",
+  "comentario_fijado": "¿Crees que la caída de El Mencho cambió algo en México? Comenta SÍ o NO. Con respeto por las víctimas 🕯️",
+  "hora": "Martes 22 de diciembre de 2026 a las 19:30 (hora de Ecuador)"
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "titulo_archivo": "La nota que salvo a los sobrevivientes de los Andes",
+ "marca": "expediente_rojo",
+ "formato": "short",
+ "estilo": "cine",
+ "escenas": [
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "nieve",
+   "camara": "acercar",
+   "etiqueta": "EXPEDIENTE #5",
+   "titulo": [
+    "Los daban",
+    "por muertos…",
+    "y llegó este papel"
+   ],
+   "destacar": [
+    2
+   ],
+   "dato": "ANDES · 1972",
+   "elementos": [
+    {
+     "cosa": "papel",
+     "x": 540,
+     "y": 1160,
+     "anim": "cruzar",
+     "desde": [
+      540,
+      1160
+     ],
+     "hasta": [
+      540,
+      1160
+     ],
+     "visible_desde_inicio": true,
+     "ancho": 700,
+     "alto": 330,
+     "texto": "Vengo de un avión que cayó en las montañas…",
+     "completo": true,
+     "tamano": 56
+    }
+   ],
+   "voz": "Los daban por muertos… hasta que un arriero leyó este papel."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "nieve",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "calendario",
+     "x": 540,
+     "y": 740,
+     "anim": "caer",
+     "en": 0.1,
+     "mes": "Octubre",
+     "dia": 13,
+     "anio": 1972,
+     "escala": 0.85
+    },
+    {
+     "cosa": "fuselaje",
+     "x": 540,
+     "y": 1290,
+     "anim": "subir",
+     "en": 1.6,
+     "escala": 0.9
+    }
+   ],
+   "voz": "Octubre de mil novecientos setenta y dos: un avión con cuarenta y cinco personas cae en los Andes.",
+   "subtitulo": "Octubre de 1972: un avión con 45 personas cae en los Andes."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "nieve",
+   "camara": "fija",
+   "elementos": [
+    {
+     "cosa": "radio",
+     "x": 540,
+     "y": 1000,
+     "anim": "caer",
+     "en": 0.1,
+     "escala": 1.25
+    },
+    {
+     "cosa": "sello",
+     "x": 540,
+     "y": 1370,
+     "anim": "aparecer",
+     "en": 1.7,
+     "texto": "BÚSQUEDA SUSPENDIDA",
+     "tamano": 62
+    }
+   ],
+   "voz": "Pronto oyen por radio que ya nadie los busca."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "nieve",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "fuselaje",
+     "x": 300,
+     "y": 1290,
+     "anim": "desvanecer",
+     "en": 0,
+     "escala": 0.6
+    },
+    {
+     "cosa": "caminantes",
+     "x": 430,
+     "y": 1440,
+     "anim": "cruzar",
+     "desde": [
+      430,
+      1440
+     ],
+     "hasta": [
+      830,
+      1400
+     ],
+     "en": 0.1,
+     "escala": 1.1
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 720,
+     "anim": "subir",
+     "en": 1.3,
+     "texto": "PARRADO Y CANESSA",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Dos meses después, Nando Parrado y Roberto Canessa deciden salir a pie."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "ruta",
+     "puntos": [
+      [
+       120,
+       1480
+      ],
+      [
+       330,
+       1210
+      ],
+      [
+       480,
+       1310
+      ],
+      [
+       700,
+       1010
+      ],
+      [
+       830,
+       1110
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dur_mov": 2.8,
+     "en": 0.1
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 700,
+     "anim": "aparecer",
+     "en": 0.6,
+     "texto": "~10 DÍAS",
+     "tamano": 150,
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Caminan unos diez días. Detrás de cada cumbre… más montañas.",
+   "subtitulo": "Caminan unos 10 días. Detrás de cada cumbre… más montañas."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "rio",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "jinete",
+     "x": 900,
+     "y": 1110,
+     "anim": "cruzar",
+     "desde": [
+      900,
+      1110
+     ],
+     "hasta": [
+      640,
+      1110
+     ],
+     "en": 0,
+     "escala": 0.9
+    },
+    {
+     "cosa": "caminantes",
+     "x": 300,
+     "y": 1530,
+     "anim": "desvanecer",
+     "en": 0.1,
+     "escala": 0.9
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 700,
+     "anim": "subir",
+     "en": 1.4,
+     "texto": "SERGIO CATALÁN",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "Al fin ven a un arriero, Sergio Catalán. Pero el río no deja oír nada."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "rio",
+   "camara": "acercar",
+   "foco": [
+    540,
+    1000
+   ],
+   "elementos": [
+    {
+     "cosa": "papel",
+     "x": 540,
+     "y": 1000,
+     "anim": "caer",
+     "en": 0.4,
+     "ancho": 800,
+     "alto": 430,
+     "tamano": 64,
+     "texto": "Vengo de un avión que cayó en las montañas…",
+     "dur_mov": 3.6
+    }
+   ],
+   "voz": "Les lanza papel y lápiz. Parrado escribe: vengo de un avión que cayó en las montañas."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "montanas",
+   "camara": "acercar",
+   "elementos": [
+    {
+     "cosa": "jinete",
+     "x": 180,
+     "y": 1430,
+     "anim": "cruzar",
+     "desde": [
+      180,
+      1430
+     ],
+     "hasta": [
+      820,
+      1400
+     ],
+     "en": 0,
+     "escala": 0.8
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 900,
+     "anim": "aparecer",
+     "en": 2.0,
+     "texto": "16",
+     "tamano": 300,
+     "color": "amarillo",
+     "sub": "sobrevivientes"
+    }
+   ],
+   "voz": "Catalán cabalga horas para avisar. Dieciséis personas vuelven a casa.",
+   "subtitulo": "Catalán cabalga horas para avisar. 16 personas vuelven a casa."
+  },
+  {
+   "tipo": "python",
+   "archivo": "extras_cine.py",
+   "escenario": "nieve",
+   "camara": "alejar",
+   "elementos": [
+    {
+     "cosa": "caminantes",
+     "x": 380,
+     "y": 1400,
+     "anim": "cruzar",
+     "desde": [
+      380,
+      1400
+     ],
+     "hasta": [
+      640,
+      1380
+     ],
+     "en": 0,
+     "escala": 1.1
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 720,
+     "anim": "aparecer",
+     "en": 0.1,
+     "texto": "¿TÚ HABRÍAS",
+     "tamano": 120,
+     "color": "blanco"
+    },
+    {
+     "cosa": "texto",
+     "x": 540,
+     "y": 870,
+     "anim": "aparecer",
+     "en": 0.5,
+     "texto": "SALIDO?",
+     "tamano": 150,
+     "color": "amarillo"
+    },
+    {
+     "cosa": "etiqueta",
+     "x": 540,
+     "y": 1500,
+     "anim": "subir",
+     "en": 1.6,
+     "texto": "Sígueme en EXPEDIENTE ROJO",
+     "color": "amarillo"
+    }
+   ],
+   "voz": "¿Habrías salido a caminar? Comenta SÍ o NO. Sígueme en Expediente Rojo."
+  }
+ ],
+ "fuentes": [
+  "https://www.latercera.com/que-pasa/noticia/nando-parrado-sobreviviente-de-los-andes-atravesamos-las-puertas-invisibles-de-la-muerte/YKYGOX2ZDJBHTDT4TNSWNPYV5Y/",
+  "https://www.rionegro.com.ar/tras-las-huellas-del-arriero-que-salvo-a-los-rugbiers-de-la-tragedia-de-los-andes-1258709/?amp=1",
+  "https://www.lavozdesanjusto.com.ar/a-50-anos-de-la-tragedia-de-los-andes---el-arriero-que-habia-encontrado-a-sobrevivientes-de-la-trage-127579",
+  "https://www.theclinic.cl/2024/01/09/historia-sergio-catalan-arriero-posibilito-rescate-sobrevivientes-tragedia-de-los-andes/",
+  "https://www.lanacion.com.ar/el-mundo/a-48-anos-tragedia-andes-carlos-paez-nid2544719"
+ ],
+ "notas_verificacion": "Datos cruzados en resúmenes de búsqueda (no se pudieron abrir los artículos). Coinciden: avión caído el 13/10/1972, 45 a bordo, 16 sobrevivientes, se enteraron por radio de que la búsqueda se había suspendido, caminata de unos 10 días de Parrado y Canessa, Catalán avisó a Carabineros en Puente Negro. No coinciden, y por eso no se afirma: la fecha exacta del rescate (22 o 23/12), si fueron 72 o 73 días, los km que cabalgó Catalán (80 a 120), si la nota cruzó con piedra o botella, y 'Vengo de' o 'Vengo desde' en el texto (se usa la del plan). Vizintín salió con ellos y volvió al fuselaje; no se menciona por tiempo. El papel del video es un dibujo, no una copia de la nota original.",
+ "publicacion": {
+  "youtube": {
+   "titulo": "La nota que salvó a los 16 de los Andes",
+   "descripcion": "Octubre de 1972: un avión con 45 personas cae en los Andes y la búsqueda se suspende. Más de 70 días después, Nando Parrado y Roberto Canessa caminan unos 10 días hasta encontrar al arriero Sergio Catalán. Una nota lo cambió todo. ¿Tú habrías salido a caminar? SÍ o NO 👇\nFuentes: La Tercera, Río Negro, The Clinic, La Nación.\n#shorts #expedienterojo #andes1972 #lasociedaddelanieve #historiareal",
+   "etiquetas": [
+    "milagro de los andes",
+    "la sociedad de la nieve",
+    "nando parrado",
+    "roberto canessa",
+    "sergio catalan",
+    "vuelo 571",
+    "historia real",
+    "expediente rojo"
+   ]
+  },
+  "facebook": "Todos los daban por muertos. Dos de ellos caminaron unos 10 días por la cordillera hasta ver a un arriero al otro lado de un río… y como no se oía nada, le escribieron una nota.\n16 personas volvieron a casa.\n¿Tú habrías salido a caminar? Comenta SÍ o NO 👇 #expedienterojo #andes",
+  "tiktok": "El papel que salvó a 16 personas en los Andes. ¿Tú habrías salido a caminar? SÍ o NO 👇 #lasociedaddelanieve #andes1972 #historiareal #expedienterojo",
+  "instagram": "1972: la búsqueda se suspendió, pero ellos seguían vivos.\nParrado y Canessa caminaron unos 10 días hasta encontrar a Sergio Catalán, el arriero que leyó la nota.\n¿Tú habrías salido a caminar? SÍ o NO 👇\n#andes1972 #lasociedaddelanieve #historiareal #misterio #expedienterojo",
+  "comentario_fijado": "¿Tú habrías salido a caminar por la cordillera? Comenta SÍ o NO 🏔️",
+  "hora": "Martes 22 de diciembre de 2026 a las 12:00 (hora de Ecuador)"
+ }
+}
