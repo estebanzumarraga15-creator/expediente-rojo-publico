@@ -21,3 +21,6 @@ Una línea por pieza: `AAAA-MM-DD | id | tipo | tema`. El Planificador la comple
 2026-12-20 | short3 | curiosidad | ¿Por qué salen las ojeras? — extra pedido por Esteban (agregado por el Planificador el 21)
 2026-12-21 | short1 | misterio | El tesoro de los Llanganates, Parte 2 de 3: el Derrotero de Valverde | Expediente #3
 2026-12-21 | short2 | curiosidad | El expediente de los Backrooms: la foto real del creepypasta (tendencia) | Expediente #4
+2026-12-22 | short1 | misterio | El milagro de los Andes: la caminata y la nota que los salvó (vuelo 571, 1972) | Expediente #5
+2026-12-22 | short2 | misterio | El caso JonBenét Ramsey: 30 años después, el ADN vuelve al laboratorio (tendencia) | Expediente #6
+2026-12-22 | largo | misterio | El Mencho: el ascenso y la caída del hombre más buscado de México (tendencia) — video largo horizontal

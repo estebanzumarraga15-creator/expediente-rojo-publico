@@ -19,7 +19,7 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - Serie "Por dentro de…": tu celular, un cajero automático, el microondas.
 
 **Sugeridos por el analista (2026-12-20, por tendencia)**
-- El Mencho: ascenso y caída del líder del CJNG (abatido el 22/02/2026; top de búsquedas en México 2026) — largo del 22/12 (sugerido por el analista)
+- El Mencho: ascenso y caída del líder del CJNG (abatido el 22/02/2026; top de búsquedas en México 2026) — (hecho 2026-12-22, largo)
 - Los niños Sodder: desaparecieron la Nochebuena de 1945 y nunca se supo de ellos (sugerido por el analista)
 - La tregua de Navidad de 1914: cuando los soldados dejaron de disparar (sugerido por el analista)
 - ¿Qué es un "therian"? El viral más buscado de 2026, explicado (sugerido por el analista)
@@ -29,3 +29,7 @@ Ideas aprobadas para Expediente Rojo. El Planificador elige de aquí y de lo que
 - The Backrooms: la foto real del creepypasta (hecho 2026-12-21, por tendencia)
 - Celebrity Number Six: la cara misteriosa que internet tardó años en identificar (sugerido por el analista)
 - "Farmear aura": de dónde salió la frase del año (sugerido por el analista)
+
+**Vistos por el planificador (2026-12-22)**
+- Hotel Cecil y el caso Elisa Lam: Infobae lo volvió a publicar el 21/12/2026. La muerte se declaró accidental; tratar con respeto y sin teorías como hechos.
+- "El asesino de TikTok" (caso Esther Estepa, España; docuserie de Netflix de marzo de 2026): comprobar la situación judicial antes de usarlo.

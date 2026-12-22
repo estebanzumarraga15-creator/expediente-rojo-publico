@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-22",
+  "largo_hoy": true,
+  "piezas": [
+    {
+      "id": "short1",
+      "formato": "short",
+      "tipo": "misterio",
+      "origen": "cronograma",
+      "expediente": 5,
+      "tema": "El milagro de los Andes: 72 días en la nieve y una nota que los salvó (vuelo 571, 1972)",
+      "angulo": "Efeméride: el rescate fue entre el 22 y el 23 de diciembre de 1972. 45 personas a bordo, avión caído el 13 de octubre, la búsqueda se suspendió a los 10 días aproximadamente. En diciembre Nando Parrado y Roberto Canessa caminaron unos 10 días por la cordillera hasta ver al arriero chileno Sergio Catalán al otro lado de un río; el ruido no dejaba oír y Parrado escribió la nota 'Vengo de un avión que cayó en las montañas'. Sobrevivieron 16. Centrar el Short en la caminata y la nota, no en lo que comieron (si se menciona, una frase sobria). CUIDADO: las fuentes difieren en 72 o 73 días, en el día exacto del rescate, en si la nota cruzó con piedra o botella y en cuántos helicópteros fueron: decir 'más de 70 días' y 'entre el 22 y el 23 de diciembre'. No decir 'hoy hace 54 años' en la narración, porque la publicación puede retrasarse (tope de Metricool).",
+      "gancho_sugerido": "El mundo ya los daba por muertos… hasta que un arriero leyó este papel.",
+      "etiqueta": "EXPEDIENTE #5",
+      "fuentes_iniciales": [
+        "https://www.nationalgeographic.com/premium/article/flight-571-andes-crash-true-story",
+        "https://www.lanacion.com.ar/el-mundo/a-48-anos-tragedia-andes-carlos-paez-nid2544719",
+        "https://www.latercera.com/que-pasa/noticia/nando-parrado-sobreviviente-de-los-andes-atravesamos-las-puertas-invisibles-de-la-muerte/YKYGOX2ZDJBHTDT4TNSWNPYV5Y/",
+        "https://www.elobservador.com.uy/nota/las-imagenes-del-momento-del-rescate-de-los-sobrevivientes-de-la-tragedia-de-los-andes-tras-72-dias-perdidos-2024123111327/amp"
+      ],
+      "hora": "12:00"
+    },
+    {
+      "id": "short2",
+      "formato": "short",
+      "tipo": "misterio",
+      "origen": "tendencia",
+      "expediente": 6,
+      "tema": "El caso JonBenét Ramsey: 30 años después, el ADN vuelve al laboratorio",
+      "angulo": "Boulder, Colorado, 26 de diciembre de 1996: Patsy Ramsey dice haber hallado una nota de rescate por 118.000 dólares, casi igual al bono de su esposo; unas ocho horas después, John Ramsey encuentra a su hija de 6 años en la misma casa. Nadie ha sido juzgado. En 2008 la fiscal Mary Lacy exculpó a la familia por un ADN masculino desconocido. En 2026 las autoridades confirmaron que reanalizan las pruebas con tecnología moderna. Pregunta final: ¿el ADN lo resolverá? SÍ o NO. LÍMITES: la víctima es una niña. No mostrarla ni recrear el crimen, nada de concursos de belleza ni detalles de lesiones; usar la nota, la casa nevada y un tubo de ADN. No señalar a nadie, ni a la familia: si se menciona que en 2013 se supo que un gran jurado quiso acusar a los padres, decir también que la fiscalía no presentó cargos por falta de pruebas y que en 2008 los exculparon.",
+      "gancho_sugerido": "Pedían 118.000 dólares por ella… pero nunca salió de la casa.",
+      "etiqueta": "EXPEDIENTE #6",
+      "evidencia_tendencia": "Miniserie de Netflix estrenada el 10/12/2026 (Melissa McCarthy y Clive Owen): 7,9 M de visualizaciones y n.º 3 en su debut, Top 10 en 66 países (Deadline); n.º 1 en EE. UU. el 16/12 según FlixPatrol y también en España (What's on Netflix). Comunicado de la familia por los 30 años (TMZ, 21/12/2026). Reanálisis de ADN (Infobae, 15/11/2026).",
+      "fuentes_iniciales": [
+        "https://deadline.com/2026/12/the-murder-of-jonbenet-ramsey-premiere-viewership-netflix-1237251117/",
+        "https://www.infobae.com/estados-unidos/2026/11/15/a-30-anos-del-crimen-de-jonbenet-ramsey-vuelven-a-analizar-las-pruebas-de-adn/",
+        "https://www.denver7.com/news/local-news/what-happened-to-jonbenet-ramsey-a-timeline-of-the-murder-and-investigation",
+        "https://www.courttv.com/news/timeline-investigation-into-murder-of-jonbenet-ramsey/",
+        "https://www.tmz.com/2026/12/21/jonbenet-ramsey-family-still-fighting-for-her/"
+      ],
+      "hora": "16:00"
+    },
+    {
+      "id": "largo",
+      "formato": "horizontal",
+      "tipo": "misterio",
+      "origen": "tendencia",
+      "tema": "El Mencho: el ascenso y la caída del hombre más buscado de México",
+      "bloques": [
+        "Gancho: 22 de febrero de 2026, Tapalpa, Jalisco. Fuerzas especiales van por Nemesio Oseguera Cervantes y horas después hay bloqueos en 20 estados",
+        "Origen: infancia pobre en Michoacán, emigra a California en los 80, detenciones por droga, condena por heroína (unos 3 años de prisión) y deportación; después fue policía local en México",
+        "El ascenso: su etapa junto a Ignacio 'Nacho' Coronel y, tras la muerte de este en 2010, el crecimiento del CJNG",
+        "El más buscado: el helicóptero militar derribado en 2015 y la recompensa de EE. UU., que llegó a 15 millones de dólares",
+        "La caída: inteligencia militar sigue a una persona de confianza de su pareja (20 de febrero), el cerco en Tapalpa y su muerte, según la Defensa, durante el traslado aéreo",
+        "El día después: 252 bloqueos en 20 estados en el primer corte; 25 guardias nacionales muertos en Jalisco",
+        "¿Quién queda?: EE. UU. señala a Juan Carlos Valencia González, 'El 03'; 'El Jardinero' fue detenido el 27 de abril de 2026; la sucesión sigue sin estar clara. Pregunta final de SÍ o NO"
+      ],
+      "nota": "5–7 min, estilo cine. Sin glorificar, sin música ni frases de héroe, sin mostrar violencia; recordar a las víctimas. 'Señalado por las autoridades' si no hay condena. DATOS QUE EL GUIONISTA DEBE CONFIRMAR: año del arresto por heroína (1992) frente al de la condena (1994); fecha de fundación del CJNG (las fuentes dicen 2007, 2009 o 2010: no dar una como segura); monto de la recompensa (10 M, luego 15 M); lugar de la muerte (unas notas dicen en el enfrentamiento, la Defensa en el traslado); bloqueos (252 en total frente a 85 en carreteras federales). Si algo no se confirma, atribuirlo o quitarlo.",
+      "evidencia_tendencia": "Top 10 de búsquedas de México 2026 según el reporte del Analista (20/12); el video de narcos del 15/12 es el único del canal con vistas medidas. Sigue en noticias: Infobae, 18/12/2026, sobre mandos del CJNG.",
+      "fuentes_iniciales": [
+        "https://elimparcial.com/mexico/2026/02/23/defensa-detalla-paso-a-paso-el-operativo-en-el-que-murio-el-mencho-en-jalisco/",
+        "https://www.record.com.mx/historia/el-mencho-fue-herido-en-operativo-y-murio-camino-a-cdmx-asi-fue-el-operativo-de-la-defensa-2026022219510990775",
+        "https://www.publimetro.com.mx/noticias/2026/02/23/el-saldo-de-la-ola-violenta-del-cjng-85-bloqueos-70-detenidos-y-25-agentes-fallecidos/",
+        "https://www.aol.com/articles/cartel-leader-el-mencho-started-003208132.html",
+        "https://www.ctvnews.ca/world/article/who-was-el-mencho-the-feared-cartel-leader-killed-in-a-military-operation/",
+        "https://www.elfinanciero.com.mx/mundo/2026/07/15/cjng-sin-lider-el-sucesor-de-el-mencho-sigue-sin-aclararse-dentro-del-cartel/",
+        "https://www.cbsnews.com/news/jalisco-cartel-leader-el-jardinero-captured-mexico-us-reward/"
+      ],
+      "hora": "19:30"
+    }
+  ],
+  "por_que": "Martes con video largo (ultimo_largo = 2026-12-20): El Mencho, como pide estado/ajustes.md. short2 sale por tendencia: JonBenét Ramsey, miniserie en el Top 10 de Netflix en 66 países y 30 años del caso esta semana. short1 es la efeméride del rescate de los Andes, un caso latinoamericano muy conocido. La Parte 3 de Llanganates se aplaza porque la Parte 2 falló en Metricool. Las 3 piezas son de tipo base: los últimos 6 del historial iban 3 y 3, y con estas quedan 4 y 2."
+}
